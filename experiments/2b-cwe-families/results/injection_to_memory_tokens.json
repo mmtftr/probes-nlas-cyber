@@ -1,0 +1,137 @@
+{
+  "key": [
+    "dataset",
+    "tokenizer",
+    "tokens"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "all_live",
+      "ratio": {
+        "value": 0.6094927995454644,
+        "ci95": [
+          0.3921997737480384,
+          0.9497113668517292
+        ],
+        "valid_draws": 2000,
+        "numerator": 27891,
+        "denominator": 45761
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "strict_positive",
+      "ratio": {
+        "value": 2.923076923076923,
+        "ci95": [
+          1.4693398082124416,
+          6.382734489496824
+        ],
+        "valid_draws": 2000,
+        "numerator": 1064,
+        "denominator": 364
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "all_live",
+      "ratio": {
+        "value": 0.6200342432811989,
+        "ci95": [
+          0.4004053869747119,
+          0.9567495387977261
+        ],
+        "valid_draws": 2000,
+        "numerator": 32230,
+        "denominator": 51981
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "strict_positive",
+      "ratio": {
+        "value": 2.8426150121065374,
+        "ci95": [
+          1.3768768177194517,
+          6.316845598282255
+        ],
+        "valid_draws": 2000,
+        "numerator": 1174,
+        "denominator": 413
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "tokens": "all_live",
+      "ratio": {
+        "value": 0.05797420732430646,
+        "ci95": [
+          0.014572843754828927,
+          0.11903524968509303
+        ],
+        "valid_draws": 2000,
+        "numerator": 6842,
+        "denominator": 118018
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "tokens": "strict_positive",
+      "ratio": {
+        "value": 0.19115815691158156,
+        "ci95": [
+          0.0006580718545859169,
+          0.7156295920067105
+        ],
+        "valid_draws": 2000,
+        "numerator": 307,
+        "denominator": 1606
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "tokens": "all_live",
+      "ratio": {
+        "value": 0.05883009517289619,
+        "ci95": [
+          0.014671666810682401,
+          0.11944148631412856
+        ],
+        "valid_draws": 2000,
+        "numerator": 7906,
+        "denominator": 134387
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "tokens": "strict_positive",
+      "ratio": {
+        "value": 0.20689655172413793,
+        "ci95": [
+          0.0006111541055295939,
+          0.7805162257506879
+        ],
+        "valid_draws": 2000,
+        "numerator": 354,
+        "denominator": 1711
+      }
+    }
+  ]
+}

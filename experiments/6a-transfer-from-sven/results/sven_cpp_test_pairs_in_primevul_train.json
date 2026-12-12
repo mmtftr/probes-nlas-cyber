@@ -1,0 +1,17 @@
+{
+  "key": [
+    "dataset",
+    "language",
+    "split"
+  ],
+  "rule": "Either member has the same code as an eligible PrimeVul training function after removing all whitespace.",
+  "rows": [
+    {
+      "dataset": "sven",
+      "language": "C/C++",
+      "split": "test",
+      "pairs": 62,
+      "in_primevul_train": 41
+    }
+  ]
+}

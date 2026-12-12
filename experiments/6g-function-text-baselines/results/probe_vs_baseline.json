@@ -1,0 +1,3139 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "score",
+    "tokenizer",
+    "baseline"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.09098692033293698,
+        "ci95": [
+          -0.13156837098692029,
+          -0.051675386444708676
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.0023067776456598965,
+        "ci95": [
+          -0.043641498216409086,
+          0.0405035671819262
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.03978596908442322,
+        "ci95": [
+          -0.0031872770511296054,
+          0.08395541022592147
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.050558858501783654,
+        "ci95": [
+          0.013222354340071352,
+          0.08759393579072529
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.07862068965517244,
+        "ci95": [
+          -0.11805648038049944,
+          -0.040997027348394735
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.007134363852556502,
+        "ci95": [
+          -0.047968489892984516,
+          0.03567657550535074
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.03700356718192621,
+        "ci95": [
+          -0.005381093935790798,
+          0.08047562425683707
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.0564803804994054,
+        "ci95": [
+          0.020354934601664716,
+          0.09241438763376926
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.09127229488703925,
+        "ci95": [
+          -0.13242508917954823,
+          -0.05181747919143877
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.0025921521997621655,
+        "ci95": [
+          -0.045216409036860875,
+          0.0389809750297265
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.039500594530320954,
+        "ci95": [
+          -0.004210463733650449,
+          0.0819768133174791
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.050273483947681386,
+        "ci95": [
+          0.011412604042806238,
+          0.09208204518430443
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.0789060642092747,
+        "ci95": [
+          -0.11815160523186687,
+          -0.04130796670630199
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.007419738406658771,
+        "ci95": [
+          -0.04794530321046371,
+          0.03315398335315102
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.03671819262782394,
+        "ci95": [
+          -0.006398929845422113,
+          0.07893281807372178
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.056195005945303134,
+        "ci95": [
+          0.01885077288941734,
+          0.09519797859690847
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.019120095124851355,
+        "ci95": [
+          -0.06860998810939359,
+          0.028493460166468445
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.06956004756242573,
+        "ci95": [
+          0.028667063020214014,
+          0.11058382877526754
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.11165279429250885,
+        "ci95": [
+          0.06458382877526753,
+          0.1581456599286563
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.12242568370986928,
+        "ci95": [
+          0.07942925089179553,
+          0.16392687277051132
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.00675386444708681,
+        "ci95": [
+          -0.0519013079667063,
+          0.03845600475624254
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.06473246135552913,
+        "ci95": [
+          0.022876932223543405,
+          0.10625862068965512
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.10887039239001184,
+        "ci95": [
+          0.06363793103448272,
+          0.15431747919143882
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.12834720570749103,
+        "ci95": [
+          0.08630083234244942,
+          0.16854102259215217
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.0780499405469679,
+        "ci95": [
+          -0.1287068965517242,
+          -0.027614149821640958
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.010630202140309186,
+        "ci95": [
+          -0.033438168846611105,
+          0.054127229488703986
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.052722948870392305,
+        "ci95": [
+          0.0062722948870392314,
+          0.0996117717003567
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.06349583828775274,
+        "ci95": [
+          0.019689060642092755,
+          0.10953864447086797
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.06568370986920335,
+        "ci95": [
+          -0.11122889417360288,
+          -0.019156361474435248
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.00580261593341258,
+        "ci95": [
+          -0.03859809750297264,
+          0.0488745541022592
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.049940546967895294,
+        "ci95": [
+          0.003195600475624256,
+          0.09660642092746724
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.06941736028537449,
+        "ci95": [
+          0.02703388822829968,
+          0.11264625445897727
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.023590963139120125,
+        "ci95": [
+          -0.016538644470868023,
+          0.06366587395957188
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.11227110582639721,
+        "ci95": [
+          0.07354756242568378,
+          0.1501819262782401
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.15436385255648033,
+        "ci95": [
+          0.11272057074910817,
+          0.19511177170035657
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.16513674197384076,
+        "ci95": [
+          0.12384898929845424,
+          0.20911355529131975
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.03595719381688467,
+        "ci95": [
+          0.00027645659928646535,
+          0.07225505350772887
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.1074435196195006,
+        "ci95": [
+          0.06800475624256837,
+          0.14751783590963133
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.15158145065398332,
+        "ci95": [
+          0.11226634958382874,
+          0.191257431629013
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.1710582639714625,
+        "ci95": [
+          0.1299381688466112,
+          0.21269916765755048
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.02701545778834713,
+        "ci95": [
+          -0.06951902497027353,
+          0.015537455410225961
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.061664684898929956,
+        "ci95": [
+          0.02250416171224732,
+          0.10162663495838285
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.10375743162901307,
+        "ci95": [
+          0.060258620689655235,
+          0.14742033293697973
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.1145303210463735,
+        "ci95": [
+          0.0770273483947681,
+          0.15436623067776462
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.014649227110582586,
+        "ci95": [
+          -0.05322294887039243,
+          0.024400118906064264
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.05683709869203335,
+        "ci95": [
+          0.017952437574316242,
+          0.09587039239001191
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.10097502972651606,
+        "ci95": [
+          0.057834720570749086,
+          0.14250059453032102
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.12045184304399525,
+        "ci95": [
+          0.0838733650416171,
+          0.15850535077288938
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.02373365041617126,
+        "ci95": [
+          -0.022687277051129606,
+          0.06892568370986918
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.11241379310344835,
+        "ci95": [
+          0.07279250891795486,
+          0.1516831153388822
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.15450653983353146,
+        "ci95": [
+          0.11388406658739597,
+          0.19678953626634954
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.1652794292508919,
+        "ci95": [
+          0.11940428061831151,
+          0.21220332936979788
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.036099881093935804,
+        "ci95": [
+          -0.006543400713436387,
+          0.07926813317479192
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.10758620689655174,
+        "ci95": [
+          0.06589714625445901,
+          0.14884839476813325
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.15172413793103445,
+        "ci95": [
+          0.10947919143876335,
+          0.19356064209274665
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.17120095124851364,
+        "ci95": [
+          0.12575505350772886,
+          0.21867181926278242
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.0010939357907252534,
+        "ci95": [
+          -0.043388228299643325,
+          0.03840903686087998
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08758620689655183,
+        "ci95": [
+          0.0517205707491082,
+          0.12264090368608796
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.12967895362663495,
+        "ci95": [
+          0.08796492271105827,
+          0.17048989298454215
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.14045184304399538,
+        "ci95": [
+          0.10373305588585018,
+          0.1798192627824018
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.011272294887039291,
+        "ci95": [
+          -0.02666587395957196,
+          0.04628834720570746
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08275862068965523,
+        "ci95": [
+          0.04603804994054688,
+          0.11800297265160527
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.12689655172413794,
+        "ci95": [
+          0.08582520808561231,
+          0.16681926278240183
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.14637336504161713,
+        "ci95": [
+          0.11067776456599288,
+          0.18490368608799046
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.07058263971462553,
+        "ci95": [
+          0.03271938168846612,
+          0.10970511296076096
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.15926278240190261,
+        "ci95": [
+          0.12387217598097505,
+          0.19223008323424493
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.20135552913198573,
+        "ci95": [
+          0.1605416171224733,
+          0.23898275862068957
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.21212841854934616,
+        "ci95": [
+          0.17530796670630203,
+          0.25167776456599283
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.08294887039239007,
+        "ci95": [
+          0.04940487514863261,
+          0.11845778834720574
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.154435196195006,
+        "ci95": [
+          0.11730321046373367,
+          0.18984601664684894
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.19857312722948872,
+        "ci95": [
+          0.15804340071343637,
+          0.23610107015457785
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.2180499405469679,
+        "ci95": [
+          0.18080856123662314,
+          0.2557722948870392
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.0048513674197383505,
+        "ci95": [
+          -0.04042271105826391,
+          0.04818430439952434
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.09353151010701544,
+        "ci95": [
+          0.05498216409036871,
+          0.13061058263971462
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.13562425683709856,
+        "ci95": [
+          0.09073483947681331,
+          0.17807609988109402
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.146397146254459,
+        "ci95": [
+          0.11055172413793105,
+          0.18426397146254453
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.017217598097502895,
+        "ci95": [
+          -0.022379310344827576,
+          0.05600951248513664
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08870392390011883,
+        "ci95": [
+          0.04963139120095128,
+          0.12537693222354346
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.13284185493460154,
+        "ci95": [
+          0.08930796670630196,
+          0.17389120095124855
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.15231866825208074,
+        "ci95": [
+          0.11493222354340075,
+          0.1887080856123662
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.08608799048751492,
+        "ci95": [
+          0.046706302021403134,
+          0.12732758620689655
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.174768133174792,
+        "ci95": [
+          0.14119738406658736,
+          0.20718311533888226
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.21686087990487513,
+        "ci95": [
+          0.1767164090368608,
+          0.25618073721759804
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.22763376932223556,
+        "ci95": [
+          0.1878436385255648,
+          0.2678727705112961
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.09845422116527947,
+        "ci95": [
+          0.0603466111771701,
+          0.13757728894173604
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.1699405469678954,
+        "ci95": [
+          0.13425743162901302,
+          0.20380796670630197
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.21407847800237811,
+        "ci95": [
+          0.17394589774078473,
+          0.25293816884661113
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.2335552913198573,
+        "ci95": [
+          0.19535315101070155,
+          0.27153567181926275
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.018787158145065375,
+        "ci95": [
+          -0.026385850178359,
+          0.06062068965517247
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.10746730083234246,
+        "ci95": [
+          0.067628418549346,
+          0.14613674197384066
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.14956004756242558,
+        "ci95": [
+          0.10153745541022595,
+          0.19465814506539827
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.160332936979786,
+        "ci95": [
+          0.12218192627824026,
+          0.20178953626634957
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.03115338882282992,
+        "ci95": [
+          -0.012570154577883456,
+          0.07101070154577882
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.10263971462544585,
+        "ci95": [
+          0.05902378121284187,
+          0.1426521997621878
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.14677764565992857,
+        "ci95": [
+          0.09883353151010707,
+          0.19122473246135552
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.16625445897740776,
+        "ci95": [
+          0.12532580261593337,
+          0.20797027348394767
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.2535552913198572,
+        "ci95": [
+          -0.30397443519619494,
+          -0.20113674197384074
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.16487514863258013,
+        "ci95": [
+          -0.2126831153388823,
+          -0.11809036860879907
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.12278240190249701,
+        "ci95": [
+          -0.16695838287752673,
+          -0.07911712247324619
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.11200951248513658,
+        "ci95": [
+          -0.15736206896551724,
+          -0.06672948870392396
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.24118906064209267,
+        "ci95": [
+          -0.2909673008323424,
+          -0.19043519619500593
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.16970273483947673,
+        "ci95": [
+          -0.2169322235434007,
+          -0.12147205707491077
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.12556480380499402,
+        "ci95": [
+          -0.17006480380499397,
+          -0.08180321046373369
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.10608799048751483,
+        "ci95": [
+          -0.14865814506539832,
+          -0.06473186682520808
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.20573127229488697,
+        "ci95": [
+          -0.2502294887039239,
+          -0.15967538644470877
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.11705112960760988,
+        "ci95": [
+          -0.15555350772889417,
+          -0.07823781212841857
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.07495838287752676,
+        "ci95": [
+          -0.11129904875148636,
+          -0.039117122473246155
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.06418549346016633,
+        "ci95": [
+          -0.09955410225921518,
+          -0.02474375743162904
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.19336504161712242,
+        "ci95": [
+          -0.2370998810939358,
+          -0.14924019024970278
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.12187871581450649,
+        "ci95": [
+          -0.1607187871581451,
+          -0.08201545778834726
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.07774078478002378,
+        "ci95": [
+          -0.11188228299643287,
+          -0.04316290130796674
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.058263971462544584,
+        "ci95": [
+          -0.09243995243757426,
+          -0.022447086801426985
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.18349583828775262,
+        "ci95": [
+          -0.22835552913198576,
+          -0.13784958382877527
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.09481569560047554,
+        "ci95": [
+          -0.13284839476813318,
+          -0.05583709869203322
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.052722948870392417,
+        "ci95": [
+          -0.08897324613555285,
+          -0.017209274673008403
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.041950059453031985,
+        "ci95": [
+          -0.07717122473246144,
+          -0.0066819262782402
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.17112960760998808,
+        "ci95": [
+          -0.2150802615933413,
+          -0.12543638525564815
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.09964328180737214,
+        "ci95": [
+          -0.13907431629013078,
+          -0.05908977407847806
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.05550535077288943,
+        "ci95": [
+          -0.09099702734839477,
+          -0.020213436385255676
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.03602853745541024,
+        "ci95": [
+          -0.07082699167657548,
+          -0.0019494649227110171
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.1722473246135553,
+        "ci95": [
+          -0.21621997621878722,
+          -0.12467954815695607
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.08356718192627821,
+        "ci95": [
+          -0.11579131985731268,
+          -0.04889417360285375
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.04147443519619509,
+        "ci95": [
+          -0.07391319857312731,
+          -0.005580856123662318
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.03070154577883466,
+        "ci95": [
+          -0.0679922711058264,
+          0.011249702734839414
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.15988109393579075,
+        "ci95": [
+          -0.20336504161712254,
+          -0.11212841854934608
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.08839476813317482,
+        "ci95": [
+          -0.12197443519619496,
+          -0.05272057074910813
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.0442568370986921,
+        "ci95": [
+          -0.07689120095124859,
+          -0.010106420927467209
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.024780023781212912,
+        "ci95": [
+          -0.060428656361474396,
+          0.013509512485136748
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.16175980975029725,
+        "ci95": [
+          -0.20376397146254457,
+          -0.11938168846611175
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.07307966706302016,
+        "ci95": [
+          -0.10832342449464927,
+          -0.03561712247324617
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.03098692033293704,
+        "ci95": [
+          -0.06504340071343638,
+          0.004518430439952481
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.02021403091557661,
+        "ci95": [
+          -0.05260404280618314,
+          0.015198573127229444
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.1493935790725327,
+        "ci95": [
+          -0.19068133174791924,
+          -0.10753745541022594
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.07790725326991677,
+        "ci95": [
+          -0.11439357907253273,
+          -0.040138525564803865
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": -0.03376932223543405,
+        "ci95": [
+          -0.06818430439952437,
+          0.0006908442330559002
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": -0.01429250891795486,
+        "ci95": [
+          -0.04547740784780024,
+          0.019690844233055893
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.11583828775267535,
+        "ci95": [
+          -0.16157134363852554,
+          -0.06936979785969088
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.027158145065398265,
+        "ci95": [
+          -0.06425743162901316,
+          0.01173008323424498
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.014934601664684855,
+        "ci95": [
+          -0.021407847800237766,
+          0.0535315101070154
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.025707491082045286,
+        "ci95": [
+          -0.00908501783590972,
+          0.06344887039238996
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": -0.1034720570749108,
+        "ci95": [
+          -0.14677883472057066,
+          -0.05911117717003574
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": -0.03198573127229487,
+        "ci95": [
+          -0.07135374554102258,
+          0.009063614744351923
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.012152199762187843,
+        "ci95": [
+          -0.023901307966706233,
+          0.05094173602853741
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "verbalized_p_yes",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.031629013079667034,
+        "ci95": [
+          -0.0003864447086801556,
+          0.06766111771700353
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.028584362672185226,
+        "ci95": [
+          0.008149869273195942,
+          0.04774161362145585
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.09010448905682689,
+        "ci95": [
+          0.06791488437837785,
+          0.11415891390508213
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.09142099574098539,
+        "ci95": [
+          0.0690353008564222,
+          0.11543488604133373
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.08500013857965105,
+        "ci95": [
+          0.06285695808427487,
+          0.10800493805489605
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.026708918062471665,
+        "ci95": [
+          0.0066220286213171916,
+          0.04493999501113253
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.09256658752228819,
+        "ci95": [
+          0.06973304939902623,
+          0.11765239142284346
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.09301928104877089,
+        "ci95": [
+          0.07087887214641399,
+          0.1167023124324424
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.08686634454596692,
+        "ci95": [
+          0.06420972644376897,
+          0.11156412542382273
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.011843940835727595,
+        "ci95": [
+          -0.00588097393778701,
+          0.029542525475559148
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.07336406722036926,
+        "ci95": [
+          0.05433061409262667,
+          0.0954732957012592
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.07468057390452776,
+        "ci95": [
+          0.05555565820714891,
+          0.0973234495246717
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.06825971674319342,
+        "ci95": [
+          0.04867656433329336,
+          0.0889277168540571
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.009968496226014034,
+        "ci95": [
+          -0.007502817786236254,
+          0.026175155440175145
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.07582616568583056,
+        "ci95": [
+          0.05587450688740864,
+          0.09791784074426509
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.07627885921231325,
+        "ci95": [
+          0.057125303720401685,
+          0.09784670319010354
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.07012592270950929,
+        "ci95": [
+          0.05116764904241462,
+          0.09093896952171546
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.056170951857429374,
+        "ci95": [
+          0.03740946129470352,
+          0.07504330614092629
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.11769107824207103,
+        "ci95": [
+          0.09505559353664512,
+          0.14245075803069077
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.11900758492622954,
+        "ci95": [
+          0.09689685516578743,
+          0.14427250302565575
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.1125867277648952,
+        "ci95": [
+          0.09063455622176439,
+          0.1360759786033019
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.05429550724771581,
+        "ci95": [
+          0.036520126384641735,
+          0.07229480973013917
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.12015317670753234,
+        "ci95": [
+          0.09695852311046649,
+          0.14568601546548898
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.12060587023401503,
+        "ci95": [
+          0.09875416893783319,
+          0.14493052540165
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.11445293373121107,
+        "ci95": [
+          0.09203051523914228,
+          0.13901259689027262
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.025175303258469506,
+        "ci95": [
+          0.004864030265795733,
+          0.04572701194556585
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08669542964311117,
+        "ci95": [
+          0.06341728180633961,
+          0.11294426326438228
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.08801193632726967,
+        "ci95": [
+          0.06569991962380246,
+          0.11292971240103107
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.08159107916593533,
+        "ci95": [
+          0.0572739303960606,
+          0.10671302925878363
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.023299858648755944,
+        "ci95": [
+          0.002852893081179975,
+          0.0432829288347299
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08915752810857247,
+        "ci95": [
+          0.06598689498434056,
+          0.1164085235723986
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.08961022163505517,
+        "ci95": [
+          0.06670854851673583,
+          0.11520599865115806
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.0834572851322512,
+        "ci95": [
+          0.05972274831163786,
+          0.10915006790402894
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.02775288476640092,
+        "ci95": [
+          0.008416404135216823,
+          0.0457841760515886
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08927301115104258,
+        "ci95": [
+          0.06767167709093604,
+          0.11256859692722727
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.09058951783520108,
+        "ci95": [
+          0.07016957529956301,
+          0.11306274886595648
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.08416866067386675,
+        "ci95": [
+          0.06347536977670197,
+          0.10525586422889663
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.02587744015668736,
+        "ci95": [
+          0.007434220859009047,
+          0.0436299553773524
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.09173510961650388,
+        "ci95": [
+          0.06995962712835253,
+          0.11495424561857334
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.09218780314298658,
+        "ci95": [
+          0.07153215971766712,
+          0.11406514167459644
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.08603486664018262,
+        "ci95": [
+          0.06479314677432771,
+          0.10821315398046949
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.021119538806921523,
+        "ci95": [
+          0.0020255725649244802,
+          0.039680550807919365
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08263966519156318,
+        "ci95": [
+          0.06096061104387436,
+          0.10597867259171659
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.08395617187572169,
+        "ci95": [
+          0.062425166988479414,
+          0.10707668535952186
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.07753531471438735,
+        "ci95": [
+          0.05599865115806394,
+          0.09818934137711212
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.01924409419720796,
+        "ci95": [
+          0.00016721944549656688,
+          0.037513511515968934
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.08510176365702449,
+        "ci95": [
+          0.06335826997163738,
+          0.10843823043024359
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.08555445718350718,
+        "ci95": [
+          0.06433779713786823,
+          0.1076822784342347
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.07940152068070322,
+        "ci95": [
+          0.05765479347012679,
+          0.10138845261961726
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.057602941584057765,
+        "ci95": [
+          0.03682719579456954,
+          0.0783486617825038
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.11912306796869943,
+        "ci95": [
+          0.09707365970380906,
+          0.14418069400689204
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.12043957465285793,
+        "ci95": [
+          0.09881202594211061,
+          0.14509324100849028
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.11401871749152359,
+        "ci95": [
+          0.09107200598664093,
+          0.1378325911623137
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.055727496974344204,
+        "ci95": [
+          0.03593220221542671,
+          0.07607006587152733
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.12158516643416073,
+        "ci95": [
+          0.09917106272115006,
+          0.14738430908805353
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.12203785996064342,
+        "ci95": [
+          0.10095758538816162,
+          0.14609840541014954
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_primed",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.11588492345783946,
+        "ci95": [
+          0.09382304302436234,
+          0.14014710229949826
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.04681220609565695,
+        "ci95": [
+          0.027336452915253946,
+          0.06638438761652243
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.10833233248029861,
+        "ci95": [
+          0.08762183460980585,
+          0.1317261943256252
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.10964883916445711,
+        "ci95": [
+          0.08897645069797948,
+          0.13306937759259432
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "qwen",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.10322798200312278,
+        "ci95": [
+          0.08081410925619675,
+          0.12634214391958676
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "token_bag",
+      "delta": {
+        "value": 0.04493676148594339,
+        "ci95": [
+          0.027207458356814797,
+          0.06244999584261044
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_char48",
+      "delta": {
+        "value": 0.11079443094575991,
+        "ci95": [
+          0.08931874243586066,
+          0.13450182925139276
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_causal_char",
+      "delta": {
+        "value": 0.11124712447224261,
+        "ci95": [
+          0.08981774466237372,
+          0.13387752792379973
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "score": "assistant_neutral",
+      "tokenizer": "gemma",
+      "baseline": "max_pooled_unigram",
+      "delta": {
+        "value": 0.10509418796943865,
+        "ci95": [
+          0.08287040031041841,
+          0.12851715154146762
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

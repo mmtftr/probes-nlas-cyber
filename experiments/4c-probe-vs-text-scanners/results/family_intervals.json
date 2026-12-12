@@ -1,0 +1,6029 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head",
+    "slice",
+    "training",
+    "scanner"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 20000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "family": {
+    "name": "every probe-against-scanner comparison of 4c",
+    "size": 300,
+    "correction": "Bonferroni"
+  },
+  "draws_used": {
+    "ci95": 10000,
+    "ci_family": 10000
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.01721765307126011,
+        "ci95": [
+          -0.024057026784913213,
+          0.06474411019644781
+        ],
+        "ci_family": [
+          -0.05905391765239206,
+          0.10937464639517681
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.005700648685314613,
+        "ci95": [
+          -0.04193526946943578,
+          0.05672026720183932
+        ],
+        "ci_family": [
+          -0.09690200247916897,
+          0.10010579521483551
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09232995415769196,
+        "ci95": [
+          0.049557292085969824,
+          0.12768558028186314
+        ],
+        "ci_family": [
+          0.0038389397753460764,
+          0.15617057151201225
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.09943481256500708,
+        "ci95": [
+          0.026013934914634614,
+          0.1720836082777076
+        ],
+        "ci_family": [
+          -0.022830906421296975,
+          0.23718703640412378
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.037329537301281634,
+        "ci95": [
+          -0.020026702996183955,
+          0.09612907123478215
+        ],
+        "ci_family": [
+          -0.0710629763863513,
+          0.14839272939058298
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1318552936584868,
+        "ci95": [
+          0.07419579646413764,
+          0.1821922661190973
+        ],
+        "ci_family": [
+          0.030155565654267098,
+          0.22279457706413214
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.14524186979819814,
+        "ci95": [
+          0.04992129763482587,
+          0.23765236368581408
+        ],
+        "ci_family": [
+          -0.026591241583164702,
+          0.31919049154843493
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.12663984950272467,
+        "ci95": [
+          0.033995890073822206,
+          0.22694900469137289
+        ],
+        "ci_family": [
+          -0.03783249207881191,
+          0.3363896858576013
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.08232564035826762,
+        "ci95": [
+          0.008675584831802445,
+          0.15052969443394656
+        ],
+        "ci_family": [
+          -0.05100747325329881,
+          0.20608524147941726
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.11507776676236692,
+        "ci95": [
+          0.02858545490642995,
+          0.20287237380893844
+        ],
+        "ci_family": [
+          -0.03615105870211982,
+          0.2867949165814989
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.13072738222881908,
+        "ci95": [
+          0.038289106964928835,
+          0.2236076481175316
+        ],
+        "ci_family": [
+          -0.03819602531397783,
+          0.3205627728312606
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.03451782675426174,
+        "ci95": [
+          -0.04505739479036972,
+          0.10527141901850114
+        ],
+        "ci_family": [
+          -0.1009048590397345,
+          0.15458605430614086
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.021546949898986312,
+        "ci95": [
+          -0.05986978976806934,
+          0.021104838111856893
+        ],
+        "ci_family": [
+          -0.09173442084186564,
+          0.06290142887996254
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.025522072512260685,
+        "ci95": [
+          -0.07929624796669328,
+          0.032496290749599706
+        ],
+        "ci_family": [
+          -0.12635138183749406,
+          0.0839792458291391
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09785722493429172,
+        "ci95": [
+          0.04943664570508637,
+          0.13542686437978002
+        ],
+        "ci_family": [
+          -0.006233779089232835,
+          0.1613019525867629
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.016302168091826275,
+        "ci95": [
+          -0.06253324056587026,
+          0.03348413300685696
+        ],
+        "ci_family": [
+          -0.10200692991251491,
+          0.07645677539573842
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.014249093450416583,
+        "ci95": [
+          -0.07552596599023825,
+          0.0533736631423015
+        ],
+        "ci_family": [
+          -0.12436621473960136,
+          0.10455142125736169
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09380257045181639,
+        "ci95": [
+          0.04712119039182015,
+          0.12931539790026808
+        ],
+        "ci_family": [
+          -0.007558520389104982,
+          0.15259859527513342
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.004076708504224591,
+        "ci95": [
+          -0.039435581166382655,
+          0.05234745678630834
+        ],
+        "ci_family": [
+          -0.07728812710637166,
+          0.08991987806685166
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.007440295881720904,
+        "ci95": [
+          -0.05623277146371486,
+          0.0450540929915446
+        ],
+        "ci_family": [
+          -0.11392289271283267,
+          0.0925469849320536
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.07918900959065645,
+        "ci95": [
+          0.03740263994288058,
+          0.1141304915772776
+        ],
+        "ci_family": [
+          -0.004384397556272806,
+          0.14307436691455486
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.08629386799797156,
+        "ci95": [
+          0.02476868327019549,
+          0.14748616097132397
+        ],
+        "ci_family": [
+          -0.020942544302420704,
+          0.20044078973344173
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.024188592734246117,
+        "ci95": [
+          -0.02779116752994364,
+          0.0795672474437463
+        ],
+        "ci_family": [
+          -0.07885083853475103,
+          0.12268483614895813
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.11871434909145129,
+        "ci95": [
+          0.0647659017455415,
+          0.1633475144941322
+        ],
+        "ci_family": [
+          0.019640023254020478,
+          0.20425519351581928
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.0664074411714583,
+        "ci95": [
+          -0.018497088365860535,
+          0.1651693783361563
+        ],
+        "ci_family": [
+          -0.10797901276887999,
+          0.2500570666811506
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.04780542087598483,
+        "ci95": [
+          -0.04732201031415613,
+          0.1546325426224726
+        ],
+        "ci_family": [
+          -0.10993959702405559,
+          0.2568709502672911
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.003491211731527777,
+        "ci95": [
+          -0.06185134506524271,
+          0.07262181779068365
+        ],
+        "ci_family": [
+          -0.11378661216213115,
+          0.15490842324715928
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03624333813562708,
+        "ci95": [
+          -0.04462538775960651,
+          0.12391513773786367
+        ],
+        "ci_family": [
+          -0.11280179836381994,
+          0.20737944135780212
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.05189295360207924,
+        "ci95": [
+          -0.03270699925235895,
+          0.14622034663386815
+        ],
+        "ci_family": [
+          -0.1103423306776862,
+          0.23217702056295428
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": -0.0443166018724781,
+        "ci95": [
+          -0.11091555173523979,
+          0.017888885106932727
+        ],
+        "ci_family": [
+          -0.15657208368558925,
+          0.08630475166705513
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.013784548484765513,
+        "ci95": [
+          -0.02656480848463376,
+          0.057316584553659775
+        ],
+        "ci_family": [
+          -0.06313597792017354,
+          0.09526940587802862
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.00980942587149114,
+        "ci95": [
+          -0.042288860320216504,
+          0.06718469290493045
+        ],
+        "ci_family": [
+          -0.09518870779659595,
+          0.11634722282720517
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13318872331804354,
+        "ci95": [
+          0.08795607075593098,
+          0.16926064207582228
+        ],
+        "ci_family": [
+          0.03438188657873841,
+          0.19759673458873284
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.01902933029192555,
+        "ci95": [
+          -0.028754808536132898,
+          0.07135875018841167
+        ],
+        "ci_family": [
+          -0.07560666703092969,
+          0.11155174419704154
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.02108240493333524,
+        "ci95": [
+          -0.03923052350013942,
+          0.08954939455296924
+        ],
+        "ci_family": [
+          -0.09386409384086268,
+          0.14369675004473517
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12913406883556822,
+        "ci95": [
+          0.08554608057172791,
+          0.16404065362924913
+        ],
+        "ci_family": [
+          0.031884887746625304,
+          0.191878953772918
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.02589851240984442,
+        "ci95": [
+          -0.022539753114791616,
+          0.08139229666172687
+        ],
+        "ci_family": [
+          -0.06314058150205241,
+          0.1279416244386503
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.014381508023898926,
+        "ci95": [
+          -0.03732489624182408,
+          0.06999021598892917
+        ],
+        "ci_family": [
+          -0.09385416016463191,
+          0.12069528686706042
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.10101081349627627,
+        "ci95": [
+          0.059946341574354876,
+          0.1369442536119643
+        ],
+        "ci_family": [
+          0.024383483799300464,
+          0.1672543417715109
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.10811567190359139,
+        "ci95": [
+          0.033539509714496846,
+          0.18275588314213348
+        ],
+        "ci_family": [
+          -0.02378564028950914,
+          0.24707310842280825
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.04601039663986595,
+        "ci95": [
+          -0.015573548422296633,
+          0.11355114130135252
+        ],
+        "ci_family": [
+          -0.06434991786880395,
+          0.18029733356596356
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.14053615299707112,
+        "ci95": [
+          0.08523723058316747,
+          0.19023450967067645
+        ],
+        "ci_family": [
+          0.03837658077192544,
+          0.24043509194659596
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.12251715696765503,
+        "ci95": [
+          -0.005671677992501566,
+          0.2471683745271637
+        ],
+        "ci_family": [
+          -0.14295450442100435,
+          0.3660673017798431
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.10391513667218155,
+        "ci95": [
+          -0.00800960415641348,
+          0.21780293471215112
+        ],
+        "ci_family": [
+          -0.12101198270089765,
+          0.3451811825802503
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.0596009275277245,
+        "ci95": [
+          -0.010335851000957649,
+          0.1267722678923455
+        ],
+        "ci_family": [
+          -0.06592715695397632,
+          0.21036888638121518
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.0923530539318238,
+        "ci95": [
+          -0.021062315019542723,
+          0.19932081638215432
+        ],
+        "ci_family": [
+          -0.1186392269943632,
+          0.29289396247250904
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.10800266939827596,
+        "ci95": [
+          -0.006585245573515094,
+          0.21347905141600637
+        ],
+        "ci_family": [
+          -0.12215234452745649,
+          0.3039341870913302
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.011793113923718623,
+        "ci95": [
+          -0.06310930092209176,
+          0.08266321346958173
+        ],
+        "ci_family": [
+          -0.11676159178597185,
+          0.14770390738470596
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.010595161314437274,
+        "ci95": [
+          -0.0341707667292903,
+          0.06554563754014403
+        ],
+        "ci_family": [
+          -0.06252263382518576,
+          0.11544671271939136
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0066200387011629,
+        "ci95": [
+          -0.05013948086742379,
+          0.07766565185132913
+        ],
+        "ci_family": [
+          -0.08875527736484062,
+          0.14322033788523528
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1299993361477153,
+        "ci95": [
+          0.08147299190948123,
+          0.17175235274855352
+        ],
+        "ci_family": [
+          0.03201562073531562,
+          0.21093383595093632
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.01583994312159731,
+        "ci95": [
+          -0.03757924468084899,
+          0.08233976531881838
+        ],
+        "ci_family": [
+          -0.06894120946123476,
+          0.13472610682105837
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.017893017763007002,
+        "ci95": [
+          -0.04816470353884742,
+          0.1012998636530058
+        ],
+        "ci_family": [
+          -0.08915087297121627,
+          0.1731505274282947
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12594468166523998,
+        "ci95": [
+          0.07864705001334868,
+          0.16897239232497827
+        ],
+        "ci_family": [
+          0.03300603942684156,
+          0.21023458736632433
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.038668263350264964,
+        "ci95": [
+          -0.00905702246771361,
+          0.09153956597147365
+        ],
+        "ci_family": [
+          -0.0561034055738676,
+          0.14027298603713434
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.02715125896431947,
+        "ci95": [
+          -0.028163628165388387,
+          0.08297593919433882
+        ],
+        "ci_family": [
+          -0.09357713688866626,
+          0.13027956369970334
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.11378056443669682,
+        "ci95": [
+          0.06544103601184394,
+          0.15273019447046698
+        ],
+        "ci_family": [
+          0.013915924727073125,
+          0.18664158049633514
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.12088542284401194,
+        "ci95": [
+          0.04918490735762325,
+          0.19269152253379626
+        ],
+        "ci_family": [
+          -0.005243881642077768,
+          0.2596335879789213
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.05878014758028649,
+        "ci95": [
+          -0.0037730496936328227,
+          0.12338443557267365
+        ],
+        "ci_family": [
+          -0.06725982785079739,
+          0.17289287700115483
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.15330590393749166,
+        "ci95": [
+          0.09316594592086173,
+          0.20371445582398603
+        ],
+        "ci_family": [
+          0.042148221824759226,
+          0.2484060669011665
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.16156576931390104,
+        "ci95": [
+          0.061852291860905746,
+          0.27031854421050816
+        ],
+        "ci_family": [
+          -0.015554142980073793,
+          0.3828570313857345
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.14296374901842757,
+        "ci95": [
+          0.043917180879240965,
+          0.25753806421351455
+        ],
+        "ci_family": [
+          -0.034311936815063206,
+          0.40383428509654423
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09864953987397052,
+        "ci95": [
+          0.0318167931311963,
+          0.1710059453333256
+        ],
+        "ci_family": [
+          -0.016462752334956025,
+          0.2645714495316389
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.13140166627806982,
+        "ci95": [
+          0.03720088475298346,
+          0.23210107567538135
+        ],
+        "ci_family": [
+          -0.04928345405924893,
+          0.3292190064124573
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.14705128174452198,
+        "ci95": [
+          0.051330458283088826,
+          0.2516754183625672
+        ],
+        "ci_family": [
+          -0.031781240173183595,
+          0.379552305319845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.05084172626996464,
+        "ci95": [
+          -0.018895335389713337,
+          0.11750971108096632
+        ],
+        "ci_family": [
+          -0.06948119028483894,
+          0.19677948952315444
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.01852816579069394,
+        "ci95": [
+          -0.0321823289070774,
+          0.06873649009067462
+        ],
+        "ci_family": [
+          -0.08999225088848968,
+          0.10778656946155146
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.014553043177419567,
+        "ci95": [
+          -0.04976783584498868,
+          0.08014900169017604
+        ],
+        "ci_family": [
+          -0.12173751561008135,
+          0.1365855019062116
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13793234062397197,
+        "ci95": [
+          0.07637134706631675,
+          0.18189691200573535
+        ],
+        "ci_family": [
+          -0.011396031894269416,
+          0.21129532639300744
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.023772947597853977,
+        "ci95": [
+          -0.03579972773058699,
+          0.08333899342418648
+        ],
+        "ci_family": [
+          -0.10138664697868681,
+          0.12787254742063564
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.02582602223926367,
+        "ci95": [
+          -0.047267795045877616,
+          0.10244235408529132
+        ],
+        "ci_family": [
+          -0.12083249072444605,
+          0.16502001359577922
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13387768614149664,
+        "ci95": [
+          0.07324149479590912,
+          0.17719845058890119
+        ],
+        "ci_family": [
+          -0.005971791252753604,
+          0.20705811798820764
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.04752242772902604,
+        "ci95": [
+          0.004353350032535762,
+          0.09802434037421225
+        ],
+        "ci_family": [
+          -0.02135550539247878,
+          0.14260933095389264
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.036005423343080545,
+        "ci95": [
+          -0.00994917914849452,
+          0.08817260158073077
+        ],
+        "ci_family": [
+          -0.05399504024909439,
+          0.1455436507464598
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1226347288154579,
+        "ci95": [
+          0.08152360024903536,
+          0.1614497629067958
+        ],
+        "ci_family": [
+          0.04837208868306949,
+          0.19185208982481686
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.129739587222773,
+        "ci95": [
+          0.0481823577019932,
+          0.21244595817592438
+        ],
+        "ci_family": [
+          -0.0060185525638401,
+          0.27868181429739064
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.06763431195904757,
+        "ci95": [
+          0.0070428438784245,
+          0.13801320140671108
+        ],
+        "ci_family": [
+          -0.03306012426099836,
+          0.21340469434147383
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.16216006831625274,
+        "ci95": [
+          0.09920800932910828,
+          0.21873315783642405
+        ],
+        "ci_family": [
+          0.05135612217474993,
+          0.26455327194834793
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.14703969473753137,
+        "ci95": [
+          0.03251625723382664,
+          0.27107327574134527
+        ],
+        "ci_family": [
+          -0.056492296792776175,
+          0.40801887905504086
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1284376744420579,
+        "ci95": [
+          0.029053911780750587,
+          0.24642274224908964
+        ],
+        "ci_family": [
+          -0.056456530918546355,
+          0.39560719377774795
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.08412346529760084,
+        "ci95": [
+          0.02064396793797295,
+          0.1556854297530518
+        ],
+        "ci_family": [
+          -0.02222676719727612,
+          0.23544221465341708
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.11687559170170014,
+        "ci95": [
+          0.010805235136517636,
+          0.22993771926341577
+        ],
+        "ci_family": [
+          -0.09240909691516976,
+          0.3409588078454075
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1325252071681523,
+        "ci95": [
+          0.03514972306260443,
+          0.24050229965451536
+        ],
+        "ci_family": [
+          -0.04314386669755988,
+          0.38078053094371334
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.036315651693594964,
+        "ci95": [
+          -0.028172252045542637,
+          0.10258696457625818
+        ],
+        "ci_family": [
+          -0.062295149424758424,
+          0.17201629462184817
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.030655449049064254,
+        "ci95": [
+          -0.011052826582666212,
+          0.08457538465388097
+        ],
+        "ci_family": [
+          -0.03381116250716658,
+          0.13923587585847985
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.02668032643578988,
+        "ci95": [
+          -0.028359549657834514,
+          0.09729440371937582
+        ],
+        "ci_family": [
+          -0.05717445402607988,
+          0.16482341670476008
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.15005962388234229,
+        "ci95": [
+          0.10125071317951373,
+          0.1922165606278237
+        ],
+        "ci_family": [
+          0.0694017901981564,
+          0.2275274170638813
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03590023085622429,
+        "ci95": [
+          -0.014022332955279776,
+          0.10016790978820489
+        ],
+        "ci_family": [
+          -0.035879934636229974,
+          0.1657640889304319
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.03795330549763398,
+        "ci95": [
+          -0.02584142666067128,
+          0.12135115846870441
+        ],
+        "ci_family": [
+          -0.0555838824347446,
+          0.20465570989979695
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.14600496939986696,
+        "ci95": [
+          0.0977137815599452,
+          0.19074328688862105
+        ],
+        "ci_family": [
+          0.06486046261784087,
+          0.229433111704318
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03675017095231059,
+        "ci95": [
+          -0.010671120939719404,
+          0.09040219908879822
+        ],
+        "ci_family": [
+          -0.05258786141983582,
+          0.14131781029028714
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.025233166566365095,
+        "ci95": [
+          -0.028277611341069906,
+          0.08171325314018117
+        ],
+        "ci_family": [
+          -0.08876544750573057,
+          0.13131578181658118
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.11186247203874244,
+        "ci95": [
+          0.06870395332481316,
+          0.1469992590896552
+        ],
+        "ci_family": [
+          0.02044619586970531,
+          0.17664859223371127
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.11896733044605756,
+        "ci95": [
+          0.05135987063010599,
+          0.1857473412601722
+        ],
+        "ci_family": [
+          0.003914596480242005,
+          0.24341117858636704
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.056862055182332116,
+        "ci95": [
+          -0.0017543912185964403,
+          0.1183079186837881
+        ],
+        "ci_family": [
+          -0.0590008700061888,
+          0.16601780365252963
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1513878115395373,
+        "ci95": [
+          0.0964006355490088,
+          0.19723805421426566
+        ],
+        "ci_family": [
+          0.04970457637709361,
+          0.23437004181231957
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.1717661017967525,
+        "ci95": [
+          0.06717225611087171,
+          0.28440924852285593
+        ],
+        "ci_family": [
+          -0.018373476755629226,
+          0.40201278549211944
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.15316408150127903,
+        "ci95": [
+          0.04942626614481548,
+          0.2652271564256996
+        ],
+        "ci_family": [
+          -0.029877747943637387,
+          0.3827514058040496
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.10884987235682198,
+        "ci95": [
+          0.05323092368899121,
+          0.16953569727150183
+        ],
+        "ci_family": [
+          0.0021113730149166007,
+          0.23025249066328793
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.14160199876092128,
+        "ci95": [
+          0.05133508519480262,
+          0.24041957753439885
+        ],
+        "ci_family": [
+          -0.025910569240368164,
+          0.3477667694261942
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.15725161422737344,
+        "ci95": [
+          0.06200745525047282,
+          0.25938802067190925
+        ],
+        "ci_family": [
+          -0.021593125594405953,
+          0.3824505826063272
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.0610420587528161,
+        "ci95": [
+          0.0032406851743322284,
+          0.11610617680493678
+        ],
+        "ci_family": [
+          -0.048241906813102774,
+          0.16094671309821398
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.015117181149154724,
+        "ci95": [
+          -0.03126834629358898,
+          0.06197647510784018
+        ],
+        "ci_family": [
+          -0.0789626625622684,
+          0.10144083952990084
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.01114205853588035,
+        "ci95": [
+          -0.04917586044703847,
+          0.07334560004667819
+        ],
+        "ci_family": [
+          -0.11373385103713556,
+          0.12485001679620324
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13452135598243276,
+        "ci95": [
+          0.07849827207151813,
+          0.1755027288064129
+        ],
+        "ci_family": [
+          0.004027622247728163,
+          0.2028333431470658
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.02036196295631476,
+        "ci95": [
+          -0.034232839047869695,
+          0.07653313458178994
+        ],
+        "ci_family": [
+          -0.09361354023600957,
+          0.12292898065844333
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.022415037597724452,
+        "ci95": [
+          -0.045578052396967245,
+          0.09510643418597389
+        ],
+        "ci_family": [
+          -0.11339093236052185,
+          0.15475953379331678
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13046670149995743,
+        "ci95": [
+          0.07580193623305859,
+          0.17051599339179752
+        ],
+        "ci_family": [
+          0.009451862889243975,
+          0.19876387010909383
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03590684511476627,
+        "ci95": [
+          -0.004752789319321298,
+          0.08576818927068869
+        ],
+        "ci_family": [
+          -0.03322779152270844,
+          0.1394646108298737
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.024389840728820777,
+        "ci95": [
+          -0.019701692538632017,
+          0.07410385187126635
+        ],
+        "ci_family": [
+          -0.06851173297571254,
+          0.12986316969478956
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.11101914620119813,
+        "ci95": [
+          0.07288570584218045,
+          0.14703643504069078
+        ],
+        "ci_family": [
+          0.04150193060784588,
+          0.1780185414448768
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.11812400460851324,
+        "ci95": [
+          0.045247742473633834,
+          0.18862849272164506
+        ],
+        "ci_family": [
+          -0.00479578294542271,
+          0.2528475149420557
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0560187293447878,
+        "ci95": [
+          0.0035774947786922796,
+          0.11071369151587442
+        ],
+        "ci_family": [
+          -0.03804791995078653,
+          0.1605494388543811
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.15054448570199297,
+        "ci95": [
+          0.09705111798991535,
+          0.19963672452732673
+        ],
+        "ci_family": [
+          0.05477090343749719,
+          0.24089269003786484
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.17784402975809238,
+        "ci95": [
+          0.0681977262302784,
+          0.30443707044390655
+        ],
+        "ci_family": [
+          -0.013339047343967255,
+          0.4268071974515042
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1592420094626189,
+        "ci95": [
+          0.060346393564180215,
+          0.2803045118355993
+        ],
+        "ci_family": [
+          -0.012680647198687575,
+          0.40353525624078745
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.11492780031816185,
+        "ci95": [
+          0.05871265927724084,
+          0.1915267195500005
+        ],
+        "ci_family": [
+          0.024200594833588406,
+          0.2924730219641837
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.14767992672226116,
+        "ci95": [
+          0.05379384509764735,
+          0.25858105925088326
+        ],
+        "ci_family": [
+          -0.022324599295506717,
+          0.3817835235254779
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.16332954218871332,
+        "ci95": [
+          0.0722552476106606,
+          0.2713804412784316
+        ],
+        "ci_family": [
+          0.004336249369458585,
+          0.38950088549223116
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.06711998671415598,
+        "ci95": [
+          0.008177796633451653,
+          0.1346213550380863
+        ],
+        "ci_family": [
+          -0.02949973453822719,
+          0.2253435736912576
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.006321896544398631,
+        "ci95": [
+          -0.02658575197136775,
+          0.04405776435895212
+        ],
+        "ci_family": [
+          -0.049461802594321654,
+          0.0765534502182552
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0023467739311242575,
+        "ci95": [
+          -0.044396319815995726,
+          0.05557824410685901
+        ],
+        "ci_family": [
+          -0.08442813006018074,
+          0.10366592614900225
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12572607137767666,
+        "ci95": [
+          0.07785190637384012,
+          0.16614485685524605
+        ],
+        "ci_family": [
+          0.03702694183523085,
+          0.19209143317054664
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.011566678351558668,
+        "ci95": [
+          -0.029735106108589617,
+          0.05645513456381545
+        ],
+        "ci_family": [
+          -0.0633293474991458,
+          0.08921035518239114
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.01361975299296836,
+        "ci95": [
+          -0.041092384312223604,
+          0.07621259649676443
+        ],
+        "ci_family": [
+          -0.08705981118553058,
+          0.1261811233570802
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12167141689520133,
+        "ci95": [
+          0.07530222714783914,
+          0.16069156697200818
+        ],
+        "ci_family": [
+          0.03573255952501493,
+          0.18407698633242414
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03858784346649802,
+        "ci95": [
+          -0.007271584272932938,
+          0.08936444247327796
+        ],
+        "ci_family": [
+          -0.05655735325723661,
+          0.1402888492059419
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.027070839080552522,
+        "ci95": [
+          -0.025447027708814435,
+          0.08068922810796114
+        ],
+        "ci_family": [
+          -0.0861161617408672,
+          0.13155936643361707
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.11370014455292987,
+        "ci95": [
+          0.06453270953457094,
+          0.15393366725263186
+        ],
+        "ci_family": [
+          0.015056630044895094,
+          0.1915958125639355
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.12080500296024499,
+        "ci95": [
+          0.048011218572523134,
+          0.1932972067148245
+        ],
+        "ci_family": [
+          -0.001942129547497388,
+          0.26439107305171455
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.058699727696519544,
+        "ci95": [
+          -0.0010444486954248754,
+          0.11687162399083616
+        ],
+        "ci_family": [
+          -0.06043386816895511,
+          0.1712770027673916
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.15322548405372471,
+        "ci95": [
+          0.09172764154786339,
+          0.20630916929760257
+        ],
+        "ci_family": [
+          0.03931845103196783,
+          0.2464424809820635
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.15234213511628797,
+        "ci95": [
+          0.0351901640364175,
+          0.27770407540707653
+        ],
+        "ci_family": [
+          -0.050909227979246456,
+          0.4085150407628225
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1337401148208145,
+        "ci95": [
+          0.03220123587518878,
+          0.25524739355524223
+        ],
+        "ci_family": [
+          -0.04716013999678525,
+          0.39267665366208504
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.08942590567635744,
+        "ci95": [
+          0.02009248946013585,
+          0.16697784193814688
+        ],
+        "ci_family": [
+          -0.024000335274708424,
+          0.2599086541132131
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.12217803208045674,
+        "ci95": [
+          0.028096374883722727,
+          0.22650241914651384
+        ],
+        "ci_family": [
+          -0.06770847593970865,
+          0.337313222775014
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1378276475469089,
+        "ci95": [
+          0.04478643496384188,
+          0.24384345343993047
+        ],
+        "ci_family": [
+          -0.03476532020568089,
+          0.373348121208692
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.041618092072351565,
+        "ci95": [
+          -0.03161760400756485,
+          0.11341823545166123
+        ],
+        "ci_family": [
+          -0.08071616909183435,
+          0.18371360554666402
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.02261126675298264,
+        "ci95": [
+          -0.024564878346016616,
+          0.06796520621506559
+        ],
+        "ci_family": [
+          -0.07133460728619605,
+          0.10879828974942743
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.018636144139708266,
+        "ci95": [
+          -0.043687521362607604,
+          0.07915977341797
+        ],
+        "ci_family": [
+          -0.10332715663854425,
+          0.13482940154645093
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.14201544158626067,
+        "ci95": [
+          0.07963281073935363,
+          0.18757949299131507
+        ],
+        "ci_family": [
+          0.00022412770692707793,
+          0.21175443279232498
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.027856048560142677,
+        "ci95": [
+          -0.02824837682965717,
+          0.08060080552781786
+        ],
+        "ci_family": [
+          -0.0835184055150538,
+          0.12502358814282194
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.029909123201552368,
+        "ci95": [
+          -0.03985464673073589,
+          0.09981541588539275
+        ],
+        "ci_family": [
+          -0.10224667495077874,
+          0.15751067393323853
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13796078710378534,
+        "ci95": [
+          0.0774283838201799,
+          0.1824325920806574
+        ],
+        "ci_family": [
+          0.0022388442632231423,
+          0.20662264370594152
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.025142294766931417,
+        "ci95": [
+          -0.028349393022947613,
+          0.08591030106507322
+        ],
+        "ci_family": [
+          -0.07954502204215869,
+          0.137990444034845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.013625290380985922,
+        "ci95": [
+          -0.04774584523932888,
+          0.07957798087950471
+        ],
+        "ci_family": [
+          -0.118666641620197,
+          0.13778067484147058
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.10025459585336327,
+        "ci95": [
+          0.05139459320328459,
+          0.14236469590059125
+        ],
+        "ci_family": [
+          -0.00031520356215524413,
+          0.17839865260499382
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.10735945426067839,
+        "ci95": [
+          0.03696412309950704,
+          0.17634154622200862
+        ],
+        "ci_family": [
+          -0.01614661521166352,
+          0.23409456447577523
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.04525417899695294,
+        "ci95": [
+          -0.019825841587214583,
+          0.11322873161310888
+        ],
+        "ci_family": [
+          -0.0873585970846256,
+          0.16761043468435838
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1397799353541581,
+        "ci95": [
+          0.08464620135641479,
+          0.18740982343506712
+        ],
+        "ci_family": [
+          0.04202216173877505,
+          0.23351405960411317
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.20093451980740124,
+        "ci95": [
+          0.08990950614792098,
+          0.32008068237353887
+        ],
+        "ci_family": [
+          -0.018824871004586716,
+          0.4296557095567764
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.18233249951192776,
+        "ci95": [
+          0.05238206103990055,
+          0.32344363583190033
+        ],
+        "ci_family": [
+          -0.08003296760316528,
+          0.45754328143622
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1380182903674707,
+        "ci95": [
+          0.06685080019642461,
+          0.22358007426074364
+        ],
+        "ci_family": [
+          -0.030702450180797425,
+          0.3215383205555304
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.17077041677157,
+        "ci95": [
+          0.06489162722770837,
+          0.28217016068260325
+        ],
+        "ci_family": [
+          -0.04608157336111282,
+          0.3868507379178741
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.18642003223802217,
+        "ci95": [
+          0.06359422444259202,
+          0.3134432813822117
+        ],
+        "ci_family": [
+          -0.09387774441262996,
+          0.4397647616092486
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09021047676346483,
+        "ci95": [
+          0.019370912747601977,
+          0.16425872815289091
+        ],
+        "ci_family": [
+          -0.08473008221875492,
+          0.24258086199515977
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.011512636105260876,
+        "ci95": [
+          -0.06210773165469193,
+          0.0394085225228659
+        ],
+        "ci_family": [
+          -0.11696566606026834,
+          0.08304662053449277
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.01548775871853525,
+        "ci95": [
+          -0.0821207617508989,
+          0.0504179256027283
+        ],
+        "ci_family": [
+          -0.152385945876471,
+          0.10810075540823597
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.10789153872801716,
+        "ci95": [
+          0.04189843063535295,
+          0.15773176310968245
+        ],
+        "ci_family": [
+          -0.03511903616803956,
+          0.1919092052693463
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.006267854298100839,
+        "ci95": [
+          -0.06613600549127222,
+          0.05337786776523593
+        ],
+        "ci_family": [
+          -0.128589155689725,
+          0.10186785118007934
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.004214779656691148,
+        "ci95": [
+          -0.07838864663846966,
+          0.0724374685494091
+        ],
+        "ci_family": [
+          -0.1506484174449875,
+          0.1327848284234109
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.10383688424554183,
+        "ci95": [
+          0.04009959967308637,
+          0.1527053863770683
+        ],
+        "ci_family": [
+          -0.036443777467911706,
+          0.18682836412028583
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.046840006483009344,
+        "ci95": [
+          -0.004938524847192718,
+          0.10192251981788247
+        ],
+        "ci_family": [
+          -0.06067723163821381,
+          0.15079919241439751
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.03532300209706385,
+        "ci95": [
+          -0.025197579212270466,
+          0.09701332633143449
+        ],
+        "ci_family": [
+          -0.09223262948762136,
+          0.151585618270915
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1219523075694412,
+        "ci95": [
+          0.062120540431522174,
+          0.1731498048673997
+        ],
+        "ci_family": [
+          0.00216013964547527,
+          0.2155857938712971
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.12905716597675632,
+        "ci95": [
+          0.04310408310821761,
+          0.21618851319976928
+        ],
+        "ci_family": [
+          -0.01591287198386806,
+          0.29088934404620664
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.06695189071303087,
+        "ci95": [
+          -0.006141070429977435,
+          0.145290626985781
+        ],
+        "ci_family": [
+          -0.07203414201167464,
+          0.21273299454653477
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.16147764707023604,
+        "ci95": [
+          0.08720730394630243,
+          0.22756452669956018
+        ],
+        "ci_family": [
+          0.032310801139846385,
+          0.2845127512541669
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.1450446248206893,
+        "ci95": [
+          0.03519080341090125,
+          0.26956704605132914
+        ],
+        "ci_family": [
+          -0.052425548947471756,
+          0.3971443604924156
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.12644260452521583,
+        "ci95": [
+          0.02280036323583714,
+          0.2518769115472845
+        ],
+        "ci_family": [
+          -0.05066586909829035,
+          0.3819239147585683
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.08212839538075878,
+        "ci95": [
+          0.009145976261637025,
+          0.1677287443580419
+        ],
+        "ci_family": [
+          -0.047498253140078245,
+          0.278201096626787
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.11488052178485808,
+        "ci95": [
+          0.012051235175612234,
+          0.22736962551032708
+        ],
+        "ci_family": [
+          -0.06960300434550921,
+          0.33826631336876395
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.13053013725131024,
+        "ci95": [
+          0.034653513703598864,
+          0.24332547344289152
+        ],
+        "ci_family": [
+          -0.04610807345741818,
+          0.36124324664265
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.0343205817767529,
+        "ci95": [
+          -0.03932088843898135,
+          0.11103530797186516
+        ],
+        "ci_family": [
+          -0.09211195257347234,
+          0.20869923629516812
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.034844223528313956,
+        "ci95": [
+          -0.02628011508738836,
+          0.1000631110871136
+        ],
+        "ci_family": [
+          -0.08698700783328021,
+          0.16035042584110296
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.030869100915039582,
+        "ci95": [
+          -0.04738113042662297,
+          0.11416925187071401
+        ],
+        "ci_family": [
+          -0.12296013920412546,
+          0.1855922558948289
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.154248398361592,
+        "ci95": [
+          0.07815881475632305,
+          0.21270680681137732
+        ],
+        "ci_family": [
+          -0.009005305815016082,
+          0.25718866178552263
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.04008900533547399,
+        "ci95": [
+          -0.03143866208081885,
+          0.11803764546564943
+        ],
+        "ci_family": [
+          -0.09924271991831699,
+          0.1819555258634232
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.042142079976883684,
+        "ci95": [
+          -0.04439581156838844,
+          0.13818520958018254
+        ],
+        "ci_family": [
+          -0.12187965751635996,
+          0.21700223167609223
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.15019374387911666,
+        "ci95": [
+          0.0748618016685612,
+          0.21000371354675598
+        ],
+        "ci_family": [
+          -0.010274679422578465,
+          0.2595834701991601
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.0543747717573958,
+        "ci95": [
+          0.01682523022401274,
+          0.09852878197530363
+        ],
+        "ci_family": [
+          -0.010511306174264712,
+          0.1518347226901833
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.04856128525291359,
+        "ci95": [
+          0.0050552787735473675,
+          0.0946924965266809
+        ],
+        "ci_family": [
+          -0.03970105076138812,
+          0.14928089612361933
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.129973778667426,
+        "ci95": [
+          0.08347792378433386,
+          0.1729574037659847
+        ],
+        "ci_family": [
+          0.04662324090604855,
+          0.21483927646696938
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.1265507940825864,
+        "ci95": [
+          0.05783800790983865,
+          0.19478834178895332
+        ],
+        "ci_family": [
+          0.014695499719606769,
+          0.2565199954632151
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.09845632565166063,
+        "ci95": [
+          0.031959231824554554,
+          0.16546991589771673
+        ],
+        "ci_family": [
+          -0.007055467877326004,
+          0.2334004405106841
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.18759452579215108,
+        "ci95": [
+          0.11918087645248762,
+          0.25073061746393693
+        ],
+        "ci_family": [
+          0.061718936826604905,
+          0.3060733552277211
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.17054328347995673,
+        "ci95": [
+          0.06825962671840638,
+          0.27581891537555575
+        ],
+        "ci_family": [
+          -0.018769320431276264,
+          0.37013981517454814
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.15924571285196387,
+        "ci95": [
+          0.0636194434029061,
+          0.26324906613723414
+        ],
+        "ci_family": [
+          -0.017130782767828267,
+          0.41238746154221406
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12308971184263612,
+        "ci95": [
+          0.03500999113781278,
+          0.2156629872746227
+        ],
+        "ci_family": [
+          -0.027706585686883382,
+          0.3034141994989077
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.1612724087150032,
+        "ci95": [
+          0.056601872478257084,
+          0.2630613807270004
+        ],
+        "ci_family": [
+          -0.052248549825008046,
+          0.3404605780373685
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.15461238536360744,
+        "ci95": [
+          0.05097674181961383,
+          0.26100497716823823
+        ],
+        "ci_family": [
+          -0.04200172442924698,
+          0.4031243026754643
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09407915239280529,
+        "ci95": [
+          0.012159556799717511,
+          0.17521391772780576
+        ],
+        "ci_family": [
+          -0.05910218507698208,
+          0.2607915293238824
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03883189026404166,
+        "ci95": [
+          0.005353150570286833,
+          0.07885236449893082
+        ],
+        "ci_family": [
+          -0.015626984648576977,
+          0.11385568953687275
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.038966469780089996,
+        "ci95": [
+          -0.01333776949170051,
+          0.09823099285160565
+        ],
+        "ci_family": [
+          -0.05247301099739378,
+          0.14953688473425397
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1443941523157658,
+        "ci95": [
+          0.08908669672386615,
+          0.19134248002003412
+        ],
+        "ci_family": [
+          0.051507191450999565,
+          0.22226730750672397
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03729117073946431,
+        "ci95": [
+          -0.0013727125315749946,
+          0.08256184144444835
+        ],
+        "ci_family": [
+          -0.02708400888176921,
+          0.11915461366907597
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.04580055300158836,
+        "ci95": [
+          -0.012362060840017968,
+          0.11249769334395907
+        ],
+        "ci_family": [
+          -0.04882131011683436,
+          0.16780816769188378
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13720593704596684,
+        "ci95": [
+          0.08516122454316061,
+          0.18165724515272252
+        ],
+        "ci_family": [
+          0.045254957157264436,
+          0.21143063837934786
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.06072692632103793,
+        "ci95": [
+          0.017122780571154073,
+          0.11028614290989468
+        ],
+        "ci_family": [
+          -0.027827789957120916,
+          0.16316742723224287
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.05491343981655572,
+        "ci95": [
+          0.0007204118493756159,
+          0.10911288740681667
+        ],
+        "ci_family": [
+          -0.05898488910636296,
+          0.16877192652831668
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13632593323106812,
+        "ci95": [
+          0.08383925545284487,
+          0.18299569278129718
+        ],
+        "ci_family": [
+          0.034383341341716146,
+          0.2231008248316041
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.13290294864622854,
+        "ci95": [
+          0.06198198305086583,
+          0.203189469981407
+        ],
+        "ci_family": [
+          0.02066272526856351,
+          0.266257750785592
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.10480848021530276,
+        "ci95": [
+          0.034148419604442606,
+          0.17703497298331553
+        ],
+        "ci_family": [
+          -0.01763748894474335,
+          0.23951038101474978
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1939466803557932,
+        "ci95": [
+          0.12196947507768559,
+          0.25833710645051267
+        ],
+        "ci_family": [
+          0.06827388604602558,
+          0.30629252707837573
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.2105893590056125,
+        "ci95": [
+          0.10086443530607504,
+          0.3360058179635717
+        ],
+        "ci_family": [
+          0.020488756319414853,
+          0.4663322608368866
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.19929178837761963,
+        "ci95": [
+          0.08542372204550706,
+          0.3275801570580879
+        ],
+        "ci_family": [
+          -0.0019378499152209344,
+          0.4857496093243951
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.16313578736829187,
+        "ci95": [
+          0.08602079717310554,
+          0.25920640150590124
+        ],
+        "ci_family": [
+          0.03561408114279974,
+          0.376830352555001
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.20131848424065896,
+        "ci95": [
+          0.10964524920520964,
+          0.3044869408109477
+        ],
+        "ci_family": [
+          0.03518497849643851,
+          0.42754670527289773
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1946584608892632,
+        "ci95": [
+          0.08858003356371225,
+          0.31604503628492847
+        ],
+        "ci_family": [
+          -0.005768869588712503,
+          0.4799061910739118
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13412522791846104,
+        "ci95": [
+          0.06693557195451093,
+          0.21024797262489447
+        ],
+        "ci_family": [
+          0.002737667338600299,
+          0.30555480797739853
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03422856270672048,
+        "ci95": [
+          -0.009704493137691068,
+          0.07633078450624747
+        ],
+        "ci_family": [
+          -0.054493143741386973,
+          0.11310690975491818
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.03436314222276882,
+        "ci95": [
+          -0.031634398882908706,
+          0.09727838823517841
+        ],
+        "ci_family": [
+          -0.09630944366179811,
+          0.14771055262089777
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13979082475844462,
+        "ci95": [
+          0.07294433642651524,
+          0.19055212921675366
+        ],
+        "ci_family": [
+          0.0015674926343706922,
+          0.21911408343425345
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.03268784318214313,
+        "ci95": [
+          -0.01638169819846132,
+          0.08116996781406825
+        ],
+        "ci_family": [
+          -0.06672196460106061,
+          0.11767353833987365
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.04119722544426718,
+        "ci95": [
+          -0.027831739652651954,
+          0.11116963021253153
+        ],
+        "ci_family": [
+          -0.08936228007006326,
+          0.16629847346524068
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13260260948864566,
+        "ci95": [
+          0.06823484456884267,
+          0.18176048589833144
+        ],
+        "ci_family": [
+          -0.000612079063405459,
+          0.20910233692130473
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.05959839559993241,
+        "ci95": [
+          0.02487539921952787,
+          0.10023430337179805
+        ],
+        "ci_family": [
+          -0.000674529495522576,
+          0.14457134802073313
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.053784909095450195,
+        "ci95": [
+          0.01101181171837718,
+          0.10070339411875244
+        ],
+        "ci_family": [
+          -0.03641931069170061,
+          0.14517436309826692
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1351974025099626,
+        "ci95": [
+          0.08549870577644657,
+          0.18118163677277388
+        ],
+        "ci_family": [
+          0.04539830375767321,
+          0.22221403114747196
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.131774417925123,
+        "ci95": [
+          0.05759621596512142,
+          0.20607056107704996
+        ],
+        "ci_family": [
+          0.010791494059603033,
+          0.2696079726967969
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.10367994949419723,
+        "ci95": [
+          0.03327117298290919,
+          0.17770776722591566
+        ],
+        "ci_family": [
+          -0.010434751715981783,
+          0.23750709270525489
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.19281814963468769,
+        "ci95": [
+          0.11724137359393345,
+          0.26093231589965926
+        ],
+        "ci_family": [
+          0.051733097658627956,
+          0.3147824498140256
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.17123903532219364,
+        "ci95": [
+          0.07060983377130624,
+          0.29913615045831266
+        ],
+        "ci_family": [
+          0.0024702117082263855,
+          0.42441618066608594
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.15994146469420079,
+        "ci95": [
+          0.044633636169165436,
+          0.2997144431565322
+        ],
+        "ci_family": [
+          -0.04344701022684694,
+          0.46641787554662845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12378546368487303,
+        "ci95": [
+          0.023731094972204835,
+          0.25012848483497874
+        ],
+        "ci_family": [
+          -0.041847271520291135,
+          0.3539671484418055
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.16196816055724012,
+        "ci95": [
+          0.07602725560376741,
+          0.2721923569482234
+        ],
+        "ci_family": [
+          0.01202862857616165,
+          0.4015935581606393
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.15530813720584435,
+        "ci95": [
+          0.050228176908573695,
+          0.2881642107353172
+        ],
+        "ci_family": [
+          -0.02050174862667418,
+          0.4466517401633128
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.0947749042350422,
+        "ci95": [
+          0.005176364548716023,
+          0.19691895404422133
+        ],
+        "ci_family": [
+          -0.06172137058545837,
+          0.30337048937188515
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.04702902392655717,
+        "ci95": [
+          0.009163006455728888,
+          0.08967604057591005
+        ],
+        "ci_family": [
+          -0.015130378617829275,
+          0.12773157220739764
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.047163603442605506,
+        "ci95": [
+          -0.007873398524516627,
+          0.11043136222232858
+        ],
+        "ci_family": [
+          -0.041748576275124995,
+          0.15921451135403134
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1525912859782813,
+        "ci95": [
+          0.096477436912484,
+          0.19877131437197038
+        ],
+        "ci_family": [
+          0.062002697720159344,
+          0.22733861319015636
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.04548830440197982,
+        "ci95": [
+          0.0025918540653492948,
+          0.09499897601296153
+        ],
+        "ci_family": [
+          -0.019850021220056527,
+          0.13883990832828308
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.05399768666410387,
+        "ci95": [
+          -0.008337747441861236,
+          0.1265293533560911
+        ],
+        "ci_family": [
+          -0.040390858349585834,
+          0.18848635561948063
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.14540307070848235,
+        "ci95": [
+          0.09251621100096866,
+          0.18946744926846246
+        ],
+        "ci_family": [
+          0.05921604386714866,
+          0.2145848825526284
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.044655796384792334,
+        "ci95": [
+          -0.0007516234306680603,
+          0.09065927573030921
+        ],
+        "ci_family": [
+          -0.04501098692146231,
+          0.13392714298576686
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.03884230988031012,
+        "ci95": [
+          -0.017685069392558674,
+          0.09264404561694055
+        ],
+        "ci_family": [
+          -0.07668812291219411,
+          0.14027516323640118
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.12025480329482252,
+        "ci95": [
+          0.0633393901043056,
+          0.17083637550247247
+        ],
+        "ci_family": [
+          0.006653146963611039,
+          0.20605337476947666
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.11683181870998294,
+        "ci95": [
+          0.047518436467966864,
+          0.18637758060872248
+        ],
+        "ci_family": [
+          -0.001617490744632236,
+          0.2483189923730751
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.08873735027905716,
+        "ci95": [
+          0.016772140897973412,
+          0.15865010796816564
+        ],
+        "ci_family": [
+          -0.035682618380224684,
+          0.22136700254998654
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1778755504195476,
+        "ci95": [
+          0.10203468450695104,
+          0.24808793998305406
+        ],
+        "ci_family": [
+          0.04354837936958769,
+          0.2966460277559463
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.1784386498388354,
+        "ci95": [
+          0.08153463053234104,
+          0.28611641232619633
+        ],
+        "ci_family": [
+          0.0017782965018323254,
+          0.41042921035643826
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.16714107921084254,
+        "ci95": [
+          0.053587461961066535,
+          0.2959800431978467
+        ],
+        "ci_family": [
+          -0.03366966086034585,
+          0.4318124192242462
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13098507820151478,
+        "ci95": [
+          0.038278744343386926,
+          0.23638382658670015
+        ],
+        "ci_family": [
+          -0.04190678419961529,
+          0.32523456559816455
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.16916777507388187,
+        "ci95": [
+          0.08661566937664895,
+          0.26226648410738096
+        ],
+        "ci_family": [
+          0.010253104674045391,
+          0.38164227494940356
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.1625077517224861,
+        "ci95": [
+          0.05496971309156496,
+          0.28414308075063743
+        ],
+        "ci_family": [
+          -0.03256115310865638,
+          0.42313738431297676
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.10197451875168395,
+        "ci95": [
+          0.013583574181540372,
+          0.19054608654653737
+        ],
+        "ci_family": [
+          -0.05981684398127961,
+          0.26965706517630106
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.026538076762615215,
+        "ci95": [
+          -0.024699716046744313,
+          0.069188740593314
+        ],
+        "ci_family": [
+          -0.077455202170662,
+          0.11061896057504914
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.026672656278663553,
+        "ci95": [
+          -0.0454492031501737,
+          0.08764743237191934
+        ],
+        "ci_family": [
+          -0.11708806693864349,
+          0.1401500925219256
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.13210033881433936,
+        "ci95": [
+          0.05727398172132504,
+          0.18859564143593938
+        ],
+        "ci_family": [
+          -0.028903301543926115,
+          0.21852289580884002
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.024997357238037865,
+        "ci95": [
+          -0.030979957424988398,
+          0.07162331350168905
+        ],
+        "ci_family": [
+          -0.08750058787790599,
+          0.11114461554158382
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.03350673950016192,
+        "ci95": [
+          -0.042278706499188336,
+          0.1017583692676766
+        ],
+        "ci_family": [
+          -0.11014090334690864,
+          0.15788218797360784
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "Python",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.1249121235445404,
+        "ci95": [
+          0.051806791163027124,
+          0.17913866789103208
+        ],
+        "ci_family": [
+          -0.035987155094553885,
+          0.20810901552272143
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.053733806943421114,
+        "ci95": [
+          -0.0003110159467566783,
+          0.10920455058906318
+        ],
+        "ci_family": [
+          -0.03938840595397599,
+          0.1552218876652333
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.049298203774591265,
+        "ci95": [
+          -0.016105566999100873,
+          0.11502101601229393
+        ],
+        "ci_family": [
+          -0.06660673065081116,
+          0.1554117152465332
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09029945245666293,
+        "ci95": [
+          0.03702053009217179,
+          0.13998463723790508
+        ],
+        "ci_family": [
+          -0.012969515197690438,
+          0.16759477692301908
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.053733806943421114,
+        "ci95": [
+          -0.0003110159467566783,
+          0.10920455058906318
+        ],
+        "ci_family": [
+          -0.03938840595397599,
+          0.1552218876652333
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.049298203774591265,
+        "ci95": [
+          -0.016105566999100873,
+          0.11502101601229393
+        ],
+        "ci_family": [
+          -0.06660673065081116,
+          0.1554117152465332
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09029945245666293,
+        "ci95": [
+          0.03702053009217179,
+          0.13998463723790508
+        ],
+        "ci_family": [
+          -0.012969515197690438,
+          0.16759477692301908
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.053733806943421114,
+        "ci95": [
+          -0.0003110159467566783,
+          0.10920455058906318
+        ],
+        "ci_family": [
+          -0.03938840595397599,
+          0.1552218876652333
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.049298203774591265,
+        "ci95": [
+          -0.016105566999100873,
+          0.11502101601229393
+        ],
+        "ci_family": [
+          -0.06660673065081116,
+          0.1554117152465332
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09029945245666293,
+        "ci95": [
+          0.03702053009217179,
+          0.13998463723790508
+        ],
+        "ci_family": [
+          -0.012969515197690438,
+          0.16759477692301908
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.053733806943421114,
+        "ci95": [
+          -0.0003110159467566783,
+          0.10920455058906318
+        ],
+        "ci_family": [
+          -0.03938840595397599,
+          0.1552218876652333
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.049298203774591265,
+        "ci95": [
+          -0.016105566999100873,
+          0.11502101601229393
+        ],
+        "ci_family": [
+          -0.06660673065081116,
+          0.1554117152465332
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09029945245666293,
+        "ci95": [
+          0.03702053009217179,
+          0.13998463723790508
+        ],
+        "ci_family": [
+          -0.012969515197690438,
+          0.16759477692301908
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.006378546113723682,
+        "ci95": [
+          -0.06583772081219683,
+          0.0663584363447022
+        ],
+        "ci_family": [
+          -0.11084708462028414,
+          0.11422667514925249
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.010814149282553531,
+        "ci95": [
+          -0.08139742736070131,
+          0.06676960054595293
+        ],
+        "ci_family": [
+          -0.13538739070830333,
+          0.11407012729563554
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.030187099399518136,
+        "ci95": [
+          -0.036071256201464584,
+          0.10264687690059972
+        ],
+        "ci_family": [
+          -0.08585125230072897,
+          0.14923848274125845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.006378546113723682,
+        "ci95": [
+          -0.06583772081219683,
+          0.0663584363447022
+        ],
+        "ci_family": [
+          -0.11084708462028414,
+          0.11422667514925249
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.010814149282553531,
+        "ci95": [
+          -0.08139742736070131,
+          0.06676960054595293
+        ],
+        "ci_family": [
+          -0.13538739070830333,
+          0.11407012729563554
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.030187099399518136,
+        "ci95": [
+          -0.036071256201464584,
+          0.10264687690059972
+        ],
+        "ci_family": [
+          -0.08585125230072897,
+          0.14923848274125845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.006378546113723682,
+        "ci95": [
+          -0.06583772081219683,
+          0.0663584363447022
+        ],
+        "ci_family": [
+          -0.11084708462028414,
+          0.11422667514925249
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.010814149282553531,
+        "ci95": [
+          -0.08139742736070131,
+          0.06676960054595293
+        ],
+        "ci_family": [
+          -0.13538739070830333,
+          0.11407012729563554
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.030187099399518136,
+        "ci95": [
+          -0.036071256201464584,
+          0.10264687690059972
+        ],
+        "ci_family": [
+          -0.08585125230072897,
+          0.14923848274125845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.006378546113723682,
+        "ci95": [
+          -0.06583772081219683,
+          0.0663584363447022
+        ],
+        "ci_family": [
+          -0.11084708462028414,
+          0.11422667514925249
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": -0.010814149282553531,
+        "ci95": [
+          -0.08139742736070131,
+          0.06676960054595293
+        ],
+        "ci_family": [
+          -0.13538739070830333,
+          0.11407012729563554
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.030187099399518136,
+        "ci95": [
+          -0.036071256201464584,
+          0.10264687690059972
+        ],
+        "ci_family": [
+          -0.08585125230072897,
+          0.14923848274125845
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.030694466728120817,
+        "ci95": [
+          -0.016932577305067135,
+          0.0796250623632204
+        ],
+        "ci_family": [
+          -0.06187220669059132,
+          0.12771983906479045
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.034203360702755425,
+        "ci95": [
+          -0.017112803525794976,
+          0.08586216871428386
+        ],
+        "ci_family": [
+          -0.0644488887104466,
+          0.13410968377607158
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09372100783579318,
+        "ci95": [
+          0.053616588636409376,
+          0.13433981144268656
+        ],
+        "ci_family": [
+          0.025418287352012896,
+          0.17553191396591203
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.030694466728120817,
+        "ci95": [
+          -0.016932577305067135,
+          0.0796250623632204
+        ],
+        "ci_family": [
+          -0.06187220669059132,
+          0.12771983906479045
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.034203360702755425,
+        "ci95": [
+          -0.017112803525794976,
+          0.08586216871428386
+        ],
+        "ci_family": [
+          -0.0644488887104466,
+          0.13410968377607158
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09372100783579318,
+        "ci95": [
+          0.053616588636409376,
+          0.13433981144268656
+        ],
+        "ci_family": [
+          0.025418287352012896,
+          0.17553191396591203
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.030694466728120817,
+        "ci95": [
+          -0.016932577305067135,
+          0.0796250623632204
+        ],
+        "ci_family": [
+          -0.06187220669059132,
+          0.12771983906479045
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.034203360702755425,
+        "ci95": [
+          -0.017112803525794976,
+          0.08586216871428386
+        ],
+        "ci_family": [
+          -0.0644488887104466,
+          0.13410968377607158
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09372100783579318,
+        "ci95": [
+          0.053616588636409376,
+          0.13433981144268656
+        ],
+        "ci_family": [
+          0.025418287352012896,
+          0.17553191396591203
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": 0.030694466728120817,
+        "ci95": [
+          -0.016932577305067135,
+          0.0796250623632204
+        ],
+        "ci_family": [
+          -0.06187220669059132,
+          0.12771983906479045
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.034203360702755425,
+        "ci95": [
+          -0.017112803525794976,
+          0.08586216871428386
+        ],
+        "ci_family": [
+          -0.0644488887104466,
+          0.13410968377607158
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.09372100783579318,
+        "ci95": [
+          0.053616588636409376,
+          0.13433981144268656
+        ],
+        "ci_family": [
+          0.025418287352012896,
+          0.17553191396591203
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.0020567725270697057,
+        "ci95": [
+          -0.04798203685950157,
+          0.05239126836109501
+        ],
+        "ci_family": [
+          -0.09175763662776598,
+          0.10637578151060605
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0014521214475649025,
+        "ci95": [
+          -0.04795143189183067,
+          0.058842979836515416
+        ],
+        "ci_family": [
+          -0.09780562962634244,
+          0.10289095363222339
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.06096976858060266,
+        "ci95": [
+          0.01890297882404766,
+          0.11437087353337383
+        ],
+        "ci_family": [
+          -0.008939227662477896,
+          0.1523399350218267
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.0020567725270697057,
+        "ci95": [
+          -0.04798203685950157,
+          0.05239126836109501
+        ],
+        "ci_family": [
+          -0.09175763662776598,
+          0.10637578151060605
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0014521214475649025,
+        "ci95": [
+          -0.04795143189183067,
+          0.058842979836515416
+        ],
+        "ci_family": [
+          -0.09780562962634244,
+          0.10289095363222339
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "pooled",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.06096976858060266,
+        "ci95": [
+          0.01890297882404766,
+          0.11437087353337383
+        ],
+        "ci_family": [
+          -0.008939227662477896,
+          0.1523399350218267
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.0020567725270697057,
+        "ci95": [
+          -0.04798203685950157,
+          0.05239126836109501
+        ],
+        "ci_family": [
+          -0.09175763662776598,
+          0.10637578151060605
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0014521214475649025,
+        "ci95": [
+          -0.04795143189183067,
+          0.058842979836515416
+        ],
+        "ci_family": [
+          -0.09780562962634244,
+          0.10289095363222339
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "pooled",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.06096976858060266,
+        "ci95": [
+          0.01890297882404766,
+          0.11437087353337383
+        ],
+        "ci_family": [
+          -0.008939227662477896,
+          0.1523399350218267
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "causal_char",
+      "delta": {
+        "value": -0.0020567725270697057,
+        "ci95": [
+          -0.04798203685950157,
+          0.05239126836109501
+        ],
+        "ci_family": [
+          -0.09175763662776598,
+          0.10637578151060605
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "char48",
+      "delta": {
+        "value": 0.0014521214475649025,
+        "ci95": [
+          -0.04795143189183067,
+          0.058842979836515416
+        ],
+        "ci_family": [
+          -0.09780562962634244,
+          0.10289095363222339
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "C/C++",
+      "training": "within_language",
+      "scanner": "unigram",
+      "delta": {
+        "value": 0.06096976858060266,
+        "ci95": [
+          0.01890297882404766,
+          0.11437087353337383
+        ],
+        "ci_family": [
+          -0.008939227662477896,
+          0.1523399350218267
+        ],
+        "valid_draws": 10000
+      }
+    }
+  ]
+}

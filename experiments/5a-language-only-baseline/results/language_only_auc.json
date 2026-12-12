@@ -1,0 +1,82 @@
+{
+  "key": [
+    "dataset",
+    "tokenizer"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "auc": {
+        "value": 0.7048099229722904,
+        "ci95": [
+          0.6354948221102272,
+          0.7632326470458628
+        ],
+        "valid_draws": 2000
+      },
+      "train_language_rates": {
+        "C/C++": 0.014472654065540767,
+        "Python": 0.039499505207896544
+      },
+      "python_to_cpp_token_ratio": 0.5214211939681884
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "auc": {
+        "value": 0.6994512069342943,
+        "ci95": [
+          0.6297490262306337,
+          0.7603687348365281
+        ],
+        "valid_draws": 2000
+      },
+      "train_language_rates": {
+        "C/C++": 0.01410731033121082,
+        "Python": 0.03733830590100871
+      },
+      "python_to_cpp_token_ratio": 0.5331439911154805
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "auc": {
+        "value": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "valid_draws": 2000
+      },
+      "train_language_rates": {
+        "C/C++": 0.02809320776650097
+      },
+      "python_to_cpp_token_ratio": 0.0
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "auc": {
+        "value": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "valid_draws": 2000
+      },
+      "train_language_rates": {
+        "C/C++": 0.027209790464674012
+      },
+      "python_to_cpp_token_ratio": 0.0
+    }
+  ]
+}

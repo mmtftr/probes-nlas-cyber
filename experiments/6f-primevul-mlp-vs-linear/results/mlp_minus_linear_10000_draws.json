@@ -1,0 +1,47 @@
+{
+  "key": [
+    "dataset",
+    "model"
+  ],
+  "bootstrap": {
+    "strategy": "PairIndices",
+    "seed": 42,
+    "draws": 10000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "point": "sklearn",
+  "rows": [
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "linear_auc": 0.6181006831015979,
+      "mlp_auc": 0.5579883300444531,
+      "pairs": 329,
+      "delta": {
+        "value": -0.060112353057144796,
+        "ci95": [
+          -0.10648150177443909,
+          0.00226023950577324
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "linear_auc": 0.6114009133428815,
+      "mlp_auc": 0.578649674087691,
+      "pairs": 329,
+      "delta": {
+        "value": -0.03275123925519052,
+        "ci95": [
+          -0.0671600406046266,
+          0.007818902205166841
+        ],
+        "valid_draws": 10000
+      }
+    }
+  ]
+}

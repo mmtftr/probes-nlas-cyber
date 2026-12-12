@@ -1,0 +1,778 @@
+{
+  "key": [
+    "dataset",
+    "tokenizer",
+    "scanner",
+    "C"
+  ],
+  "rows": [
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.0003,
+      "validation_auc": 0.6327068685776095,
+      "test_auc": 0.575077288941736
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.001,
+      "validation_auc": 0.6650892374256354,
+      "test_auc": 0.6223067776456599
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.003,
+      "validation_auc": 0.6925365062195781,
+      "test_auc": 0.649821640903686
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.01,
+      "validation_auc": 0.716873985938345,
+      "test_auc": 0.6682282996432817
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.03,
+      "validation_auc": 0.7214034613304489,
+      "test_auc": 0.6787633769322235
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.1,
+      "validation_auc": 0.7289075175770686,
+      "test_auc": 0.6757669441141498
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.3,
+      "validation_auc": 0.7230935640886966,
+      "test_auc": 0.6660879904875149
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 1.0,
+      "validation_auc": 0.7104515954570038,
+      "test_auc": 0.6592152199762188
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.0003,
+      "validation_auc": 0.5809897241752299,
+      "test_auc": 0.5663020214030915
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.001,
+      "validation_auc": 0.5961330448891292,
+      "test_auc": 0.5680856123662306
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.003,
+      "validation_auc": 0.6074905354245538,
+      "test_auc": 0.5778359096313912
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.01,
+      "validation_auc": 0.6245943753380205,
+      "test_auc": 0.6077288941736029
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.03,
+      "validation_auc": 0.6368307193077339,
+      "test_auc": 0.6244470868014269
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.1,
+      "validation_auc": 0.6450108166576527,
+      "test_auc": 0.6387871581450654
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.3,
+      "validation_auc": 0.6519064359113034,
+      "test_auc": 0.6509155766944115
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 1.0,
+      "validation_auc": 0.6512303948080043,
+      "test_auc": 0.6593103448275861
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.0003,
+      "validation_auc": 0.5237966468361277,
+      "test_auc": 0.5216646848989298
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.001,
+      "validation_auc": 0.5057463493780421,
+      "test_auc": 0.5011177170035672
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.003,
+      "validation_auc": 0.5032449972958356,
+      "test_auc": 0.49916765755053505
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.01,
+      "validation_auc": 0.5208896700919416,
+      "test_auc": 0.5211890606420927
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.03,
+      "validation_auc": 0.528731746890211,
+      "test_auc": 0.536076099881094
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.1,
+      "validation_auc": 0.5467820443482964,
+      "test_auc": 0.5535790725326992
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.3,
+      "validation_auc": 0.5891022174148187,
+      "test_auc": 0.5807847800237812
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 1.0,
+      "validation_auc": 0.6020822065981611,
+      "test_auc": 0.5969560047562424
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.0003,
+      "validation_auc": 0.6342617631151974,
+      "test_auc": 0.5910582639714625
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.001,
+      "validation_auc": 0.6730665224445647,
+      "test_auc": 0.6297027348394768
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.003,
+      "validation_auc": 0.6974040021633314,
+      "test_auc": 0.6546492271105826
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.01,
+      "validation_auc": 0.710992428339643,
+      "test_auc": 0.6718192627824019
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.03,
+      "validation_auc": 0.7136289886425093,
+      "test_auc": 0.6770273483947681
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.1,
+      "validation_auc": 0.7092347214710654,
+      "test_auc": 0.6812366230677764
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.3,
+      "validation_auc": 0.6987560843699296,
+      "test_auc": 0.6770749108204518
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 1.0,
+      "validation_auc": 0.6881422390481342,
+      "test_auc": 0.6656599286563616
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.0003,
+      "validation_auc": 0.5839643050297458,
+      "test_auc": 0.5720808561236623
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.001,
+      "validation_auc": 0.596268253109789,
+      "test_auc": 0.5659453032104637
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.003,
+      "validation_auc": 0.6090454299621417,
+      "test_auc": 0.5823781212841855
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.01,
+      "validation_auc": 0.622025419145484,
+      "test_auc": 0.6105112960760999
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.03,
+      "validation_auc": 0.6363574905354243,
+      "test_auc": 0.6292746730083234
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.1,
+      "validation_auc": 0.656638723634397,
+      "test_auc": 0.6510344827586207
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.3,
+      "validation_auc": 0.6692806922660898,
+      "test_auc": 0.6683947681331748
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 1.0,
+      "validation_auc": 0.6724580854515955,
+      "test_auc": 0.677217598097503
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.0003,
+      "validation_auc": 0.5332612222823149,
+      "test_auc": 0.5212128418549345
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.001,
+      "validation_auc": 0.5137912385073012,
+      "test_auc": 0.502140309155767
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.003,
+      "validation_auc": 0.5121687398593835,
+      "test_auc": 0.5007609988109394
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.01,
+      "validation_auc": 0.5121687398593835,
+      "test_auc": 0.5007847800237811
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.03,
+      "validation_auc": 0.5287993510005409,
+      "test_auc": 0.5222354340071343
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.1,
+      "validation_auc": 0.55144672796106,
+      "test_auc": 0.5546254458977408
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.3,
+      "validation_auc": 0.5982287723093563,
+      "test_auc": 0.5846135552913196
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 1.0,
+      "validation_auc": 0.61019469983775,
+      "test_auc": 0.5910344827586207
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.0003,
+      "validation_auc": 0.48333556135623273,
+      "test_auc": 0.48494563058360507
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.001,
+      "validation_auc": 0.48722287499384365,
+      "test_auc": 0.48627599523286
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.003,
+      "validation_auc": 0.48733193085155035,
+      "test_auc": 0.48843783778789923
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.01,
+      "validation_auc": 0.4904664072778954,
+      "test_auc": 0.4904795779787696
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.03,
+      "validation_auc": 0.4916308424037318,
+      "test_auc": 0.49045186204857677
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.1,
+      "validation_auc": 0.48880594389603815,
+      "test_auc": 0.48972662854186494
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 0.3,
+      "validation_auc": 0.4867901694939105,
+      "test_auc": 0.4898513502277325
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C": 1.0,
+      "validation_auc": 0.4883767563269987,
+      "test_auc": 0.49158821518648205
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.0003,
+      "validation_auc": 0.48844711494487403,
+      "test_auc": 0.4836845557598322
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.001,
+      "validation_auc": 0.48669166742888503,
+      "test_auc": 0.4849594885487015
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.003,
+      "validation_auc": 0.48662482674190344,
+      "test_auc": 0.4839801923485555
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.01,
+      "validation_auc": 0.486227300550908,
+      "test_auc": 0.4847747156807495
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.03,
+      "validation_auc": 0.4838878765065539,
+      "test_auc": 0.48681645587161976
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.1,
+      "validation_auc": 0.4861604598639264,
+      "test_auc": 0.4897912990456481
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 0.3,
+      "validation_auc": 0.48529856679495387,
+      "test_auc": 0.492987869661219
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C": 1.0,
+      "validation_auc": 0.4861323164167763,
+      "test_auc": 0.4939764045047625
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.0003,
+      "validation_auc": 0.5016252840729197,
+      "test_auc": 0.4833981578145065
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.001,
+      "validation_auc": 0.5012172040892429,
+      "test_auc": 0.4834628283182898
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.003,
+      "validation_auc": 0.5010026103047232,
+      "test_auc": 0.4832364815550485
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.01,
+      "validation_auc": 0.4989059234920389,
+      "test_auc": 0.48553228443935287
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.03,
+      "validation_auc": 0.490202562460863,
+      "test_auc": 0.48551380715255776
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.1,
+      "validation_auc": 0.4880284811685159,
+      "test_auc": 0.4849918238005931
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 0.3,
+      "validation_auc": 0.48641726881917136,
+      "test_auc": 0.48421115843349566
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C": 1.0,
+      "validation_auc": 0.4877083494571832,
+      "test_auc": 0.49138034571003586
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.0003,
+      "validation_auc": 0.48430651028291205,
+      "test_auc": 0.4838138967673987
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.001,
+      "validation_auc": 0.48382103581957236,
+      "test_auc": 0.48445136316183335
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.003,
+      "validation_auc": 0.48771186738807704,
+      "test_auc": 0.48604964846961873
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.01,
+      "validation_auc": 0.4885491349407932,
+      "test_auc": 0.48723219482451197
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.03,
+      "validation_auc": 0.4895200838674725,
+      "test_auc": 0.4859249267837511
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.1,
+      "validation_auc": 0.49388231817574174,
+      "test_auc": 0.48319490765975925
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 0.3,
+      "validation_auc": 0.4945647967691323,
+      "test_auc": 0.4852181705638344
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C": 1.0,
+      "validation_auc": 0.49410746575294273,
+      "test_auc": 0.48807753069539267
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.0003,
+      "validation_auc": 0.48455980130726306,
+      "test_auc": 0.483361203240916
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.001,
+      "validation_auc": 0.48352201169360226,
+      "test_auc": 0.4838462320192903
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.003,
+      "validation_auc": 0.4832300234294198,
+      "test_auc": 0.4850611136260752
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.01,
+      "validation_auc": 0.48662130881100973,
+      "test_auc": 0.48653929656969164
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.03,
+      "validation_auc": 0.48786665634740267,
+      "test_auc": 0.4871490470339335
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.1,
+      "validation_auc": 0.49204244031830235,
+      "test_auc": 0.490678208811818
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 0.3,
+      "validation_auc": 0.49185247205003907,
+      "test_auc": 0.4937685350283164
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C": 1.0,
+      "validation_auc": 0.491838400326464,
+      "test_auc": 0.49222568158091673
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.0003,
+      "validation_auc": 0.49896221038633926,
+      "test_auc": 0.48591568814035335
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.001,
+      "validation_auc": 0.49898683590259557,
+      "test_auc": 0.4859110688186546
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.003,
+      "validation_auc": 0.49913810693102745,
+      "test_auc": 0.4849779658354966
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.01,
+      "validation_auc": 0.49886019039041996,
+      "test_auc": 0.48707975720845154
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.03,
+      "validation_auc": 0.5013790289103561,
+      "test_auc": 0.4872414334679096
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.1,
+      "validation_auc": 0.4945260995293008,
+      "test_auc": 0.49095998743544494
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 0.3,
+      "validation_auc": 0.49228517754997225,
+      "test_auc": 0.4886965198030321
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C": 1.0,
+      "validation_auc": 0.4915921451639004,
+      "test_auc": 0.48951413974372
+    }
+  ]
+}

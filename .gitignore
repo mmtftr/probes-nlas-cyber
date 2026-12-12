@@ -1,0 +1,15 @@
+# Generated data, model artifacts, and rendered figures (not committed to git)
+store/
+data/*.jsonl
+*.npz
+*.pt
+*.safetensors
+experiments/*/figures/
+
+# Python, uv, and runtime locks
+__pycache__/
+*.pyc
+.uv-cache/
+.venv/
+.run.lock
+.DS_Store

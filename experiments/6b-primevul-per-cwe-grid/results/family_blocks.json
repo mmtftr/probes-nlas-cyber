@@ -1,0 +1,37 @@
+{
+  "key": [
+    "model",
+    "trained_family",
+    "tested_family"
+  ],
+  "rows": [
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_family": "memory",
+      "tested_family": "memory",
+      "cells": 42,
+      "auc": 0.5188592223397888
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_family": "memory",
+      "tested_family": "other",
+      "cells": 35,
+      "auc": 0.5381151439911058
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_family": "other",
+      "tested_family": "memory",
+      "cells": 35,
+      "auc": 0.5256664408493364
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_family": "other",
+      "tested_family": "other",
+      "cells": 20,
+      "auc": 0.4964609743209306
+    }
+  ]
+}

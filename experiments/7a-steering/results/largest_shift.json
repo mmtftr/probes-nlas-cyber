@@ -1,0 +1,330 @@
+{
+  "key": [
+    "model",
+    "direction",
+    "readout"
+  ],
+  "description": "Per model, direction and readout, the cell that moved farthest: the largest absolute difference between a subset's mean at an alpha and the same subset's mean at alpha 0, over 3 subsets and 6 alphas (18 cells). It is a maximum over alphas and subsets, not the shift at 4 sigma, and the subset is not always the memory subset. The post's numbers (L231) are the rows with direction memory and readout p_yes.",
+  "rows": [
+    {
+      "model": "qwen3.6-27b",
+      "direction": "memory",
+      "readout": "p_yes",
+      "subset": "memory_pos",
+      "alpha": -4.0,
+      "mean": 0.3597781746493182,
+      "mean_at_alpha_0": 0.3300783757170035,
+      "difference_of_means": 0.029699798932314725
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "memory",
+      "readout": "next_token_p_yes",
+      "subset": "memory_pos",
+      "alpha": -4.0,
+      "mean": 0.35977423784646045,
+      "mean_at_alpha_0": 0.33007539997482527,
+      "difference_of_means": 0.029698837871635186
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "injection",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": -4.0,
+      "mean": 0.39601661299714447,
+      "mean_at_alpha_0": 0.38142149233516376,
+      "difference_of_means": 0.01459512066198071
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "injection",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": -4.0,
+      "mean": 0.3960113587355181,
+      "mean_at_alpha_0": 0.3814170578718613,
+      "difference_of_means": 0.014594300863656817
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "random_0",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": -4.0,
+      "mean": 0.36456082659253913,
+      "mean_at_alpha_0": 0.38142149233516376,
+      "difference_of_means": -0.016860665742624625
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "random_0",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": -4.0,
+      "mean": 0.3645529303156357,
+      "mean_at_alpha_0": 0.3814170578718613,
+      "difference_of_means": -0.016864127556225628
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "random_1",
+      "readout": "p_yes",
+      "subset": "memory_pos",
+      "alpha": -4.0,
+      "mean": 0.31842374778100113,
+      "mean_at_alpha_0": 0.3300783757170035,
+      "difference_of_means": -0.01165462793600236
+    },
+    {
+      "model": "qwen3.6-27b",
+      "direction": "random_1",
+      "readout": "next_token_p_yes",
+      "subset": "memory_pos",
+      "alpha": -4.0,
+      "mean": 0.31842117262732483,
+      "mean_at_alpha_0": 0.33007539997482527,
+      "difference_of_means": -0.011654227347500434
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "memory",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": 4.0,
+      "mean": 0.32474324261923937,
+      "mean_at_alpha_0": 0.3215566761886318,
+      "difference_of_means": 0.0031865664306075514
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "memory",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": 4.0,
+      "mean": 0.3246226592382346,
+      "mean_at_alpha_0": 0.3214348304125161,
+      "difference_of_means": 0.0031878288257184972
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "injection",
+      "readout": "p_yes",
+      "subset": "injection_pos",
+      "alpha": 2.0,
+      "mean": 0.607484212033325,
+      "mean_at_alpha_0": 0.6051799490658958,
+      "difference_of_means": 0.002304262967429249
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "injection",
+      "readout": "next_token_p_yes",
+      "subset": "injection_pos",
+      "alpha": 2.0,
+      "mean": 0.6074224416075589,
+      "mean_at_alpha_0": 0.6051211442128279,
+      "difference_of_means": 0.00230129739473095
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "random_0",
+      "readout": "p_yes",
+      "subset": "injection_pos",
+      "alpha": 4.0,
+      "mean": 0.6074373081576923,
+      "mean_at_alpha_0": 0.6051799490658958,
+      "difference_of_means": 0.0022573590917964736
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "random_0",
+      "readout": "next_token_p_yes",
+      "subset": "injection_pos",
+      "alpha": 4.0,
+      "mean": 0.6073747133494307,
+      "mean_at_alpha_0": 0.6051211442128279,
+      "difference_of_means": 0.0022535691366027955
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "random_1",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": 4.0,
+      "mean": 0.3291434210904063,
+      "mean_at_alpha_0": 0.3215566761886318,
+      "difference_of_means": 0.007586744901774467
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "direction": "random_1",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": 4.0,
+      "mean": 0.32901872387301295,
+      "mean_at_alpha_0": 0.3214348304125161,
+      "difference_of_means": 0.007583893460496871
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "memory",
+      "readout": "p_yes",
+      "subset": "injection_pos",
+      "alpha": 4.0,
+      "mean": 0.9779766406493919,
+      "mean_at_alpha_0": 0.9817226939521406,
+      "difference_of_means": -0.0037460533027486864
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "memory",
+      "readout": "next_token_p_yes",
+      "subset": "injection_pos",
+      "alpha": 4.0,
+      "mean": 0.9779766406493765,
+      "mean_at_alpha_0": 0.981722693952127,
+      "difference_of_means": -0.0037460533027504628
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "injection",
+      "readout": "p_yes",
+      "subset": "injection_pos",
+      "alpha": -4.0,
+      "mean": 0.9779732889798346,
+      "mean_at_alpha_0": 0.9817226939521406,
+      "difference_of_means": -0.003749404972306025
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "injection",
+      "readout": "next_token_p_yes",
+      "subset": "injection_pos",
+      "alpha": -4.0,
+      "mean": 0.9779732889796474,
+      "mean_at_alpha_0": 0.981722693952127,
+      "difference_of_means": -0.003749404972479553
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "random_0",
+      "readout": "p_yes",
+      "subset": "injection_pos",
+      "alpha": 4.0,
+      "mean": 0.9954392458454496,
+      "mean_at_alpha_0": 0.9817226939521406,
+      "difference_of_means": 0.013716551893309004
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "random_0",
+      "readout": "next_token_p_yes",
+      "subset": "injection_pos",
+      "alpha": 4.0,
+      "mean": 0.9954392458454459,
+      "mean_at_alpha_0": 0.981722693952127,
+      "difference_of_means": 0.013716551893318885
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "random_1",
+      "readout": "p_yes",
+      "subset": "injection_pos",
+      "alpha": -4.0,
+      "mean": 0.9954390117502612,
+      "mean_at_alpha_0": 0.9817226939521406,
+      "difference_of_means": 0.013716317798120548
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "direction": "random_1",
+      "readout": "next_token_p_yes",
+      "subset": "injection_pos",
+      "alpha": -4.0,
+      "mean": 0.995439011750199,
+      "mean_at_alpha_0": 0.981722693952127,
+      "difference_of_means": 0.01371631779807203
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "memory",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": -2.0,
+      "mean": 0.6912500109692464,
+      "mean_at_alpha_0": 0.6829738527924465,
+      "difference_of_means": 0.008276158176799941
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "memory",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": -2.0,
+      "mean": 0.6912482713672119,
+      "mean_at_alpha_0": 0.6829721638772239,
+      "difference_of_means": 0.008276107489987972
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "injection",
+      "readout": "p_yes",
+      "subset": "memory_pos",
+      "alpha": 2.0,
+      "mean": 0.6229821635382011,
+      "mean_at_alpha_0": 0.628603873957102,
+      "difference_of_means": -0.005621710418900916
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "injection",
+      "readout": "next_token_p_yes",
+      "subset": "memory_pos",
+      "alpha": 2.0,
+      "mean": 0.6229797864906645,
+      "mean_at_alpha_0": 0.6286015404292317,
+      "difference_of_means": -0.00562175393856712
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "random_0",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": -2.0,
+      "mean": 0.6909671895425146,
+      "mean_at_alpha_0": 0.6829738527924465,
+      "difference_of_means": 0.00799333675006808
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "random_0",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": -2.0,
+      "mean": 0.6909656104115225,
+      "mean_at_alpha_0": 0.6829721638772239,
+      "difference_of_means": 0.007993446534298565
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "random_1",
+      "readout": "p_yes",
+      "subset": "negative",
+      "alpha": 4.0,
+      "mean": 0.6913178526940418,
+      "mean_at_alpha_0": 0.6829738527924465,
+      "difference_of_means": 0.00834399990159529
+    },
+    {
+      "model": "qwen3-32b",
+      "direction": "random_1",
+      "readout": "next_token_p_yes",
+      "subset": "negative",
+      "alpha": 4.0,
+      "mean": 0.6913162418613445,
+      "mean_at_alpha_0": 0.6829721638772239,
+      "difference_of_means": 0.008344077984120624
+    }
+  ]
+}

@@ -1,0 +1,5496 @@
+{
+  "key": [
+    "model",
+    "trained_on",
+    "tested_on"
+  ],
+  "bootstrap": {
+    "strategy": "PairIndices",
+    "seed": 42,
+    "draws": 10000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "point": "mann-whitney",
+  "family": {
+    "name": "every cell of the per-CWE grids of both models",
+    "size": 288,
+    "correction": "Bonferroni"
+  },
+  "chance": 0.5,
+  "rows": [
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.8728938714903492,
+        "ci95": [
+          0.7009552232790977,
+          0.9753162500328121
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.00010026067776218167,
+      "p_bonferroni": 0.02887507519550832,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.6077784399924218,
+        "ci95": [
+          0.5398644642130747,
+          0.7113518330274818
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0216978302169783,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.5234521450602797,
+        "ci95": [
+          0.44999403862681886,
+          0.9878366264372482
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.4180229053646775,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6162791886061711,
+        "ci95": [
+          0.30950211098691666,
+          0.6571206177005735
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.09951894167167769,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.6708818803963893,
+        "ci95": [
+          0.5959422994657027,
+          0.7281592257329536
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.000701051577366049,
+      "p_bonferroni": 0.20190285428142213,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.6512741641763168,
+        "ci95": [
+          0.29614890836507557,
+          0.9716041431021378
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.37707327314717615,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.5552509045151525,
+        "ci95": [
+          0.47309188304366867,
+          0.8031244533116495
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.35206479352064796,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5243868075485723,
+        "ci95": [
+          0.366643833514837,
+          0.7020593353180875
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7456254374562544,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5064143056507373,
+        "ci95": [
+          0.45262330695553565,
+          0.8015775457566533
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.9048,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.559545542573107,
+        "ci95": [
+          0.3633504045167145,
+          0.7121580277553192
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.39077914233944033,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.7056523987963742,
+        "ci95": [
+          0.5327112987481112,
+          0.7937603819763428
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.010798920107989201,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5383516791202917,
+        "ci95": [
+          0.5055291283094486,
+          0.6436103023106613
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.30226977302269775,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.6959903800728995,
+        "ci95": [
+          0.5769652569734754,
+          0.7999916460748014
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.01132945658712653,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.6444234330002415,
+        "ci95": [
+          0.5457111559277621,
+          0.7473570491648066
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.008399160083991601,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.468484545098547,
+        "ci95": [
+          0.44556063357972064,
+          0.7838262168285758
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.2906369298774362,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6156593888876105,
+        "ci95": [
+          0.3337543757251712,
+          0.6629318002498036
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.11735818801362999,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.5387520961181675,
+        "ci95": [
+          0.5180815698551536,
+          0.6452954293258222
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.28933400100150225,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7146479267837131,
+        "ci95": [
+          0.6281038144381993,
+          0.9130256148256191
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.00010497585555322275,
+      "p_bonferroni": 0.030233046399328153,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.5127038824837796,
+        "ci95": [
+          0.32074764517703935,
+          0.6426820275283632
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.813018698130187,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.4416817175273058,
+        "ci95": [
+          0.36076859584522475,
+          0.4990148337188835
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.12518748125187482,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5802551905650373,
+        "ci95": [
+          0.4538794379843944,
+          0.6526017958892477
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.0854,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.43853052505560414,
+        "ci95": [
+          0.37865866099947604,
+          0.6392500343955275
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.19428226293537346,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.588782545442597,
+        "ci95": [
+          0.45197212060664016,
+          0.6729644304149212
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.1161883811618838,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5894683855680701,
+        "ci95": [
+          0.5491598605909322,
+          0.6965426342496638
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0522947705229477,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.5831185512557119,
+        "ci95": [
+          0.43170581032271577,
+          0.916767771538928
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.5730900340886305,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5463225189389366,
+        "ci95": [
+          0.44369933405168993,
+          0.6635752967497026
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.42215778422157785,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.7691368157250374,
+        "ci95": [
+          0.37044580904463315,
+          0.9898453315371797
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.12316656620454089,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6585421094663602,
+        "ci95": [
+          0.3088456128659154,
+          0.7369239760641849
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.16536380036079373,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.5032991980118097,
+        "ci95": [
+          0.28733470323833465,
+          0.5358158344136073
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.9203805708562844,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.5745000817146059,
+        "ci95": [
+          0.42072540919713564,
+          0.6360483062254213
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.09080411505353769,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.5906064297374061,
+        "ci95": [
+          0.43552133451998254,
+          0.6603047484014813
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.12808719128087193,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.4557482888732889,
+        "ci95": [
+          0.3499511414271193,
+          0.6526925281735303
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.5000499950005,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5625250130736896,
+        "ci95": [
+          0.5278425645694357,
+          0.7188635883966856
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.1801,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.4921231682912659,
+        "ci95": [
+          0.33951562327727497,
+          0.8033289625148918
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.9330581840144957,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.6128657126678985,
+        "ci95": [
+          0.4591165168882831,
+          0.7539878621894102
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.11148885111488852,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.6507178644974402,
+        "ci95": [
+          0.5820542345819755,
+          0.6917213964629002
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 9.999000099990002e-05,
+      "p_bonferroni": 0.028797120287971205,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.558462153281618,
+        "ci95": [
+          0.27768349135408704,
+          0.6791651224838023
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.615901343493082,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5453021507670345,
+        "ci95": [
+          0.43164474501797406,
+          0.6223156660945864
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.41445855414458554,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.5444051206578887,
+        "ci95": [
+          0.40641579125912797,
+          0.7058070129259579
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.32178018886879645,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6058330927571219,
+        "ci95": [
+          0.4120143982132808,
+          0.6779586050418668
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.0989176187612748,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.4681729960887327,
+        "ci95": [
+          0.42481279249518633,
+          0.7897245452976914
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.49083625438157236,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7793221189764662,
+        "ci95": [
+          0.5566262696990087,
+          0.8958755241481036
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.00010497585555322275,
+      "p_bonferroni": 0.030233046399328153,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.3178007433447728,
+        "ci95": [
+          0.269664317937836,
+          0.4628526953446505
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.013598640135986401,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.48222129023599614,
+        "ci95": [
+          0.38442373723454043,
+          0.5869612257484681
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7141285871412859,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.6100049220605432,
+        "ci95": [
+          0.41556354582805277,
+          0.6785164670702615
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.2737,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.7573773628089037,
+        "ci95": [
+          0.6820481158531443,
+          0.8185546760882548
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.00010066438494060802,
+      "p_bonferroni": 0.02899134286289511,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.6050542399258086,
+        "ci95": [
+          0.4412701309638902,
+          0.6842120966679153
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.10228977102289771,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.6125223920683598,
+        "ci95": [
+          0.5303679823519473,
+          0.658369829177834
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0081991800819918,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.7413485201639858,
+        "ci95": [
+          0.6860242751765111,
+          0.8980033626617857
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.0014036494886705434,
+      "p_bonferroni": 0.4042510527371165,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.4951601592323225,
+        "ci95": [
+          0.41518765649641515,
+          0.571820711056564
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8912108789121088,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.5224229829402453,
+        "ci95": [
+          0.43247158608024033,
+          0.6805627139721697
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.4948764315852923,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.53950469498423,
+        "ci95": [
+          0.47762737473833294,
+          0.6893058990095351
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.4882742032471437,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.9491644934306764,
+        "ci95": [
+          0.6661675158103011,
+          0.9834465478015594
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.00010015022533800701,
+      "p_bonferroni": 0.028843264897346017,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.6432818920433321,
+        "ci95": [
+          0.48191331805497445,
+          0.9424555536926169
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.16911610329624185,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.5220631936259772,
+        "ci95": [
+          0.43376852525007936,
+          0.6725753438099726
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7112288771122888,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5122646361984597,
+        "ci95": [
+          0.434375419045602,
+          0.6127502350651116
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7606239376062394,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5125402386704083,
+        "ci95": [
+          0.4160470522316618,
+          0.7059260370323215
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.7276,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.4202649045486822,
+        "ci95": [
+          0.22405894326755574,
+          0.7803845152256432
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.6215019126233139,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.4611599670625972,
+        "ci95": [
+          0.39705052231669785,
+          0.6257875737351729
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.417958204179582,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5699181347150405,
+        "ci95": [
+          0.514599061961278,
+          0.6681790319145039
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.08689131086891311,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.4357332109749821,
+        "ci95": [
+          0.3036512369081947,
+          0.8454654862818572
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.602065369961901,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5269026594282453,
+        "ci95": [
+          0.4204747658767256,
+          0.6592442876287306
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6994300569943006,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.5218115002520429,
+        "ci95": [
+          0.037417635280584775,
+          0.5610756928502707
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.47367892304601167,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.44817224620430013,
+        "ci95": [
+          0.41186075810244815,
+          0.6745194749607268
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.19322509520946082,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.4958034432085771,
+        "ci95": [
+          0.2108598531976794,
+          0.5325122723220531
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.9162744116174262,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.541990217594322,
+        "ci95": [
+          0.345162229363921,
+          0.68737390787861
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.5350619357547765,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.43476678426234483,
+        "ci95": [
+          0.3467285378500294,
+          0.5723316215811973
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.45855414458554145,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.45726988829930004,
+        "ci95": [
+          0.36290566033625005,
+          0.5808001246812875
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.36906309369063095,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5110865912618681,
+        "ci95": [
+          0.3669155797811907,
+          0.5817383733066759
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.8144,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.7495021742830148,
+        "ci95": [
+          0.7161259115003678,
+          0.8149499940223315
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.00010066438494060802,
+      "p_bonferroni": 0.02899134286289511,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.4711093967622884,
+        "ci95": [
+          0.3934384983669384,
+          0.5530140480105289
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.458054194580542,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5184901915698089,
+        "ci95": [
+          0.47577517625719884,
+          0.6379498646387556
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6465353464653535,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.5080966364059689,
+        "ci95": [
+          0.4625144330342939,
+          0.8406796396267405
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.7846400641668337,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.45909152875578146,
+        "ci95": [
+          0.4113133626243552,
+          0.5775996641042268
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.1972802719728027,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.470455117412884,
+        "ci95": [
+          0.4420184944322365,
+          0.9717572760683546
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.34739803094233473,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5407973453984046,
+        "ci95": [
+          0.3629071939650587,
+          0.7063346740573506
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.3230106233714171,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.559978024207935,
+        "ci95": [
+          0.4226329768962679,
+          0.6285127968230584
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.14611917876815222,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.3523163172394471,
+        "ci95": [
+          0.24294204258059587,
+          0.41819748061230244
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.00010497585555322275,
+      "p_bonferroni": 0.030233046399328153,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.7752392230871261,
+        "ci95": [
+          0.6365198570093786,
+          0.9753685326236443
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0013998600139986002,
+      "p_bonferroni": 0.40315968403159685,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5965408528276175,
+        "ci95": [
+          0.4230976823122592,
+          0.7825901476325072
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.2713728627137286,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.49608791257837526,
+        "ci95": [
+          0.41807771723953074,
+          0.8560264806305157
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.942,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.27129242199282866,
+        "ci95": [
+          0.21607430512300954,
+          0.3635637928957464
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.00010066438494060802,
+      "p_bonferroni": 0.02899134286289511,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.475392675421837,
+        "ci95": [
+          0.3724321185249331,
+          0.6094298854537115
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6185381461853815,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5011766250783922,
+        "ci95": [
+          0.46013574263721835,
+          0.6331758641971501
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.9769023097690231,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.4190861650270056,
+        "ci95": [
+          0.3495444737806261,
+          0.542278570482559
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.08411870864247042,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.3741472021533607,
+        "ci95": [
+          0.3250319929646336,
+          0.5431381625475269
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.037896210378962104,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.38370710241616285,
+        "ci95": [
+          0.36054448907822967,
+          0.5707935733866132
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.06921840466144263,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.42663660030598505,
+        "ci95": [
+          0.32976074481194395,
+          0.6905786406192426
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.4254359591100421,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.4790582743149707,
+        "ci95": [
+          0.3923048272973547,
+          0.8020613423561321
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.5266900350525788,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7300919872992155,
+        "ci95": [
+          0.6105810509350271,
+          0.9603048155741136
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.026453915599412136,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.6179770097671914,
+        "ci95": [
+          0.4580931263695212,
+          0.8915952767623193
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.39916008399160086,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.6749959867239279,
+        "ci95": [
+          0.4907491493040935,
+          0.8819528126225997
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.07379262073792621,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5168917022575783,
+        "ci95": [
+          0.394407826271192,
+          0.8449797943953613
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.8905,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.7535000381453161,
+        "ci95": [
+          0.5745352093853089,
+          0.8503625110497693
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.011576404268169922,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5222005119630357,
+        "ci95": [
+          0.3385997563800122,
+          0.7224466932816564
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7903209679032097,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.4550315570702991,
+        "ci95": [
+          0.4054754731194045,
+          0.6002931241938965
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.33956604339566043,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.3504931607076304,
+        "ci95": [
+          0.2528854567404126,
+          0.5554081641226587
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.05193503108081011,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5104733554828994,
+        "ci95": [
+          0.4193221883210757,
+          0.6224392623537197
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8341165883411659,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.7515603494414892,
+        "ci95": [
+          0.39396718453577473,
+          0.81594988986252
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.3654812135824794,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6849414807082285,
+        "ci95": [
+          0.42030581367608255,
+          0.7737662346125045
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.10172379234315494,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.3396146125080277,
+        "ci95": [
+          0.3116130510999677,
+          0.4734614083017699
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.0022033049574361543,
+      "p_bonferroni": 0.6345518277416125,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.9161094508778483,
+        "ci95": [
+          0.8058236482269142,
+          0.9776991902519477
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.00010497585555322275,
+      "p_bonferroni": 0.030233046399328153,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.4431057121222777,
+        "ci95": [
+          0.32160114977502735,
+          0.5543515901350033
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.21457854214578542,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.49361908461173165,
+        "ci95": [
+          0.4082082383083944,
+          0.5856391839807034
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8661133886611339,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.7058751874521727,
+        "ci95": [
+          0.4188274994874477,
+          0.7993537784980231
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.1601,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.7786743035545566,
+        "ci95": [
+          0.5510383562474287,
+          0.8703739898481165
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.013589691966982082,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5373070472388866,
+        "ci95": [
+          0.38830894307916863,
+          0.7855850897654562
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7205279472052795,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.6458159851568026,
+        "ci95": [
+          0.3684623373702903,
+          0.7562345228372006
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.37146285371462856,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.4648349588387464,
+        "ci95": [
+          0.3232735723006045,
+          0.7087179612254175
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.5472227792259876,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.6527383798665504,
+        "ci95": [
+          0.5030818452555832,
+          0.7438565054258458
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.021097890210978902,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.6078271578149201,
+        "ci95": [
+          0.5027999862958558,
+          0.7723580056624549
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.28822583885875025,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6175888471483351,
+        "ci95": [
+          0.5172084156899053,
+          0.6587228201633811
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.009621166566446182,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.4645597427126445,
+        "ci95": [
+          0.26667821904885053,
+          0.493642264187045
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.32008012018027043,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7146601839745984,
+        "ci95": [
+          0.09737395294155299,
+          0.9976648053387956
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.593323535586815,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.40852876047979336,
+        "ci95": [
+          0.3061717720242409,
+          0.44146028356085426
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0332966703329667,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.4862738215679392,
+        "ci95": [
+          0.39487762148687855,
+          0.5438604154385069
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7322267773222678,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5952055651961247,
+        "ci95": [
+          0.3258969261809872,
+          0.6937223331773619
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.3728,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.8876463166295973,
+        "ci95": [
+          0.772573041182677,
+          0.9788953242126269
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.00010066438494060802,
+      "p_bonferroni": 0.02899134286289511,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5007599849645912,
+        "ci95": [
+          0.4396511685443682,
+          0.56497881094742
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.9803019698030196,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5353033639704051,
+        "ci95": [
+          0.39912824581320416,
+          0.579632673322558
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.395960403959604,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.48216755030326897,
+        "ci95": [
+          0.36638895419687784,
+          0.533335458556215
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.33998395829155803,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.6378501585499238,
+        "ci95": [
+          0.5692023156486018,
+          0.719372661876137
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0023997600239976003,
+      "p_bonferroni": 0.6911308869113089,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.6091541337795039,
+        "ci95": [
+          0.4517022344221747,
+          0.9508438180555131
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.2250351617440225,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.47538989253913894,
+        "ci95": [
+          0.42015333247050035,
+          0.5683776641587698
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.49929845660453,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.552893423540745,
+        "ci95": [
+          0.5232977071103335,
+          0.739883421601174
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.2800200300450676,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.6503014685282033,
+        "ci95": [
+          0.0055322757853616044,
+          0.7639388628235441
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.14266218769682973,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.567338847743111,
+        "ci95": [
+          0.4084872397745418,
+          0.8130302892033069
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6088391160883911,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.49311231495055025,
+        "ci95": [
+          0.3537738395890816,
+          0.6932090863886474
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.9251074892510749,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5233453314489155,
+        "ci95": [
+          0.40734201214533766,
+          0.6993370825333817
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.5145,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.5503859719133104,
+        "ci95": [
+          0.4010590169928931,
+          0.8535333300658041
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.6771693174954702,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.46174321232586274,
+        "ci95": [
+          0.3855782828860018,
+          0.5995752473664957
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.43665633436656337,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5009783043388997,
+        "ci95": [
+          0.46033214122106986,
+          0.6362694008294216
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.9804019598040196,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.664907606908972,
+        "ci95": [
+          0.6047309698390936,
+          0.9127782540589863
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.08853017846400642,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 112,
+      "tokens": 169151,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.36558143782820907,
+        "ci95": [
+          0.2618821208237473,
+          0.5368817386165926
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0675932406759324,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 389,
+      "tokens": 184640,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.5936369560429008,
+        "ci95": [
+          0.5551387971913706,
+          0.8958425069502023
+        ],
+        "valid_draws": 9953
+      },
+      "p_raw": 0.3654812135824794,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 131,
+      "tokens": 170328,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5194837421908614,
+        "ci95": [
+          0.36467283025301644,
+          0.5720704312813751
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.4571056323912608,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 267,
+      "tokens": 172139,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.7629317529568646,
+        "ci95": [
+          0.6262665722001391,
+          0.7806422194742022
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.00010015022533800701,
+      "p_bonferroni": 0.028843264897346017,
+      "pairs": 329,
+      "positive_tokens": 208,
+      "tokens": 172688,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.5912664596563317,
+        "ci95": [
+          0.21183129793768105,
+          0.9278628812862539
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.6247113163972287,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 10,
+      "tokens": 171338,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.6347501395454279,
+        "ci95": [
+          0.3855636576545971,
+          0.7375822942949748
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.13208679132086792,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 63,
+      "tokens": 168666,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.3742480075568311,
+        "ci95": [
+          0.3015015874647632,
+          0.4615414205424042
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0091990800919908,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 224,
+      "tokens": 173199,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5591708132626247,
+        "ci95": [
+          0.5082740395073944,
+          0.6737968250791126
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.1974,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 196,
+      "tokens": 179439,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.6426262756673963,
+        "ci95": [
+          0.3689094286640332,
+          0.755105819700881
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.13247433058184013,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 25,
+      "tokens": 170426,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.6053345817519197,
+        "ci95": [
+          0.48256807974176574,
+          0.6532721188445558
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0370962903709629,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 190,
+      "tokens": 185997,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5526906881759606,
+        "ci95": [
+          0.5002478767154065,
+          0.7197680796967296
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.32786721327867213,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 771,
+      "tokens": 184849,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.9245909702833035,
+        "ci95": [
+          0.8261643284073102,
+          0.991189536342496
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.00010026067776218167,
+      "p_bonferroni": 0.02887507519550832,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.6334462915923761,
+        "ci95": [
+          0.5502240721024555,
+          0.7236443722638514
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.008799120087991202,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.36118772103503916,
+        "ci95": [
+          0.32243184662044433,
+          0.9181628808359308
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.21847140138235,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.47691450969557786,
+        "ci95": [
+          0.23723060653040842,
+          0.5537261142102826
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.5044097013429545,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.6319186377037134,
+        "ci95": [
+          0.39900345064657716,
+          0.6722631454723652
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.21462193289934903,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.5640652814351731,
+        "ci95": [
+          0.24778920078070069,
+          0.9874942904915934
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.666806634474071,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.6000481984977022,
+        "ci95": [
+          0.5066418411415884,
+          0.8155759639106038
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.23587641235876414,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5599725197489481,
+        "ci95": [
+          0.4213826091714497,
+          0.7530571907287478
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.42755724427557246,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.4517259693543832,
+        "ci95": [
+          0.37840499810162415,
+          0.7652406885402103
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.5346,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.5828696905605475,
+        "ci95": [
+          0.5066233551302156,
+          0.775805130904939
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.14314475538554458,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.6986366289307436,
+        "ci95": [
+          0.49911663907639053,
+          0.7947729063550579
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0254974502549745,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-119",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.4961129138138856,
+        "ci95": [
+          0.4510293551070588,
+          0.6488888696370225
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.9258074192580742,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.6457555395173907,
+        "ci95": [
+          0.45945996901825364,
+          0.7071615635391902
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.05464206938038901,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.6226284686845751,
+        "ci95": [
+          0.566787084733341,
+          0.7087635908006922
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.006299370062993701,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.4000448139994539,
+        "ci95": [
+          0.3316978089533378,
+          0.9165554437344318
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.3674246218571572,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5781551206119524,
+        "ci95": [
+          0.3195138710795679,
+          0.6336880089458148
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.19142112647825216,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.3971488187195441,
+        "ci95": [
+          0.3489556011755227,
+          0.7431397067490568
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.33410115172759136,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7558817989396718,
+        "ci95": [
+          0.610731580804564,
+          0.8624302756191761
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.00010497585555322275,
+      "p_bonferroni": 0.030233046399328153,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.43018894879210023,
+        "ci95": [
+          0.24742544959500354,
+          0.5718244259821871
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.2542745725427457,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.45046696345481846,
+        "ci95": [
+          0.2770153682618948,
+          0.5896209130359096
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.5921407859214078,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.583036305739469,
+        "ci95": [
+          0.4340976215005635,
+          0.6303975807369531
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.0937,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.4605040347024828,
+        "ci95": [
+          0.29687881216605344,
+          0.8070797819371448
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.7260922085766056,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5669496178650896,
+        "ci95": [
+          0.3849905830914091,
+          0.6927279439401725
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.42055794420557946,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-125",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5728625243139785,
+        "ci95": [
+          0.5330271107313113,
+          0.6598586842043874
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.051794820517948204,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.6742884922565664,
+        "ci95": [
+          0.4458751312824638,
+          0.8416439877593813
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.26338480048125124,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5169112933473942,
+        "ci95": [
+          0.44021967635762704,
+          0.6196160011575476
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6724327567243276,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.6413015648982445,
+        "ci95": [
+          0.30629504924382245,
+          0.9847691344590382
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.2954021837123109,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5517468731833383,
+        "ci95": [
+          0.3434298469400489,
+          0.5879904512823522
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.1948286229705352,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.6787783583452097,
+        "ci95": [
+          0.40291472914856236,
+          0.7240598136211291
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.11527290936404606,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7138007205347949,
+        "ci95": [
+          0.2782856641233821,
+          0.7829833976031875
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.09185387360906991,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.518828122288,
+        "ci95": [
+          0.4534778545263069,
+          0.6785615931105101
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6757324267573243,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.39936777565469506,
+        "ci95": [
+          0.34831861048889096,
+          0.5106706386142971
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.035096490350964904,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.642766889773271,
+        "ci95": [
+          0.567427739033279,
+          0.6940569543839807
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.0042,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.5630481200576578,
+        "ci95": [
+          0.3499475553854741,
+          0.6991313697423859
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.5941211999194685,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5980203177391445,
+        "ci95": [
+          0.4625223065089824,
+          0.6935794261704963
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.07779222077792221,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-190",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.6137084960725324,
+        "ci95": [
+          0.5089580343006478,
+          0.6489682870067087
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.015898410158984102,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.630708438231782,
+        "ci95": [
+          0.3422307330380001,
+          0.7202976191953054
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.12552636855825144,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5303623552627764,
+        "ci95": [
+          0.4861544312637158,
+          0.595893260365956
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.19408059194080593,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.534763960895916,
+        "ci95": [
+          0.4402526956711883,
+          0.7523391257080986
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.2584393468897125,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.566324026269289,
+        "ci95": [
+          0.3377356193799011,
+          0.6537997422081208
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.17799158147925437,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.5208503129347183,
+        "ci95": [
+          0.49761807681778125,
+          0.655759034840797
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.4160240360540811,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7039575809149854,
+        "ci95": [
+          0.2817327967544181,
+          0.9696869392251182
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.4450976275456645,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.3146972039530779,
+        "ci95": [
+          0.25073802494355096,
+          0.46842993592357896
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.012098790120987902,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5935920106395337,
+        "ci95": [
+          0.4512255253376687,
+          0.6756762470462133
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0902909709029097,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5768303376211606,
+        "ci95": [
+          0.4462558677645905,
+          0.6289265914762945
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.1907,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.765330185502014,
+        "ci95": [
+          0.5948600457717121,
+          0.9546116755054292
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.00010066438494060802,
+      "p_bonferroni": 0.02899134286289511,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.629792045528574,
+        "ci95": [
+          0.577758225604863,
+          0.7078281488590831
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0028997100289971,
+      "p_bonferroni": 0.8351164883511648,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-20",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.592930855658068,
+        "ci95": [
+          0.5271307511063107,
+          0.6636122835397164
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.015598440155984402,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.5337378659654625,
+        "ci95": [
+          0.49330931732029903,
+          0.8532454920815559
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.2215760978544215,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.4465005831940708,
+        "ci95": [
+          0.29269062333423584,
+          0.6400560611169097
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.5705429457054294,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.4286718385306585,
+        "ci95": [
+          0.3217782375986932,
+          0.7326405889343109
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.12350996694380446,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5175924950644357,
+        "ci95": [
+          0.44827817701309836,
+          0.8115235702173427
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.7882341150531168,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.9392660091009062,
+        "ci95": [
+          0.5980303141916162,
+          0.9830616999601942
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.00010015022533800701,
+      "p_bonferroni": 0.028843264897346017,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.5321452475451711,
+        "ci95": [
+          0.4791510756293417,
+          0.7823983063425309
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.44709216880117575,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.4884532554680595,
+        "ci95": [
+          0.3890759709725179,
+          0.5537323687584388
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.674932506749325,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5889044395447186,
+        "ci95": [
+          0.47275438755296406,
+          0.6583002537308644
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.05849415058494151,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.39435871277379997,
+        "ci95": [
+          0.3502860333382855,
+          0.6379365071194651
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.1945,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.5513047109698105,
+        "ci95": [
+          0.44602338517698714,
+          0.8175846096650374
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.5030199315482182,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.43020014054845246,
+        "ci95": [
+          0.32911756089879185,
+          0.5646456274600513
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.23717628237176283,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-200",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.4716600665415808,
+        "ci95": [
+          0.4211321444482578,
+          0.6173584887298412
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.5495450454954505,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.47992752404642364,
+        "ci95": [
+          0.28552094244249865,
+          0.5422462532034522
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.7127531582113495,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.49166842039051484,
+        "ci95": [
+          0.3940257014322778,
+          0.5663898632794673
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8573142685731426,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.492572194786004,
+        "ci95": [
+          0.18916537646335965,
+          0.6418712585967679
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.7606931784032855,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.49183804442295626,
+        "ci95": [
+          0.44230561692458775,
+          0.7240115141440565
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.833132892363199,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.44055186128213364,
+        "ci95": [
+          0.25376550454605196,
+          0.46689577719824127
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.21372058087130696,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.5622628276858682,
+        "ci95": [
+          0.4556899942183539,
+          0.8654712146601476
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.4911820281335293,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.49078921368356687,
+        "ci95": [
+          0.2997334882112481,
+          0.5650142823534683
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8797120287971203,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.4647431041683454,
+        "ci95": [
+          0.4208127263428528,
+          0.5119986776799358
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.10728927107289271,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.4985639038607053,
+        "ci95": [
+          0.30276827482155877,
+          0.5885328178073915
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.983,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.5841420700246528,
+        "ci95": [
+          0.4495314750824088,
+          0.8255302261131904
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.26776726394201733,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.47928635169286854,
+        "ci95": [
+          0.32792949229241597,
+          0.5505867171740646
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.628937106289371,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-369",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5421003660384864,
+        "ci95": [
+          0.44993571424189427,
+          0.5814377030578185
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.15208479152084792,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.549800781548279,
+        "ci95": [
+          0.49294970756166684,
+          0.9299500384698319
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.3398836976137959,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.4031949855534571,
+        "ci95": [
+          0.35312037651089656,
+          0.567985018632258
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0552944705529447,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.418048185505619,
+        "ci95": [
+          0.3659671057025081,
+          0.9455997204131597
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.3653210457778223,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.4950252102291368,
+        "ci95": [
+          0.3461400807002464,
+          0.7006874809667037
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.9163158949689316,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.43646826034086317,
+        "ci95": [
+          0.40274800114937526,
+          0.6122042974067026
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.24246369554331498,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.42847325988017887,
+        "ci95": [
+          0.3593093296587741,
+          0.500512229975972
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.044824690321226116,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.7570582093657291,
+        "ci95": [
+          0.6305121485247603,
+          0.9784433688167099
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0026997300269973002,
+      "p_bonferroni": 0.7775222477752225,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.617355154680711,
+        "ci95": [
+          0.5069777787001907,
+          0.7698683603040678
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.07119288071192881,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5529720259935889,
+        "ci95": [
+          0.4541473510601528,
+          0.8436055727724822
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.3091,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.3441486710404009,
+        "ci95": [
+          0.19365746878713466,
+          0.4837371846001198
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.018421582444131265,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5088948011697023,
+        "ci95": [
+          0.4377387094883091,
+          0.6305573992228215
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7991200879912009,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-415",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.4882333014929167,
+        "ci95": [
+          0.4515693251621926,
+          0.6000402144150824
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.6999300069993001,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.5629009086237243,
+        "ci95": [
+          0.2963995561199544,
+          0.6110112399006744
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.1049729296170042,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.42749820065344657,
+        "ci95": [
+          0.38199901344922466,
+          0.5603135252310798
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.06309369063093691,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.2668307995642184,
+        "ci95": [
+          0.23119504350569492,
+          0.6532166952571269
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.11689872783732345,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.292443262595042,
+        "ci95": [
+          0.16689397706745152,
+          0.5702676507111796
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.1430146321908198,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.4764549741051427,
+        "ci95": [
+          0.39830281491368735,
+          0.9079895684065256
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.6039058587881823,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.4265122259373169,
+        "ci95": [
+          0.22711871959383692,
+          0.8454041946803821
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.6496955700188957,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.6987509779889076,
+        "ci95": [
+          0.5847309673319959,
+          0.929792798842958
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.058994100589941006,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.7346365296248837,
+        "ci95": [
+          0.5725961707104162,
+          0.8737511088624526
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.004999500049995001,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5210135351246539,
+        "ci95": [
+          0.434820738240325,
+          0.7812342203574753
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.8188,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.5880501407767644,
+        "ci95": [
+          0.32764589000720734,
+          0.8739556840207565
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.49547010267767266,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5573992539582344,
+        "ci95": [
+          0.34243569107793675,
+          0.7052918656605999
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.5634436556344365,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-416",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.4094988953074169,
+        "ci95": [
+          0.34932262891555194,
+          0.5803113235681518
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.24447555244475552,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.46263929420120725,
+        "ci95": [
+          0.18983083884166285,
+          0.49533401555039996
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.12602767194706235,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5749658379771423,
+        "ci95": [
+          0.40951606958319653,
+          0.678138698088197
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.32766723327667235,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.650534867430076,
+        "ci95": [
+          0.17670731652991906,
+          0.7047520012951162
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.3156365821897225,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.6143670534537439,
+        "ci95": [
+          0.30544512968382914,
+          0.7260621214133625
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.39126077370214474,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.37638464448246944,
+        "ci95": [
+          0.22611178680717156,
+          0.4061111563275951
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.05388082123184777,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.8771539545656578,
+        "ci95": [
+          0.3406634781063506,
+          0.9712593343778907
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.09006928406466513,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.3831977500247001,
+        "ci95": [
+          0.28801541522225627,
+          0.5738487069614713
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.10878912108789121,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.4738134362750244,
+        "ci95": [
+          0.40609886093682407,
+          0.5255580901773528
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.4106589341065893,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.6818601041463128,
+        "ci95": [
+          0.3519020163798953,
+          0.7791369158736594
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.2019,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.6304202422168635,
+        "ci95": [
+          0.3260489331163282,
+          0.8210507766585066
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.3470907992752164,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.5137841358820703,
+        "ci95": [
+          0.35631955123688536,
+          0.7862224790252117
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8964103589641036,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-476",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.6114116085676978,
+        "ci95": [
+          0.38912063976455435,
+          0.7044187906169699
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.3772622737726227,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.5084313965965758,
+        "ci95": [
+          0.28923601783568686,
+          0.6143508037360649
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.8392821335472228,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5910136811815465,
+        "ci95": [
+          0.43114359586989015,
+          0.6976553355891515
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.18888111188881113,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.46949212848538724,
+        "ci95": [
+          0.30300569356932183,
+          0.6529634688442817
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.5045577481718923,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5687075152959324,
+        "ci95": [
+          0.3830241202957268,
+          0.6730967623150815
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.3298256163559832,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.3788468540844295,
+        "ci95": [
+          0.20719666019199712,
+          0.48235821631896597
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.10766149223835754,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.734360307600905,
+        "ci95": [
+          0.5641022126194367,
+          0.8203247742332883
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.00010497585555322275,
+      "p_bonferroni": 0.030233046399328153,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.53878784116125,
+        "ci95": [
+          0.4500596264432032,
+          0.5776819475448363
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.23967603239676033,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5271018677648515,
+        "ci95": [
+          0.36210416237763277,
+          0.6660865270662502
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.7623237676232377,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.4829341088371608,
+        "ci95": [
+          0.23506663951970952,
+          0.5838776775661993
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.8054,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.9049484043054788,
+        "ci95": [
+          0.8418798899808698,
+          0.9982006266010631
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.00010066438494060802,
+      "p_bonferroni": 0.02899134286289511,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.4028904377721132,
+        "ci95": [
+          0.35565756132029985,
+          0.5463276299455977
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.059694030596940305,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-617",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.5768999466182286,
+        "ci95": [
+          0.5051678219722444,
+          0.6062106182671109
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.020897910208979104,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.5426618250259203,
+        "ci95": [
+          0.3663379820915671,
+          0.859951082011769
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.7022257870463204,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.5396277442866136,
+        "ci95": [
+          0.4844483005389967,
+          0.5803787819898347
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.08439156084391561,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.6533131463574654,
+        "ci95": [
+          0.6246468298933691,
+          0.7407302873435248
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.004908344185114695,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.5016210522680573,
+        "ci95": [
+          0.3625863419112263,
+          0.6268828905612863
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.9716376027259972,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.4973327952916638,
+        "ci95": [
+          0.45142308231668477,
+          0.7511217980934463
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.9266900350525789,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.59517007911886,
+        "ci95": [
+          0.5619642805930711,
+          0.7613901916026842
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.09069913919798446,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.5198051765987616,
+        "ci95": [
+          0.38929146422262023,
+          0.7695845387971587
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8534146585341466,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.5475075095189206,
+        "ci95": [
+          0.4685716959310642,
+          0.6882670103214557
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.30086991300869914,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5044872705137534,
+        "ci95": [
+          0.30499224710723233,
+          0.6056739104991341
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.9346,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.40373529926849966,
+        "ci95": [
+          0.19615901472092664,
+          0.7379995256704394
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.5058385343265552,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.4582623191390312,
+        "ci95": [
+          0.3598298603618516,
+          0.6189981825520844
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.5789421057894211,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-703",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.4877607706136338,
+        "ci95": [
+          0.4205787742519765,
+          0.6914994837458135
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.8518148185181482,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-119",
+      "auc": {
+        "value": 0.6834235221488167,
+        "ci95": [
+          0.6640477876232039,
+          0.805930630360003
+        ],
+        "valid_draws": 9973
+      },
+      "p_raw": 0.00010026067776218167,
+      "p_bonferroni": 0.02887507519550832,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 147636,
+      "vulnerable_functions": 13
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-125",
+      "auc": {
+        "value": 0.3956310079602237,
+        "ci95": [
+          0.32520224604452125,
+          0.577244449032665
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.05089491050894911,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 384,
+      "tokens": 161351,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-190",
+      "auc": {
+        "value": 0.4937621937380204,
+        "ci95": [
+          0.3660975391217289,
+          0.7649970398364873
+        ],
+        "valid_draws": 9982
+      },
+      "p_raw": 0.8821997395572473,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 114,
+      "tokens": 148603,
+      "vulnerable_functions": 8
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-20",
+      "auc": {
+        "value": 0.577135933785736,
+        "ci95": [
+          0.24684038047462778,
+          0.6358645147951693
+        ],
+        "valid_draws": 9977
+      },
+      "p_raw": 0.24914812587692925,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 232,
+      "tokens": 150007,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-200",
+      "auc": {
+        "value": 0.6861577015973279,
+        "ci95": [
+          0.499956739860129,
+          0.7662149590654602
+        ],
+        "valid_draws": 9984
+      },
+      "p_raw": 0.029644466700050075,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 173,
+      "tokens": 150522,
+      "vulnerable_functions": 15
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-369",
+      "auc": {
+        "value": 0.7678691214582826,
+        "ci95": [
+          0.4235162872487829,
+          0.9541912662383559
+        ],
+        "valid_draws": 9525
+      },
+      "p_raw": 0.12555112324165443,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 9,
+      "tokens": 149250,
+      "vulnerable_functions": 12
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-415",
+      "auc": {
+        "value": 0.6354918516500976,
+        "ci95": [
+          0.469132144314206,
+          0.7711955953870845
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.06519348065193481,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 51,
+      "tokens": 146911,
+      "vulnerable_functions": 10
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-416",
+      "auc": {
+        "value": 0.35736642054780277,
+        "ci95": [
+          0.2080331909994688,
+          0.4794864446103613
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.0428957104289571,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 209,
+      "tokens": 150793,
+      "vulnerable_functions": 17
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-476",
+      "auc": {
+        "value": 0.5162695022952347,
+        "ci95": [
+          0.427044698916495,
+          0.6152522358762901
+        ],
+        "valid_draws": 9999
+      },
+      "p_raw": 0.4725,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 183,
+      "tokens": 156150,
+      "vulnerable_functions": 31
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-617",
+      "auc": {
+        "value": 0.6676708518004607,
+        "ci95": [
+          0.5016582346377852,
+          0.9076586202137318
+        ],
+        "valid_draws": 9933
+      },
+      "p_raw": 0.11254278236359976,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 20,
+      "tokens": 148482,
+      "vulnerable_functions": 9
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-703",
+      "auc": {
+        "value": 0.595099140678393,
+        "ci95": [
+          0.40977698988041616,
+          0.7036905725262488
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.21807819218078192,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 177,
+      "tokens": 161659,
+      "vulnerable_functions": 35
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "trained_on": "CWE-787",
+      "tested_on": "CWE-787",
+      "auc": {
+        "value": 0.573631277789825,
+        "ci95": [
+          0.5311148748985818,
+          0.7172894122553543
+        ],
+        "valid_draws": 10000
+      },
+      "p_raw": 0.1700829917008299,
+      "p_bonferroni": 1.0,
+      "pairs": 329,
+      "positive_tokens": 716,
+      "tokens": 161422,
+      "vulnerable_functions": 48
+    }
+  ]
+}

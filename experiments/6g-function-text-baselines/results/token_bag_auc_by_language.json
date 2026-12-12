@@ -1,0 +1,199 @@
+{
+  "key": [
+    "dataset",
+    "tokenizer",
+    "tokens",
+    "weighting",
+    "language"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "all",
+      "weighting": "tfidf",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5572320499479708,
+        "ci95": [
+          0.5235431841831426,
+          0.6014665712799167
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "all",
+      "weighting": "tfidf",
+      "language": "Python",
+      "auc": {
+        "value": 0.8335026854405574,
+        "ci95": [
+          0.76973435912324,
+          0.894182755116853
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "live",
+      "weighting": "tfidf",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5548907388137356,
+        "ci95": [
+          0.5186004162330905,
+          0.6049752861602496
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "live",
+      "weighting": "tfidf",
+      "language": "Python",
+      "auc": {
+        "value": 0.8260995790390477,
+        "ci95": [
+          0.7652779793874293,
+          0.8872151255624909
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "all",
+      "weighting": "counts",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5481269510926119,
+        "ci95": [
+          0.5296566077003122,
+          0.5806484131113424
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "tokens": "all",
+      "weighting": "counts",
+      "language": "Python",
+      "auc": {
+        "value": 0.7710843373493975,
+        "ci95": [
+          0.7114203803164465,
+          0.8329293075918129
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "all",
+      "weighting": "tfidf",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5509885535900103,
+        "ci95": [
+          0.5232732830385016,
+          0.5917013527575442
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "all",
+      "weighting": "tfidf",
+      "language": "Python",
+      "auc": {
+        "value": 0.8169545652489476,
+        "ci95": [
+          0.7491617070692409,
+          0.8828639860647408
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "live",
+      "weighting": "tfidf",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5517689906347554,
+        "ci95": [
+          0.5171663631633715,
+          0.5999056971904266
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "live",
+      "weighting": "tfidf",
+      "language": "Python",
+      "auc": {
+        "value": 0.8210190158223255,
+        "ci95": [
+          0.756855131368849,
+          0.8816954565248948
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "all",
+      "weighting": "counts",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5345993756503642,
+        "ci95": [
+          0.522372528616025,
+          0.5576222684703434
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "tokens": "all",
+      "weighting": "counts",
+      "language": "Python",
+      "auc": {
+        "value": 0.7477137465524749,
+        "ci95": [
+          0.6870300479024531,
+          0.8114421541588038
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

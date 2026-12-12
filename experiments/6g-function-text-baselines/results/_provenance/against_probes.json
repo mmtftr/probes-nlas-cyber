@@ -1,0 +1,246 @@
+{
+  "experiment": "6g-function-text-baselines",
+  "stage": "against_probes",
+  "parameters": {
+    "C_candidates": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "boot": {
+      "PairWeights": {
+        "seed": 42,
+        "draws": 2000,
+        "order": "sorted pair ids"
+      }
+    },
+    "by_language": [
+      "sven"
+    ],
+    "char_scanner": {
+      "FunctionScannerFitting": {
+        "features": [
+          {
+            "CharNgrams": {
+              "analyzer": "char_wb",
+              "ngrams": [
+                3,
+                5
+              ],
+              "max_features": 50000
+            }
+          },
+          {
+            "CharNgrams": {
+              "analyzer": "char",
+              "ngrams": [
+                3,
+                5
+              ],
+              "max_features": 100000
+            }
+          },
+          {
+            "CharNgrams": {
+              "analyzer": "char",
+              "ngrams": [
+                3,
+                7
+              ],
+              "max_features": 200000
+            }
+          }
+        ],
+        "min_functions": 2,
+        "C_candidates": [
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          30.0,
+          100.0
+        ],
+        "max_iterations": 1000,
+        "folds": 5,
+        "fold_seed": 42,
+        "threshold_quantile": 0.99
+      }
+    },
+    "datasets": [
+      "sven",
+      "primevul"
+    ],
+    "kinds": [
+      "linear",
+      "mlp"
+    ],
+    "max_iterations": 1000,
+    "min_functions": 2,
+    "prompts": [
+      "primed",
+      "neutral"
+    ],
+    "scanners": [
+      "char48",
+      "causal_char",
+      "unigram"
+    ],
+    "token_bags": [
+      [
+        "all",
+        "tfidf"
+      ],
+      [
+        "live",
+        "tfidf"
+      ],
+      [
+        "all",
+        "counts"
+      ]
+    ],
+    "token_scanner": {
+      "ScannerFitting": {
+        "window": 48,
+        "ngrams": [
+          3,
+          5
+        ],
+        "hashed_features": 262144,
+        "negatives_per_positive": 25,
+        "min_negatives": 2000,
+        "max_negatives": 60000,
+        "C_candidates": [
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0
+        ],
+        "seed": 42
+      }
+    },
+    "tokenizers": [
+      "qwen",
+      "gemma"
+    ]
+  },
+  "source": {
+    "experiments/6g-function-text-baselines/experiment.py": "9852ea9671f917c3a027d67a135822020aa791b85cf176369d0cf44f22125d58",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "heads/stage2-Qwen_Qwen2.5-Coder-32B-Instruct/results/results.json": "13c75ab29e10a0313551ba6e5c1efcad3819cd7a55658719d509a519c8c16121",
+    "heads/stage2-Qwen_Qwen2.5-Coder-7B-Instruct/results/results.json": "b87a02a75c069e0807ee215bbffa67e43588e1f4c6b8f43be5e1dbc4d12460bf",
+    "heads/stage2-google_gemma-3-12b-it/results/results.json": "9e5de6f1a8db378cb52ab42fb2c47276ed36f4ef0cba2f3c7fdda6ecd7dc7e6b",
+    "heads/stage2-google_gemma-3-27b-it/results/results.json": "3e87d85992c472600e36524f31c59f9b07e8eefea960ea01a0e8dc2acaf0d1dd",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/Qwen_Qwen2.5-Coder-32B-Instruct/example_scores_verbalized.json": "149c31d3e67913252ff4a394b6ba2298a541dba5e2d049acbef781c4d7ffe932",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/Qwen_Qwen2.5-Coder-7B-Instruct/example_scores_verbalized.json": "c4ee61f9e3d4da494c30a6557ea75b50e8ae6acb1e1f4f7e96d764ccf9fbf9d3",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-12b-it/example_scores_verbalized.json": "d558e4f266b3c1d851550e8417e1813b2ffc52682422b005519a5b159f872b5f",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-1b-it/example_scores_verbalized.json": "e5d7289075ab97f5bd67f4a3b3017a275b757171e5ff039892746f3cfd9c5ced",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-27b-it/example_scores_verbalized.json": "064821a567e87d15f5582b6adc66950ac51e392e21dd05a24bc1d134daef84d3",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-4b-it/example_scores_verbalized.json": "8b882cc6c773c6c1fd0c4256f15f97ea88f83f232c59977e9fb20466beadf5cb",
+    "store/analyses/inputs/Qwen2.5-Coder-32B-Instruct/results/linear-scores.npz": "fbf86f90b1858dd6ff51d09c852996246b031d8264f20a8b9115f5b6a5e98b74",
+    "store/analyses/inputs/Qwen2.5-Coder-32B-Instruct/results/mlp-scores.npz": "f0b1faff537588569bf18a08ee0a4cc4d3af43ad4efca73d632cbdb9106bc624",
+    "store/analyses/scores/primevul-gemma-metadata.npz": "2fc0b31311d7f8b396c393df5441f2eb4c4b16282b317d27439117014d59c5fc",
+    "store/analyses/scores/primevul-gemma-scanners.npz": "7d44556857f7a1d48fb9751bb76216dc4b7c3015226f4be3e2e294db665ee638",
+    "store/analyses/scores/primevul-qwen-metadata.npz": "a616a9e4d035dae959d9034159d5cf5c4d0b7b7669c6ba2ff69781933804d21c",
+    "store/analyses/scores/primevul-qwen-scanners.npz": "926df1bfd5bb2a3c789da8898db50f1aa9e70e9728ba85875a014a3d659ec052",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-neutral.npz": "4e08a701c9df2d0acf85f320e534067e3e6024db9942d7d7b7268b8869858ae5",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-primed.npz": "bdc32005527aa16b41ddce4a264e6f955b60a1bbfcaedb638b91ff22206d3544",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-neutral.npz": "1b006e04c4159d12de7906037f9c069d4e6e2cce3f665dc7180dffa9a86dc566",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-primed.npz": "fe55a120353c9a40851a45810cb631b762acfe8c5dd05b2b762d865411a19799",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-neutral.npz": "c82d96e6c2b3043c971fa3a20f11a29821cf807ad6ffef9eb6861392d8483dca",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-primed.npz": "18c95e3d3e7c2b010bf007266eb8feb642743398f3d49be8ad278ac6b7389477",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-neutral.npz": "84ef6ef97991f8816ffe3d4cf26264883845d47f41116cb7fb1a6480db9a8594",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-primed.npz": "27d2f8b046989951b46d818aa769326ce6b3368454f7e3f58a819d406d953a2c",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-neutral.npz": "448ce93000ea8f3cb3afa9a73b8cb180bd408e13fc5805cbe9f284091f1ecee3",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-primed.npz": "f230836bfe270520865abb49316b2e435f1a9bdd78d292f1086b513df5ebcffa",
+    "store/analyses/scores/sven-assistant-neutral.npz": "002ce0b273f82116e2c3239da081243d754c4b34192e48151a0ee1cf93f99e85",
+    "store/analyses/scores/sven-assistant-primed.npz": "e05999d58d10f259b0a728122562b8e49dcf89e5d6c0e99e334f07613fc63013",
+    "store/analyses/scores/sven-gemma-metadata.npz": "452ce2c2f46cea49964827d6ec82f2fe7db1c3aea5e248e9cc1cb06a7bc8c9b8",
+    "store/analyses/scores/sven-gemma-scanners.npz": "a214efb2b11ea872742674d0c27b974f1d307e5f421256af9038bbe221c215a0",
+    "store/analyses/scores/sven-qwen-metadata.npz": "cc34b30622644ffd3abdeae17cda43c6945a4e6a12b9a3d06bc27ea00c05009b",
+    "store/analyses/scores/sven-qwen-scanners.npz": "0aa437edc8310804f2f8b35e5ae3dcea09fc68e14ce0410af78d4201c9126de6",
+    "store/baselines/example-baselines/tok/gemma/tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+    "store/baselines/example-baselines/tok/qwen/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "store/heads/google_gemma-3-12b-it/results/linear-scores.npz": "9515fba53eb73c2b12268a28aad1ac0f6dce3b89966b3a885564bda518c5de83",
+    "store/heads/google_gemma-3-12b-it/results/mlp-scores.npz": "6c5d53935ccc61e6b752706e3fd09a08b5c50865effa626c9cbcdc3608384c61",
+    "store/heads/google_gemma-3-12b-pt/results/linear-scores.npz": "1cb28e1e58bb0c976ecd20d62c62ca483bccbf191a5f526ed80512c1931c54c4",
+    "store/heads/google_gemma-3-12b-pt/results/mlp-scores.npz": "16f5ac8645789582b10cb4b019079ceacb878fcb7b92dee98f1442472ad062d9",
+    "store/heads/google_gemma-3-1b-it/results/linear-scores.npz": "9f8f0af8f04bdbf85a2e36e8edf7677b17c909b9858c57ffdeafce68b9a685aa",
+    "store/heads/google_gemma-3-1b-it/results/mlp-scores.npz": "50b757cb5bcebf4b68cd6b4868a6ab08cc46a2bf51a78a590d629498468cecbb",
+    "store/heads/google_gemma-3-27b-it/results/linear-scores.npz": "e9ceb29b848fd6a0628a501344d22a818112255a7b6368259f651f36d8593d94",
+    "store/heads/google_gemma-3-27b-it/results/mlp-scores.npz": "9431ccd4b3547b98b88758a983f69642d39b31a1d8865a7b66f2aff4652e40fe",
+    "store/heads/google_gemma-3-4b-it/results/linear-scores.npz": "65b5a17a57c0190809476ee9830812e3d6b333435ab449adf6c343f30f04c562",
+    "store/heads/google_gemma-3-4b-it/results/mlp-scores.npz": "b44c39bfcf91e48c4aacb2abe96cf065db8fc25850d10382f79952b70a7ef24b",
+    "store/heads/qwen7/results/linear-scores.npz": "d2f3378cd608c2fdbd973ce0ad2e639311f4fe5aeb345a52f6c2d3320fa7c504",
+    "store/heads/qwen7/results/mlp-scores.npz": "d64a094d7837adac80278bb80864b7056b201a0884c82be914aebe817e21c13b",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-32B-Instruct/results/neutral-scores.npz": "fa7a8ab56d73e280a213100c99293f6edddbf163b81ed03659fb717b7ef3d8d7",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-32B-Instruct/results/primed-scores.npz": "b3104ddf95596d54d1e08ceb804d1091f84b630235e80da5423d713b04da3c1f",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-7B-Instruct/results/neutral-scores.npz": "c0b679b9971c20774d748a5f2639ffe9fc4cdf8c357122d44851e7450d859de0",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-7B-Instruct/results/primed-scores.npz": "686f8a2e32a62257524fd06d21e475916110cb5484687adb03ee5f1a55828a20",
+    "store/heads/stage2-google_gemma-3-12b-it/results/neutral-scores.npz": "894703eb729c0decdfa0cb46ee00e483a6593c1ddbbcea1a78b6f22c0d91dc4c",
+    "store/heads/stage2-google_gemma-3-12b-it/results/primed-scores.npz": "53f3f462ce908018c0fabfde05611e1b2366c33ed2c1f036c2c73e4f1953411e",
+    "store/heads/stage2-google_gemma-3-27b-it/results/neutral-scores.npz": "121990ac480ff8a10186abe0e307606327472fbb25bcdbd470a9f6c3b8065b98",
+    "store/heads/stage2-google_gemma-3-27b-it/results/primed-scores.npz": "b51d19133ad6e3d56dd8a714743b45ff83d9467f7a0a71ccdf8048d4766cd688",
+    "store/heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/linear-scores.npz": "be265bbf0d125e69f1aa9daeebf3e01af390995921b4e50df9fb24c7d8842e96",
+    "store/heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/mlp-scores.npz": "ebe7f2323e414a26f9eba9c2753cb0e5bfbcbbf6e8893fbcc01ad2ae9bbb422b",
+    "store/heads/stage3-google_gemma-3-12b-it/results/linear-scores.npz": "8ddaaea3b9dc36c91cd18ff33af31fc37b6cedaa327bc9e6beb70a2c921fcf5f",
+    "store/heads/stage3-google_gemma-3-12b-it/results/mlp-scores.npz": "680078b9ae3d6b99c221fbaa65e28e28b24b4e86a27d29c2e5a435ff04c5a00a",
+    "store/pipeline/manifests/primevul.jsonl": "169eede9478f26fdc435ed80167697ec536162aa99bed1b5a9b5a2882bc9d0b0",
+    "store/pipeline/manifests/sven.jsonl": "ebeaba4dbe312c4a3943b266fa8cd18ec3dccb4924d7dac1691e3b2809c1e5bc"
+  },
+  "gates": [],
+  "outputs": {
+    "probe_vs_baseline.json": "04994019a67d0654ac693d11bcefae12029516527c9b1ab3d2547ed6cef1af65",
+    "max_pooled_probe_vs_scanner.json": "29fd0072c0bef95d4b8bd7d545cd757541971b01a3e68178e044a717d39645b6"
+  }
+}

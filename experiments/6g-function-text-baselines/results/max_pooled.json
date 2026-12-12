@@ -1,0 +1,594 @@
+{
+  "key": [
+    "dataset",
+    "tokenizer",
+    "scanner",
+    "C_chosen_by"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.003,
+      "validation_auc": 0.6925365062195781,
+      "auc": {
+        "value": 0.649821640903686,
+        "ci95": [
+          0.6080356718192628,
+          0.6917259215219976
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.1258026159334127,
+        "ci95": [
+          -0.16064209274673003,
+          -0.0931016646848989
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.1,
+      "validation_auc": 0.7289075175770686,
+      "auc": {
+        "value": 0.6757669441141498,
+        "ci95": [
+          0.6303424494649227,
+          0.7193834720570749
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.09985731272294884,
+        "ci95": [
+          -0.13643519619500594,
+          -0.06603329369797857
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.01,
+      "validation_auc": 0.6245943753380205,
+      "auc": {
+        "value": 0.6077288941736029,
+        "ci95": [
+          0.5693870392390012,
+          0.6446171224732461
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.1678953626634958,
+        "ci95": [
+          -0.20547027348394772,
+          -0.13207907253269915
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.3,
+      "validation_auc": 0.6519064359113034,
+      "auc": {
+        "value": 0.6509155766944115,
+        "ci95": [
+          0.6069173602853746,
+          0.6943876337693222
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.12470868014268721,
+        "ci95": [
+          -0.16242806183115338,
+          -0.08815636147443522
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C_chosen_by": "token validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.6020822065981611,
+      "auc": {
+        "value": 0.5969560047562424,
+        "ci95": [
+          0.557538644470868,
+          0.6351866825208085
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.17866825208085624,
+        "ci95": [
+          -0.22447205707491083,
+          -0.13739952437574324
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C_chosen_by": "function validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.6020822065981611,
+      "auc": {
+        "value": 0.5969560047562424,
+        "ci95": [
+          0.557538644470868,
+          0.6351866825208085
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.17866825208085624,
+        "ci95": [
+          -0.22447205707491083,
+          -0.13739952437574324
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.003,
+      "validation_auc": 0.6974040021633314,
+      "auc": {
+        "value": 0.6546492271105826,
+        "ci95": [
+          0.6113638525564804,
+          0.6975047562425684
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.12097502972651608,
+        "ci95": [
+          -0.1552925089179548,
+          -0.08896492271105831
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.03,
+      "validation_auc": 0.7136289886425093,
+      "auc": {
+        "value": 0.6770273483947681,
+        "ci95": [
+          0.6341640903686089,
+          0.7201914387633769
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.0985969084423306,
+        "ci95": [
+          -0.13284423305588583,
+          -0.0661813317479192
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.01,
+      "validation_auc": 0.622025419145484,
+      "auc": {
+        "value": 0.6105112960760999,
+        "ci95": [
+          0.5731486325802615,
+          0.6490142687277051
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.1651129607609988,
+        "ci95": [
+          -0.20226040428061834,
+          -0.12817776456599295
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C_chosen_by": "function validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.6724580854515955,
+      "auc": {
+        "value": 0.677217598097503,
+        "ci95": [
+          0.6297479191438763,
+          0.7261129607609987
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.09840665873959564,
+        "ci95": [
+          -0.13572294887039246,
+          -0.06406361474435195
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C_chosen_by": "token validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.61019469983775,
+      "auc": {
+        "value": 0.5910344827586207,
+        "ci95": [
+          0.554884661117717,
+          0.6261920332936979
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.184589774078478,
+        "ci95": [
+          -0.22761177170035674,
+          -0.14268549346016648
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C_chosen_by": "function validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.61019469983775,
+      "auc": {
+        "value": 0.5910344827586207,
+        "ci95": [
+          0.554884661117717,
+          0.6261920332936979
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.184589774078478,
+        "ci95": [
+          -0.22761177170035674,
+          -0.14268549346016648
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.001,
+      "validation_auc": 0.48722287499384365,
+      "auc": {
+        "value": 0.48627599523286,
+        "ci95": [
+          0.4751873134948864,
+          0.4964433532580076
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07829750279468961,
+        "ci95": [
+          -0.09744078029582136,
+          -0.06212306334937781
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.03,
+      "validation_auc": 0.4916308424037318,
+      "auc": {
+        "value": 0.49045186204857677,
+        "ci95": [
+          0.47979843589767274,
+          0.5008147328646262
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07412163597897287,
+        "ci95": [
+          -0.09338178231908427,
+          -0.05867173714211813
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.001,
+      "validation_auc": 0.48669166742888503,
+      "auc": {
+        "value": 0.4849594885487015,
+        "ci95": [
+          0.4734158036233959,
+          0.4952148446522113
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07961400947884811,
+        "ci95": [
+          -0.09776667344167185,
+          -0.06452603449709451
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.0003,
+      "validation_auc": 0.48844711494487403,
+      "auc": {
+        "value": 0.4836845557598322,
+        "ci95": [
+          0.4720012518361804,
+          0.49408299535296235
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.08088894226771742,
+        "ci95": [
+          -0.09954799937177228,
+          -0.06557381214142519
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C_chosen_by": "token validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.4877083494571832,
+      "auc": {
+        "value": 0.49138034571003586,
+        "ci95": [
+          0.48233351964597515,
+          0.5004532709416949
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07319315231751378,
+        "ci95": [
+          -0.09085305013811769,
+          -0.05830207592317147
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.0003,
+      "validation_auc": 0.5016252840729197,
+      "auc": {
+        "value": 0.4833981578145065,
+        "ci95": [
+          0.4722200922016611,
+          0.4922170203527314
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.08117534021304312,
+        "ci95": [
+          -0.10132355114974917,
+          -0.06508162341441781
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.0003,
+      "validation_auc": 0.48430651028291205,
+      "auc": {
+        "value": 0.4838138967673987,
+        "ci95": [
+          0.47192503302815014,
+          0.493980446411249
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.08075960126015092,
+        "ci95": [
+          -0.10022611579715628,
+          -0.06458851082307077
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.3,
+      "validation_auc": 0.4945647967691323,
+      "auc": {
+        "value": 0.4852181705638344,
+        "ci95": [
+          0.4727216350551085,
+          0.49689119649670643
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07935532746371526,
+        "ci95": [
+          -0.09928065612845415,
+          -0.06326045583466526
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C_chosen_by": "token validation AUC",
+      "C": 0.0003,
+      "validation_auc": 0.48455980130726306,
+      "auc": {
+        "value": 0.483361203240916,
+        "ci95": [
+          0.472652460712669,
+          0.4924706211139956
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.08121229478663361,
+        "ci95": [
+          -0.09891607616337618,
+          -0.06609290841732808
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.1,
+      "validation_auc": 0.49204244031830235,
+      "auc": {
+        "value": 0.490678208811818,
+        "ci95": [
+          0.4788340370100055,
+          0.5026333598174444
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07389528921573163,
+        "ci95": [
+          -0.09208456130301827,
+          -0.05736724069437637
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C_chosen_by": "token validation AUC",
+      "C": 1.0,
+      "validation_auc": 0.4915921451639004,
+      "auc": {
+        "value": 0.48951413974372,
+        "ci95": [
+          0.479753282028067,
+          0.49882207296680553
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07505935828382965,
+        "ci95": [
+          -0.0931459659463604,
+          -0.06032349109856708
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "C_chosen_by": "function validation AUC",
+      "C": 0.03,
+      "validation_auc": 0.5013790289103561,
+      "auc": {
+        "value": 0.4872414334679096,
+        "ci95": [
+          0.47806491994715494,
+          0.4947154959765708
+        ],
+        "valid_draws": 2000
+      },
+      "minus_char": {
+        "value": -0.07733206455964003,
+        "ci95": [
+          -0.09632729280032525,
+          -0.06296066185641304
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

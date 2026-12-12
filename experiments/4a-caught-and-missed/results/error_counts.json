@@ -1,0 +1,7495 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head",
+    "threshold_population"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "description": "A token is flagged at score >= threshold. Choose the highest threshold maximizing token F1 on the specified training population.",
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.4676796197891235,
+      "train_f1": 0.3473895582329317,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 433,
+          "ci95": [
+            287.95,
+            622.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 627,
+          "ci95": [
+            473.975,
+            804.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1154,
+          "ci95": [
+            766.975,
+            1567.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81997,
+          "ci95": [
+            69244.6,
+            96299.34999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 82,
+          "ci95": [
+            71.0,
+            94.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 75,
+          "ci95": [
+            63.0,
+            87.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 63,
+          "ci95": [
+            51.0,
+            74.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 70,
+          "ci95": [
+            58.0,
+            82.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 570,
+          "ci95": [
+            432.0,
+            724.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 365,
+          "ci95": [
+            279.0,
+            463.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 205,
+          "ci95": [
+            131.0,
+            294.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 434,
+          "ci95": [
+            332.0,
+            543.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 145,
+          "ci95": [
+            124.0,
+            167.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 135,
+          "ci95": [
+            114.0,
+            156.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 286,
+          "ci95": [
+            203.0,
+            375.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 341,
+          "ci95": [
+            257.975,
+            438.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 145,
+          "ci95": [
+            104.0,
+            193.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 220,
+          "ci95": [
+            169.975,
+            274.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 23,
+          "ci95": [
+            15.0,
+            32.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 30,
+          "ci95": [
+            22.0,
+            40.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.40849056603773587,
+          "ci95": [
+            0.3252998516978967,
+            0.4943965041398342
+          ],
+          "valid_draws": 2000,
+          "numerator": 433,
+          "denominator": 1060
+        },
+        "token_recall": {
+          "value": 0.27284183994959044,
+          "ci95": [
+            0.19471704229400286,
+            0.36601389122984435
+          ],
+          "valid_draws": 2000,
+          "numerator": 433,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3271628258405742,
+          "ci95": [
+            0.2521537793957044,
+            0.40891502873685953
+          ],
+          "valid_draws": 2000,
+          "numerator": 866,
+          "denominator": 2647
+        },
+        "function_precision": {
+          "value": 0.5222929936305732,
+          "ci95": [
+            0.5,
+            0.5466666666666666
+          ],
+          "valid_draws": 2000,
+          "numerator": 82,
+          "denominator": 157
+        },
+        "function_recall": {
+          "value": 0.5655172413793104,
+          "ci95": [
+            0.4896551724137931,
+            0.6482758620689655
+          ],
+          "valid_draws": 2000,
+          "numerator": 82,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.543046357615894,
+          "ci95": [
+            0.5,
+            0.580650484403279
+          ],
+          "valid_draws": 2000,
+          "numerator": 164,
+          "denominator": 302
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.359026551246643,
+      "train_f1": 0.3629066934212412,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 447,
+          "ci95": [
+            297.0,
+            639.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 733,
+          "ci95": [
+            558.0,
+            926.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1140,
+          "ci95": [
+            757.9,
+            1551.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81891,
+          "ci95": [
+            69154.425,
+            96217.04999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 94,
+          "ci95": [
+            83.0,
+            105.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 78,
+          "ci95": [
+            67.0,
+            90.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 51,
+          "ci95": [
+            40.0,
+            62.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 67,
+          "ci95": [
+            55.0,
+            78.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 640,
+          "ci95": [
+            489.0,
+            806.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 432,
+          "ci95": [
+            334.975,
+            539.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 208,
+          "ci95": [
+            134.0,
+            295.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 509,
+          "ci95": [
+            390.0,
+            631.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 163,
+          "ci95": [
+            141.0,
+            184.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 153,
+          "ci95": [
+            132.0,
+            174.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 338,
+          "ci95": [
+            249.0,
+            435.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 395,
+          "ci95": [
+            301.0,
+            503.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 178,
+          "ci95": [
+            133.0,
+            231.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 254,
+          "ci95": [
+            196.0,
+            314.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 35,
+          "ci95": [
+            25.975,
+            46.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 42,
+          "ci95": [
+            32.0,
+            53.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.3788135593220339,
+          "ci95": [
+            0.3016131015503523,
+            0.4564441142511691
+          ],
+          "valid_draws": 2000,
+          "numerator": 447,
+          "denominator": 1180
+        },
+        "token_recall": {
+          "value": 0.28166351606805295,
+          "ci95": [
+            0.20182261574944196,
+            0.3758536045997346
+          ],
+          "valid_draws": 2000,
+          "numerator": 447,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3230936031803397,
+          "ci95": [
+            0.25039485199771566,
+            0.39934738047508894
+          ],
+          "valid_draws": 2000,
+          "numerator": 894,
+          "denominator": 2767
+        },
+        "function_precision": {
+          "value": 0.5465116279069767,
+          "ci95": [
+            0.5229885057471264,
+            0.5755813953488372
+          ],
+          "valid_draws": 2000,
+          "numerator": 94,
+          "denominator": 172
+        },
+        "function_recall": {
+          "value": 0.6482758620689655,
+          "ci95": [
+            0.5724137931034483,
+            0.7241379310344828
+          ],
+          "valid_draws": 2000,
+          "numerator": 94,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.5930599369085173,
+          "ci95": [
+            0.554377667140825,
+            0.6265060240963856
+          ],
+          "valid_draws": 2000,
+          "numerator": 188,
+          "denominator": 317
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 1.6363306045532227,
+      "train_f1": 0.9126801501756086,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 460,
+          "ci95": [
+            283.0,
+            721.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 291,
+          "ci95": [
+            215.0,
+            369.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1127,
+          "ci95": [
+            742.0,
+            1557.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82333,
+          "ci95": [
+            69545.525,
+            96651.3
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 85,
+          "ci95": [
+            73.0,
+            96.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 58,
+          "ci95": [
+            46.975,
+            69.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 60,
+          "ci95": [
+            49.0,
+            72.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 87,
+          "ci95": [
+            76.0,
+            98.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 454,
+          "ci95": [
+            343.975,
+            567.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 245,
+          "ci95": [
+            180.975,
+            312.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 209,
+          "ci95": [
+            140.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 268,
+          "ci95": [
+            199.975,
+            339.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 118,
+          "ci95": [
+            97.975,
+            138.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 116,
+          "ci95": [
+            95.0,
+            136.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 154,
+          "ci95": [
+            114.0,
+            197.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 137,
+          "ci95": [
+            98.0,
+            178.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 120,
+          "ci95": [
+            87.975,
+            157.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 125,
+          "ci95": [
+            90.0,
+            163.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 25,
+          "ci95": [
+            16.0,
+            34.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 28,
+          "ci95": [
+            19.0,
+            37.024999999999864
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6125166444740346,
+          "ci95": [
+            0.49312149561189667,
+            0.706230896819353
+          ],
+          "valid_draws": 2000,
+          "numerator": 460,
+          "denominator": 751
+        },
+        "token_recall": {
+          "value": 0.2898550724637681,
+          "ci95": [
+            0.18511978676773808,
+            0.42116543242768634
+          ],
+          "valid_draws": 2000,
+          "numerator": 460,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.39349871685201027,
+          "ci95": [
+            0.2737979530489551,
+            0.519610184952661
+          ],
+          "valid_draws": 2000,
+          "numerator": 920,
+          "denominator": 2338
+        },
+        "function_precision": {
+          "value": 0.5944055944055944,
+          "ci95": [
+            0.5590016441359151,
+            0.635776640577965
+          ],
+          "valid_draws": 2000,
+          "numerator": 85,
+          "denominator": 143
+        },
+        "function_recall": {
+          "value": 0.5862068965517241,
+          "ci95": [
+            0.503448275862069,
+            0.6620689655172414
+          ],
+          "valid_draws": 2000,
+          "numerator": 85,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.5902777777777778,
+          "ci95": [
+            0.539317873934178,
+            0.6349206349206349
+          ],
+          "valid_draws": 2000,
+          "numerator": 170,
+          "denominator": 288
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.2351512908935547,
+      "train_f1": 0.9541487400122926,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 496,
+          "ci95": [
+            310.975,
+            759.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 419,
+          "ci95": [
+            322.0,
+            521.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1091,
+          "ci95": [
+            710.925,
+            1514.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82205,
+          "ci95": [
+            69436.7,
+            96545.25
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 93,
+          "ci95": [
+            81.0,
+            104.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 73,
+          "ci95": [
+            61.0,
+            85.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 52,
+          "ci95": [
+            41.0,
+            64.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 72,
+          "ci95": [
+            60.0,
+            84.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 565,
+          "ci95": [
+            439.975,
+            694.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 350,
+          "ci95": [
+            267.0,
+            437.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 215,
+          "ci95": [
+            146.975,
+            295.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 379,
+          "ci95": [
+            290.0,
+            471.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 144,
+          "ci95": [
+            123.0,
+            165.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 140,
+          "ci95": [
+            119.0,
+            161.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 221,
+          "ci95": [
+            164.975,
+            281.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 198,
+          "ci95": [
+            149.975,
+            247.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 169,
+          "ci95": [
+            125.0,
+            218.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 181,
+          "ci95": [
+            136.0,
+            226.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 33,
+          "ci95": [
+            23.0,
+            43.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 36,
+          "ci95": [
+            26.0,
+            46.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.5420765027322404,
+          "ci95": [
+            0.4304491118902674,
+            0.6325782486907806
+          ],
+          "valid_draws": 2000,
+          "numerator": 496,
+          "denominator": 915
+        },
+        "token_recall": {
+          "value": 0.3125393824826717,
+          "ci95": [
+            0.20531397624375416,
+            0.44283202557396106
+          ],
+          "valid_draws": 2000,
+          "numerator": 496,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3964828137490008,
+          "ci95": [
+            0.28259711924164266,
+            0.5132459304392895
+          ],
+          "valid_draws": 2000,
+          "numerator": 992,
+          "denominator": 2502
+        },
+        "function_precision": {
+          "value": 0.5602409638554217,
+          "ci95": [
+            0.5307262569832403,
+            0.5925981370592148
+          ],
+          "valid_draws": 2000,
+          "numerator": 93,
+          "denominator": 166
+        },
+        "function_recall": {
+          "value": 0.6413793103448275,
+          "ci95": [
+            0.5586206896551724,
+            0.7172413793103448
+          ],
+          "valid_draws": 2000,
+          "numerator": 93,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.5980707395498392,
+          "ci95": [
+            0.5540463509111717,
+            0.6374287280701755
+          ],
+          "valid_draws": 2000,
+          "numerator": 186,
+          "denominator": 311
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.5013465881347656,
+      "train_f1": 0.41634456101601325,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 483,
+          "ci95": [
+            324.0,
+            672.0999999999995
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 561,
+          "ci95": [
+            435.0,
+            705.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1104,
+          "ci95": [
+            734.975,
+            1508.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82063,
+          "ci95": [
+            69299.2,
+            96393.74999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 93,
+          "ci95": [
+            82.0,
+            104.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 80,
+          "ci95": [
+            68.0,
+            92.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 52,
+          "ci95": [
+            41.0,
+            63.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 65,
+          "ci95": [
+            53.0,
+            77.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 613,
+          "ci95": [
+            466.0,
+            773.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 386,
+          "ci95": [
+            299.95,
+            478.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 227,
+          "ci95": [
+            142.975,
+            329.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 448,
+          "ci95": [
+            355.975,
+            548.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 163,
+          "ci95": [
+            141.0,
+            185.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 153,
+          "ci95": [
+            131.0,
+            174.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 276,
+          "ci95": [
+            211.0,
+            347.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 285,
+          "ci95": [
+            211.0,
+            363.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 166,
+          "ci95": [
+            126.0,
+            210.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 220,
+          "ci95": [
+            169.975,
+            272.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 33,
+          "ci95": [
+            23.0,
+            44.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 37,
+          "ci95": [
+            27.0,
+            48.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.46264367816091956,
+          "ci95": [
+            0.37640270926400327,
+            0.5462639547875257
+          ],
+          "valid_draws": 2000,
+          "numerator": 483,
+          "denominator": 1044
+        },
+        "token_recall": {
+          "value": 0.30434782608695654,
+          "ci95": [
+            0.22307667934093792,
+            0.3910535329353728
+          ],
+          "valid_draws": 2000,
+          "numerator": 483,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3671607753705815,
+          "ci95": [
+            0.2881491475029834,
+            0.4402842871952077
+          ],
+          "valid_draws": 2000,
+          "numerator": 966,
+          "denominator": 2631
+        },
+        "function_precision": {
+          "value": 0.5375722543352601,
+          "ci95": [
+            0.5123382418563142,
+            0.5632997698504028
+          ],
+          "valid_draws": 2000,
+          "numerator": 93,
+          "denominator": 173
+        },
+        "function_recall": {
+          "value": 0.6413793103448275,
+          "ci95": [
+            0.5655172413793104,
+            0.7172413793103448
+          ],
+          "valid_draws": 2000,
+          "numerator": 93,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.5849056603773585,
+          "ci95": [
+            0.5436241610738255,
+            0.6206948018528049
+          ],
+          "valid_draws": 2000,
+          "numerator": 186,
+          "denominator": 318
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.2495052814483643,
+      "train_f1": 0.4528051050252592,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 528,
+          "ci95": [
+            354.0,
+            738.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 847,
+          "ci95": [
+            660.0,
+            1046.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1059,
+          "ci95": [
+            700.975,
+            1455.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81777,
+          "ci95": [
+            69059.55,
+            96146.72499999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 105,
+          "ci95": [
+            94.975,
+            115.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 98,
+          "ci95": [
+            86.975,
+            109.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 40,
+          "ci95": [
+            30.0,
+            50.024999999999864
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 47,
+          "ci95": [
+            36.0,
+            58.024999999999864
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 823,
+          "ci95": [
+            637.0,
+            1027.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 580,
+          "ci95": [
+            451.975,
+            713.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 243,
+          "ci95": [
+            151.95,
+            354.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 658,
+          "ci95": [
+            522.0,
+            800.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 195,
+          "ci95": [
+            173.0,
+            217.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 186,
+          "ci95": [
+            165.0,
+            208.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 410,
+          "ci95": [
+            319.975,
+            511.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 437,
+          "ci95": [
+            335.0,
+            541.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 241,
+          "ci95": [
+            186.975,
+            303.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 339,
+          "ci95": [
+            262.975,
+            417.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 43,
+          "ci95": [
+            32.0,
+            54.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 49,
+          "ci95": [
+            38.0,
+            61.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.384,
+          "ci95": [
+            0.30412361481138267,
+            0.45780211299886336
+          ],
+          "valid_draws": 2000,
+          "numerator": 528,
+          "denominator": 1375
+        },
+        "token_recall": {
+          "value": 0.332703213610586,
+          "ci95": [
+            0.2458617018340541,
+            0.42205185501257614
+          ],
+          "valid_draws": 2000,
+          "numerator": 528,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3565158676569885,
+          "ci95": [
+            0.2820012103553325,
+            0.4252542560454733
+          ],
+          "valid_draws": 2000,
+          "numerator": 1056,
+          "denominator": 2962
+        },
+        "function_precision": {
+          "value": 0.5172413793103449,
+          "ci95": [
+            0.5,
+            0.5353535353535354
+          ],
+          "valid_draws": 2000,
+          "numerator": 105,
+          "denominator": 203
+        },
+        "function_recall": {
+          "value": 0.7241379310344828,
+          "ci95": [
+            0.655,
+            0.7931034482758621
+          ],
+          "valid_draws": 2000,
+          "numerator": 105,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.603448275862069,
+          "ci95": [
+            0.572289156626506,
+            0.6312849162011173
+          ],
+          "valid_draws": 2000,
+          "numerator": 210,
+          "denominator": 348
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 2.4648120403289795,
+      "train_f1": 0.9666789622525513,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 481,
+          "ci95": [
+            306.975,
+            724.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 190,
+          "ci95": [
+            138.0,
+            251.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1106,
+          "ci95": [
+            733.9,
+            1523.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82434,
+          "ci95": [
+            69620.4,
+            96709.2
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 83,
+          "ci95": [
+            71.0,
+            94.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 42,
+          "ci95": [
+            32.0,
+            53.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 62,
+          "ci95": [
+            51.0,
+            74.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 103,
+          "ci95": [
+            92.0,
+            113.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 376,
+          "ci95": [
+            281.0,
+            478.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 143,
+          "ci95": [
+            102.0,
+            191.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 233,
+          "ci95": [
+            153.0,
+            327.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 160,
+          "ci95": [
+            117.0,
+            209.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 88,
+          "ci95": [
+            70.0,
+            109.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 82,
+          "ci95": [
+            63.0,
+            103.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 101,
+          "ci95": [
+            70.0,
+            136.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 89,
+          "ci95": [
+            62.0,
+            120.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 68,
+          "ci95": [
+            47.0,
+            92.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 75,
+          "ci95": [
+            53.0,
+            101.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 22,
+          "ci95": [
+            14.0,
+            31.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 24,
+          "ci95": [
+            16.0,
+            33.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.7168405365126677,
+          "ci95": [
+            0.6022997550204943,
+            0.8012983870967741
+          ],
+          "valid_draws": 2000,
+          "numerator": 481,
+          "denominator": 671
+        },
+        "token_recall": {
+          "value": 0.3030875866414619,
+          "ci95": [
+            0.20493393909041044,
+            0.4225070142623333
+          ],
+          "valid_draws": 2000,
+          "numerator": 481,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.42604074402125774,
+          "ci95": [
+            0.3097105833658343,
+            0.545732949919543
+          ],
+          "valid_draws": 2000,
+          "numerator": 962,
+          "denominator": 2258
+        },
+        "function_precision": {
+          "value": 0.664,
+          "ci95": [
+            0.6126692324489573,
+            0.7187564566115702
+          ],
+          "valid_draws": 2000,
+          "numerator": 83,
+          "denominator": 125
+        },
+        "function_recall": {
+          "value": 0.5724137931034483,
+          "ci95": [
+            0.4896551724137931,
+            0.6482758620689655
+          ],
+          "valid_draws": 2000,
+          "numerator": 83,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6148148148148148,
+          "ci95": [
+            0.5568627450980392,
+            0.6666666666666666
+          ],
+          "valid_draws": 2000,
+          "numerator": 166,
+          "denominator": 270
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.8840372562408447,
+      "train_f1": 0.9936114242765878,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 509,
+          "ci95": [
+            328.0,
+            758.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 255,
+          "ci95": [
+            189.975,
+            331.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1078,
+          "ci95": [
+            709.0,
+            1492.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82369,
+          "ci95": [
+            69575.425,
+            96638.175
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 90,
+          "ci95": [
+            78.0,
+            101.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 51,
+          "ci95": [
+            40.975,
+            62.024999999999864
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 55,
+          "ci95": [
+            44.0,
+            67.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 94,
+          "ci95": [
+            82.975,
+            104.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 426,
+          "ci95": [
+            326.0,
+            534.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 184,
+          "ci95": [
+            137.0,
+            239.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 242,
+          "ci95": [
+            160.975,
+            334.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 207,
+          "ci95": [
+            158.0,
+            265.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 110,
+          "ci95": [
+            90.975,
+            131.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 102,
+          "ci95": [
+            83.0,
+            124.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 141,
+          "ci95": [
+            102.0,
+            187.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 114,
+          "ci95": [
+            82.0,
+            151.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 90,
+          "ci95": [
+            65.0,
+            119.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 94,
+          "ci95": [
+            70.0,
+            123.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 29,
+          "ci95": [
+            20.975,
+            39.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 31,
+          "ci95": [
+            22.0,
+            41.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6662303664921466,
+          "ci95": [
+            0.5502711796080377,
+            0.7557360818209721
+          ],
+          "valid_draws": 2000,
+          "numerator": 509,
+          "denominator": 764
+        },
+        "token_recall": {
+          "value": 0.3207309388783869,
+          "ci95": [
+            0.21839112625383675,
+            0.44177874296195835
+          ],
+          "valid_draws": 2000,
+          "numerator": 509,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.43300723096554655,
+          "ci95": [
+            0.3187343708398932,
+            0.5472082045233764
+          ],
+          "valid_draws": 2000,
+          "numerator": 1018,
+          "denominator": 2351
+        },
+        "function_precision": {
+          "value": 0.6382978723404256,
+          "ci95": [
+            0.5918367346938775,
+            0.6857142857142857
+          ],
+          "valid_draws": 2000,
+          "numerator": 90,
+          "denominator": 141
+        },
+        "function_recall": {
+          "value": 0.6206896551724138,
+          "ci95": [
+            0.5379310344827586,
+            0.696551724137931
+          ],
+          "valid_draws": 2000,
+          "numerator": 90,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6293706293706294,
+          "ci95": [
+            0.5774647887323944,
+            0.6759606419001816
+          ],
+          "valid_draws": 2000,
+          "numerator": 180,
+          "denominator": 286
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.5398434400558472,
+      "train_f1": 0.45416384563303996,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 500,
+          "ci95": [
+            335.0,
+            699.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 658,
+          "ci95": [
+            501.975,
+            827.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1087,
+          "ci95": [
+            723.975,
+            1485.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81966,
+          "ci95": [
+            69291.25,
+            96250.72499999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 101,
+          "ci95": [
+            90.0,
+            111.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 87,
+          "ci95": [
+            75.0,
+            98.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 44,
+          "ci95": [
+            34.0,
+            55.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 58,
+          "ci95": [
+            47.0,
+            70.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 738,
+          "ci95": [
+            562.975,
+            927.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 490,
+          "ci95": [
+            372.0,
+            625.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 248,
+          "ci95": [
+            158.975,
+            355.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 549,
+          "ci95": [
+            421.0,
+            692.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 174,
+          "ci95": [
+            153.0,
+            193.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 167,
+          "ci95": [
+            145.0,
+            187.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 324,
+          "ci95": [
+            247.0,
+            410.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 334,
+          "ci95": [
+            249.0,
+            427.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 221,
+          "ci95": [
+            163.0,
+            291.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 269,
+          "ci95": [
+            205.975,
+            341.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 39,
+          "ci95": [
+            29.0,
+            50.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 44,
+          "ci95": [
+            33.0,
+            55.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.4317789291882556,
+          "ci95": [
+            0.339461887477314,
+            0.5174331306024123
+          ],
+          "valid_draws": 2000,
+          "numerator": 500,
+          "denominator": 1158
+        },
+        "token_recall": {
+          "value": 0.315059861373661,
+          "ci95": [
+            0.23234959647835657,
+            0.4020668395822865
+          ],
+          "valid_draws": 2000,
+          "numerator": 500,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.36429872495446264,
+          "ci95": [
+            0.2836944996114325,
+            0.43862858762392964
+          ],
+          "valid_draws": 2000,
+          "numerator": 1000,
+          "denominator": 2745
+        },
+        "function_precision": {
+          "value": 0.5372340425531915,
+          "ci95": [
+            0.5124378109452736,
+            0.563159407138536
+          ],
+          "valid_draws": 2000,
+          "numerator": 101,
+          "denominator": 188
+        },
+        "function_recall": {
+          "value": 0.696551724137931,
+          "ci95": [
+            0.6206896551724138,
+            0.7655172413793103
+          ],
+          "valid_draws": 2000,
+          "numerator": 101,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6066066066066066,
+          "ci95": [
+            0.56875,
+            0.64118204424627
+          ],
+          "valid_draws": 2000,
+          "numerator": 202,
+          "denominator": 333
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.128445029258728,
+      "train_f1": 0.5011533325239772,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 606,
+          "ci95": [
+            399.975,
+            848.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 1259,
+          "ci95": [
+            976.975,
+            1574.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 981,
+          "ci95": [
+            650.925,
+            1351.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81365,
+          "ci95": [
+            68691.95,
+            95575.74999999997
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 119,
+          "ci95": [
+            109.0,
+            127.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 119,
+          "ci95": [
+            109.0,
+            128.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 26,
+          "ci95": [
+            17.975,
+            36.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 26,
+          "ci95": [
+            17.0,
+            36.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 1207,
+          "ci95": [
+            939.95,
+            1502.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 945,
+          "ci95": [
+            732.975,
+            1192.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 262,
+          "ci95": [
+            165.0,
+            380.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 1023,
+          "ci95": [
+            803.95,
+            1270.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 232,
+          "ci95": [
+            214.0,
+            249.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 228,
+          "ci95": [
+            209.0,
+            246.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 594,
+          "ci95": [
+            460.0,
+            744.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 665,
+          "ci95": [
+            507.975,
+            838.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 418,
+          "ci95": [
+            319.0,
+            536.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 527,
+          "ci95": [
+            409.0,
+            663.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 54,
+          "ci95": [
+            43.0,
+            66.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 61,
+          "ci95": [
+            49.0,
+            73.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.3249329758713137,
+          "ci95": [
+            0.24651385979076998,
+            0.4000050916496945
+          ],
+          "valid_draws": 2000,
+          "numerator": 606,
+          "denominator": 1865
+        },
+        "token_recall": {
+          "value": 0.3818525519848771,
+          "ci95": [
+            0.28718677938763854,
+            0.47648490817289
+          ],
+          "valid_draws": 2000,
+          "numerator": 606,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3511008111239861,
+          "ci95": [
+            0.27656821218049776,
+            0.42052122643260775
+          ],
+          "valid_draws": 2000,
+          "numerator": 1212,
+          "denominator": 3452
+        },
+        "function_precision": {
+          "value": 0.5,
+          "ci95": [
+            0.48522892539725293,
+            0.5145228215767634
+          ],
+          "valid_draws": 2000,
+          "numerator": 119,
+          "denominator": 238
+        },
+        "function_recall": {
+          "value": 0.8206896551724138,
+          "ci95": [
+            0.7517241379310344,
+            0.8760344827586197
+          ],
+          "valid_draws": 2000,
+          "numerator": 119,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6214099216710183,
+          "ci95": [
+            0.5938311688311688,
+            0.6441601954746284
+          ],
+          "valid_draws": 2000,
+          "numerator": 238,
+          "denominator": 383
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 2.6602623462677,
+      "train_f1": 0.9644619940769991,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 494,
+          "ci95": [
+            312.975,
+            724.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 187,
+          "ci95": [
+            129.0,
+            255.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1093,
+          "ci95": [
+            734.975,
+            1490.0999999999995
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82437,
+          "ci95": [
+            69620.1,
+            96729.125
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 82,
+          "ci95": [
+            70.0,
+            94.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 37,
+          "ci95": [
+            27.0,
+            47.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 63,
+          "ci95": [
+            51.0,
+            75.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 108,
+          "ci95": [
+            98.0,
+            118.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 390,
+          "ci95": [
+            286.0,
+            512.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 140,
+          "ci95": [
+            98.0,
+            188.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 250,
+          "ci95": [
+            157.0,
+            359.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 152,
+          "ci95": [
+            107.975,
+            203.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 82,
+          "ci95": [
+            64.0,
+            101.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 76,
+          "ci95": [
+            58.0,
+            95.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 93,
+          "ci95": [
+            65.0,
+            126.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 94,
+          "ci95": [
+            60.0,
+            134.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 62,
+          "ci95": [
+            43.0,
+            84.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 78,
+          "ci95": [
+            51.975,
+            107.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 23,
+          "ci95": [
+            15.0,
+            32.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 24,
+          "ci95": [
+            16.0,
+            33.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.7254038179148311,
+          "ci95": [
+            0.611092450415867,
+            0.8122330340314006
+          ],
+          "valid_draws": 2000,
+          "numerator": 494,
+          "denominator": 681
+        },
+        "token_recall": {
+          "value": 0.3112791430371771,
+          "ci95": [
+            0.21867466179213169,
+            0.41486602920523913
+          ],
+          "valid_draws": 2000,
+          "numerator": 494,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.43562610229276894,
+          "ci95": [
+            0.3282137678128387,
+            0.5407751114903101
+          ],
+          "valid_draws": 2000,
+          "numerator": 988,
+          "denominator": 2268
+        },
+        "function_precision": {
+          "value": 0.6890756302521008,
+          "ci95": [
+            0.6339285714285714,
+            0.7452830188679245
+          ],
+          "valid_draws": 2000,
+          "numerator": 82,
+          "denominator": 119
+        },
+        "function_recall": {
+          "value": 0.5655172413793104,
+          "ci95": [
+            0.4827586206896552,
+            0.6482758620689655
+          ],
+          "valid_draws": 2000,
+          "numerator": 82,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6212121212121212,
+          "ci95": [
+            0.5587044534412956,
+            0.6764705882352942
+          ],
+          "valid_draws": 2000,
+          "numerator": 164,
+          "denominator": 264
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 2.0034704208374023,
+      "train_f1": 0.9927372902579514,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 548,
+          "ci95": [
+            350.95,
+            800.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 264,
+          "ci95": [
+            191.0,
+            351.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1039,
+          "ci95": [
+            684.95,
+            1433.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82360,
+          "ci95": [
+            69558.975,
+            96646.425
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 93,
+          "ci95": [
+            81.0,
+            104.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 45,
+          "ci95": [
+            34.0,
+            56.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 52,
+          "ci95": [
+            41.0,
+            64.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 100,
+          "ci95": [
+            89.0,
+            111.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 446,
+          "ci95": [
+            336.0,
+            570.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 198,
+          "ci95": [
+            143.0,
+            263.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 248,
+          "ci95": [
+            156.975,
+            352.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 217,
+          "ci95": [
+            160.0,
+            285.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 102,
+          "ci95": [
+            83.0,
+            123.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 96,
+          "ci95": [
+            77.0,
+            116.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 133,
+          "ci95": [
+            98.0,
+            174.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 131,
+          "ci95": [
+            87.0,
+            181.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 93,
+          "ci95": [
+            68.0,
+            124.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 105,
+          "ci95": [
+            72.0,
+            141.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 33,
+          "ci95": [
+            24.0,
+            43.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 34,
+          "ci95": [
+            25.0,
+            44.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6748768472906403,
+          "ci95": [
+            0.5566009870775723,
+            0.7673284550124992
+          ],
+          "valid_draws": 2000,
+          "numerator": 548,
+          "denominator": 812
+        },
+        "token_recall": {
+          "value": 0.34530560806553245,
+          "ci95": [
+            0.24278112153978315,
+            0.45950296742377217
+          ],
+          "valid_draws": 2000,
+          "numerator": 548,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.45685702375989995,
+          "ci95": [
+            0.34471200443743794,
+            0.5634532752219134
+          ],
+          "valid_draws": 2000,
+          "numerator": 1096,
+          "denominator": 2399
+        },
+        "function_precision": {
+          "value": 0.6739130434782609,
+          "ci95": [
+            0.6273205659075224,
+            0.7252062299926125
+          ],
+          "valid_draws": 2000,
+          "numerator": 93,
+          "denominator": 138
+        },
+        "function_recall": {
+          "value": 0.6413793103448275,
+          "ci95": [
+            0.5586206896551724,
+            0.7172413793103448
+          ],
+          "valid_draws": 2000,
+          "numerator": 93,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.657243816254417,
+          "ci95": [
+            0.6037735849056604,
+            0.7027027027027027
+          ],
+          "valid_draws": 2000,
+          "numerator": 186,
+          "denominator": 283
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.415770173072815,
+      "train_f1": 0.44663930220625964,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 531,
+          "ci95": [
+            357.925,
+            741.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 796,
+          "ci95": [
+            614.975,
+            996.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1056,
+          "ci95": [
+            711.0,
+            1448.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81828,
+          "ci95": [
+            69147.05,
+            96074.02499999998
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 110,
+          "ci95": [
+            99.0,
+            120.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 90,
+          "ci95": [
+            78.0,
+            102.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 35,
+          "ci95": [
+            25.0,
+            46.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 55,
+          "ci95": [
+            43.0,
+            67.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 820,
+          "ci95": [
+            636.0,
+            1027.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 573,
+          "ci95": [
+            441.0,
+            719.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 247,
+          "ci95": [
+            155.0,
+            362.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 632,
+          "ci95": [
+            493.0,
+            785.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 193,
+          "ci95": [
+            173.0,
+            213.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 185,
+          "ci95": [
+            164.0,
+            205.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 405,
+          "ci95": [
+            312.0,
+            504.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 391,
+          "ci95": [
+            296.975,
+            490.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 269,
+          "ci95": [
+            205.0,
+            344.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 304,
+          "ci95": [
+            232.975,
+            380.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 49,
+          "ci95": [
+            39.0,
+            60.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 51,
+          "ci95": [
+            40.0,
+            63.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.40015071590052753,
+          "ci95": [
+            0.3140312485457676,
+            0.48155563275811214
+          ],
+          "valid_draws": 2000,
+          "numerator": 531,
+          "denominator": 1327
+        },
+        "token_recall": {
+          "value": 0.33459357277882795,
+          "ci95": [
+            0.24970230655607317,
+            0.4158157831216244
+          ],
+          "valid_draws": 2000,
+          "numerator": 531,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3644474948524365,
+          "ci95": [
+            0.29016400217740673,
+            0.42766646536136066
+          ],
+          "valid_draws": 2000,
+          "numerator": 1062,
+          "denominator": 2914
+        },
+        "function_precision": {
+          "value": 0.55,
+          "ci95": [
+            0.527027027027027,
+            0.5760936496037695
+          ],
+          "valid_draws": 2000,
+          "numerator": 110,
+          "denominator": 200
+        },
+        "function_recall": {
+          "value": 0.7586206896551724,
+          "ci95": [
+            0.6827586206896552,
+            0.8275862068965517
+          ],
+          "valid_draws": 2000,
+          "numerator": 110,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6376811594202898,
+          "ci95": [
+            0.6041055718475073,
+            0.6666666666666666
+          ],
+          "valid_draws": 2000,
+          "numerator": 220,
+          "denominator": 345
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.202328085899353,
+      "train_f1": 0.4924089068825911,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 566,
+          "ci95": [
+            381.0,
+            789.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 1101,
+          "ci95": [
+            866.975,
+            1364.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1021,
+          "ci95": [
+            683.975,
+            1401.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81523,
+          "ci95": [
+            68844.85,
+            95742.97499999996
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 116,
+          "ci95": [
+            106.0,
+            125.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 101,
+          "ci95": [
+            90.0,
+            111.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 29,
+          "ci95": [
+            20.0,
+            39.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 44,
+          "ci95": [
+            34.0,
+            55.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 1044,
+          "ci95": [
+            818.975,
+            1294.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 798,
+          "ci95": [
+            625.0,
+            999.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 246,
+          "ci95": [
+            154.975,
+            358.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 866,
+          "ci95": [
+            687.0,
+            1070.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 212,
+          "ci95": [
+            193.0,
+            230.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 204,
+          "ci95": [
+            184.0,
+            222.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 551,
+          "ci95": [
+            432.975,
+            686.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 550,
+          "ci95": [
+            425.975,
+            682.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 371,
+          "ci95": [
+            286.0,
+            468.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 427,
+          "ci95": [
+            334.975,
+            531.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 54,
+          "ci95": [
+            43.0,
+            65.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 57,
+          "ci95": [
+            46.0,
+            69.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.3395320935812837,
+          "ci95": [
+            0.2608407569619588,
+            0.41652457901728396
+          ],
+          "valid_draws": 2000,
+          "numerator": 566,
+          "denominator": 1667
+        },
+        "token_recall": {
+          "value": 0.35664776307498425,
+          "ci95": [
+            0.26670003270635734,
+            0.4427005042704761
+          ],
+          "valid_draws": 2000,
+          "numerator": 566,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.34787953288260604,
+          "ci95": [
+            0.2755104558679948,
+            0.4112218437396733
+          ],
+          "valid_draws": 2000,
+          "numerator": 1132,
+          "denominator": 3254
+        },
+        "function_precision": {
+          "value": 0.5345622119815668,
+          "ci95": [
+            0.5132743362831859,
+            0.5576036866359447
+          ],
+          "valid_draws": 2000,
+          "numerator": 116,
+          "denominator": 217
+        },
+        "function_recall": {
+          "value": 0.8,
+          "ci95": [
+            0.7310344827586207,
+            0.8620689655172413
+          ],
+          "valid_draws": 2000,
+          "numerator": 116,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6408839779005525,
+          "ci95": [
+            0.6109510086455331,
+            0.6684636118598383
+          ],
+          "valid_draws": 2000,
+          "numerator": 232,
+          "denominator": 362
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 2.6567375659942627,
+      "train_f1": 0.9726518995173865,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 472,
+          "ci95": [
+            298.0,
+            690.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 152,
+          "ci95": [
+            101.0,
+            207.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1115,
+          "ci95": [
+            758.875,
+            1513.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82472,
+          "ci95": [
+            69648.95,
+            96764.4
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 77,
+          "ci95": [
+            65.0,
+            88.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 31,
+          "ci95": [
+            22.0,
+            41.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 68,
+          "ci95": [
+            57.0,
+            80.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 114,
+          "ci95": [
+            104.0,
+            123.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 369,
+          "ci95": [
+            251.0,
+            502.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 115,
+          "ci95": [
+            79.975,
+            155.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 254,
+          "ci95": [
+            157.975,
+            368.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 141,
+          "ci95": [
+            92.975,
+            196.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 74,
+          "ci95": [
+            56.975,
+            92.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 69,
+          "ci95": [
+            52.0,
+            87.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 93,
+          "ci95": [
+            60.975,
+            129.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 59,
+          "ci95": [
+            37.0,
+            83.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 61,
+          "ci95": [
+            41.0,
+            83.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 54,
+          "ci95": [
+            33.975,
+            76.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 18,
+          "ci95": [
+            10.975000000000001,
+            26.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 19,
+          "ci95": [
+            11.0,
+            27.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.7564102564102564,
+          "ci95": [
+            0.6754503215963662,
+            0.8173834783119783
+          ],
+          "valid_draws": 2000,
+          "numerator": 472,
+          "denominator": 624
+        },
+        "token_recall": {
+          "value": 0.297416509136736,
+          "ci95": [
+            0.2092469633429218,
+            0.3941619942432976
+          ],
+          "valid_draws": 2000,
+          "numerator": 472,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.42695612844866576,
+          "ci95": [
+            0.3236874341697315,
+            0.5265348431171976
+          ],
+          "valid_draws": 2000,
+          "numerator": 944,
+          "denominator": 2211
+        },
+        "function_precision": {
+          "value": 0.7129629629629629,
+          "ci95": [
+            0.6509433962264151,
+            0.7768105158730158
+          ],
+          "valid_draws": 2000,
+          "numerator": 77,
+          "denominator": 108
+        },
+        "function_recall": {
+          "value": 0.5310344827586206,
+          "ci95": [
+            0.4482758620689655,
+            0.6068965517241379
+          ],
+          "valid_draws": 2000,
+          "numerator": 77,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6086956521739131,
+          "ci95": [
+            0.5400743419730761,
+            0.6691729323308271
+          ],
+          "valid_draws": 2000,
+          "numerator": 154,
+          "denominator": 253
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.9722319841384888,
+      "train_f1": 0.9962339944765253,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 518,
+          "ci95": [
+            326.975,
+            762.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 235,
+          "ci95": [
+            166.0,
+            311.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1069,
+          "ci95": [
+            720.975,
+            1463.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82389,
+          "ci95": [
+            69572.0,
+            96674.5
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 86,
+          "ci95": [
+            74.0,
+            97.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 41,
+          "ci95": [
+            31.0,
+            52.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 59,
+          "ci95": [
+            48.0,
+            71.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 104,
+          "ci95": [
+            93.0,
+            114.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 439,
+          "ci95": [
+            311.0,
+            582.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 177,
+          "ci95": [
+            128.0,
+            231.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 262,
+          "ci95": [
+            163.975,
+            375.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 210,
+          "ci95": [
+            146.975,
+            281.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 97,
+          "ci95": [
+            77.975,
+            117.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 91,
+          "ci95": [
+            72.0,
+            112.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 133,
+          "ci95": [
+            93.0,
+            177.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 102,
+          "ci95": [
+            68.0,
+            139.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 89,
+          "ci95": [
+            65.0,
+            116.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 88,
+          "ci95": [
+            59.0,
+            120.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 26,
+          "ci95": [
+            17.0,
+            36.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 27,
+          "ci95": [
+            18.0,
+            37.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6879150066401063,
+          "ci95": [
+            0.5912926711999451,
+            0.760403901346081
+          ],
+          "valid_draws": 2000,
+          "numerator": 518,
+          "denominator": 753
+        },
+        "token_recall": {
+          "value": 0.3264020163831128,
+          "ci95": [
+            0.22916157045009783,
+            0.43323462350116027
+          ],
+          "valid_draws": 2000,
+          "numerator": 518,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.4427350427350427,
+          "ci95": [
+            0.3375803214772646,
+            0.543604092979507
+          ],
+          "valid_draws": 2000,
+          "numerator": 1036,
+          "denominator": 2340
+        },
+        "function_precision": {
+          "value": 0.6771653543307087,
+          "ci95": [
+            0.6232851895969824,
+            0.7317182055749128
+          ],
+          "valid_draws": 2000,
+          "numerator": 86,
+          "denominator": 127
+        },
+        "function_recall": {
+          "value": 0.593103448275862,
+          "ci95": [
+            0.5103448275862069,
+            0.6689655172413793
+          ],
+          "valid_draws": 2000,
+          "numerator": 86,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6323529411764706,
+          "ci95": [
+            0.5769230769230769,
+            0.6857142857142857
+          ],
+          "valid_draws": 2000,
+          "numerator": 172,
+          "denominator": 272
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.5873171091079712,
+      "train_f1": 0.47438843086903637,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 519,
+          "ci95": [
+            352.975,
+            710.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 585,
+          "ci95": [
+            447.0,
+            737.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1068,
+          "ci95": [
+            710.0,
+            1455.1249999999993
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82039,
+          "ci95": [
+            69288.225,
+            96277.77499999998
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 96,
+          "ci95": [
+            85.0,
+            107.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 82,
+          "ci95": [
+            70.0,
+            94.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 49,
+          "ci95": [
+            38.0,
+            60.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 63,
+          "ci95": [
+            51.0,
+            75.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 660,
+          "ci95": [
+            509.975,
+            829.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 425,
+          "ci95": [
+            321.975,
+            541.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 235,
+          "ci95": [
+            150.975,
+            336.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 484,
+          "ci95": [
+            373.975,
+            605.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 162,
+          "ci95": [
+            142.0,
+            183.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 152,
+          "ci95": [
+            132.0,
+            172.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 296,
+          "ci95": [
+            226.975,
+            370.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 289,
+          "ci95": [
+            215.975,
+            373.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 194,
+          "ci95": [
+            143.0,
+            249.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 231,
+          "ci95": [
+            173.0,
+            295.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 33,
+          "ci95": [
+            24.0,
+            43.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 38,
+          "ci95": [
+            29.0,
+            49.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.4701086956521739,
+          "ci95": [
+            0.37771954599718405,
+            0.5572556704881331
+          ],
+          "valid_draws": 2000,
+          "numerator": 519,
+          "denominator": 1104
+        },
+        "token_recall": {
+          "value": 0.3270321361058601,
+          "ci95": [
+            0.24446057962823245,
+            0.40873781728169134
+          ],
+          "valid_draws": 2000,
+          "numerator": 519,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3857302118171683,
+          "ci95": [
+            0.3088699076316625,
+            0.45670697451440834
+          ],
+          "valid_draws": 2000,
+          "numerator": 1038,
+          "denominator": 2691
+        },
+        "function_precision": {
+          "value": 0.5393258426966292,
+          "ci95": [
+            0.5116213002114165,
+            0.5696969696969697
+          ],
+          "valid_draws": 2000,
+          "numerator": 96,
+          "denominator": 178
+        },
+        "function_recall": {
+          "value": 0.6620689655172414,
+          "ci95": [
+            0.5862068965517241,
+            0.7379310344827587
+          ],
+          "valid_draws": 2000,
+          "numerator": 96,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.5944272445820433,
+          "ci95": [
+            0.554140127388535,
+            0.632770048064761
+          ],
+          "valid_draws": 2000,
+          "numerator": 192,
+          "denominator": 323
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.0835834741592407,
+      "train_f1": 0.5373980857851826,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 611,
+          "ci95": [
+            414.975,
+            836.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 1276,
+          "ci95": [
+            991.95,
+            1632.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 976,
+          "ci95": [
+            638.0,
+            1349.1499999999992
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 81348,
+          "ci95": [
+            68631.85,
+            95544.025
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 121,
+          "ci95": [
+            112.0,
+            129.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 111,
+          "ci95": [
+            101.0,
+            121.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 24,
+          "ci95": [
+            16.0,
+            33.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 34,
+          "ci95": [
+            24.0,
+            44.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 1208,
+          "ci95": [
+            955.0,
+            1520.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 946,
+          "ci95": [
+            729.95,
+            1208.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 262,
+          "ci95": [
+            167.975,
+            376.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 1030,
+          "ci95": [
+            808.0,
+            1298.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 222,
+          "ci95": [
+            204.0,
+            239.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 215,
+          "ci95": [
+            196.0,
+            232.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 629,
+          "ci95": [
+            486.975,
+            805.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 647,
+          "ci95": [
+            501.0,
+            824.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 429,
+          "ci95": [
+            324.0,
+            555.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 517,
+          "ci95": [
+            406.975,
+            656.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 54,
+          "ci95": [
+            43.0,
+            66.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 59,
+          "ci95": [
+            48.0,
+            71.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.32379438261791205,
+          "ci95": [
+            0.24535401330177206,
+            0.4013573742108524
+          ],
+          "valid_draws": 2000,
+          "numerator": 611,
+          "denominator": 1887
+        },
+        "token_recall": {
+          "value": 0.38500315059861373,
+          "ci95": [
+            0.2915852663365253,
+            0.476523949889462
+          ],
+          "valid_draws": 2000,
+          "numerator": 611,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.3517559009786989,
+          "ci95": [
+            0.2752793052282448,
+            0.4193241549136532
+          ],
+          "valid_draws": 2000,
+          "numerator": 1222,
+          "denominator": 3474
+        },
+        "function_precision": {
+          "value": 0.521551724137931,
+          "ci95": [
+            0.5021645021645021,
+            0.5426008968609866
+          ],
+          "valid_draws": 2000,
+          "numerator": 121,
+          "denominator": 232
+        },
+        "function_recall": {
+          "value": 0.8344827586206897,
+          "ci95": [
+            0.7724137931034483,
+            0.8896551724137931
+          ],
+          "valid_draws": 2000,
+          "numerator": 121,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6419098143236074,
+          "ci95": [
+            0.6137551641661231,
+            0.6666666666666666
+          ],
+          "valid_draws": 2000,
+          "numerator": 242,
+          "denominator": 377
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 2.7250161170959473,
+      "train_f1": 0.9698623341188143,
+      "train_tokens": 326400,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 508,
+          "ci95": [
+            328.975,
+            743.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 187,
+          "ci95": [
+            116.975,
+            283.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1079,
+          "ci95": [
+            712.0,
+            1479.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82437,
+          "ci95": [
+            69588.75,
+            96781.15
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 79,
+          "ci95": [
+            68.0,
+            90.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 40,
+          "ci95": [
+            30.0,
+            51.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 66,
+          "ci95": [
+            55.0,
+            77.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 105,
+          "ci95": [
+            94.0,
+            115.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 380,
+          "ci95": [
+            271.0,
+            503.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 136,
+          "ci95": [
+            83.0,
+            212.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 244,
+          "ci95": [
+            159.975,
+            344.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 155,
+          "ci95": [
+            96.0,
+            234.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 80,
+          "ci95": [
+            62.0,
+            99.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 76,
+          "ci95": [
+            58.0,
+            95.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 95,
+          "ci95": [
+            59.0,
+            142.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 92,
+          "ci95": [
+            52.0,
+            142.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 62,
+          "ci95": [
+            37.0,
+            99.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 74,
+          "ci95": [
+            44.0,
+            114.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 18,
+          "ci95": [
+            11.0,
+            26.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 21,
+          "ci95": [
+            13.0,
+            30.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.7309352517985611,
+          "ci95": [
+            0.6088228946591244,
+            0.8263349195099726
+          ],
+          "valid_draws": 2000,
+          "numerator": 508,
+          "denominator": 695
+        },
+        "token_recall": {
+          "value": 0.3201008191556396,
+          "ci95": [
+            0.22254147326869497,
+            0.4295351573363678
+          ],
+          "valid_draws": 2000,
+          "numerator": 508,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.44522348816827345,
+          "ci95": [
+            0.33246998544009154,
+            0.5561341764411337
+          ],
+          "valid_draws": 2000,
+          "numerator": 1016,
+          "denominator": 2282
+        },
+        "function_precision": {
+          "value": 0.6638655462184874,
+          "ci95": [
+            0.6086865942028986,
+            0.7247763761467889
+          ],
+          "valid_draws": 2000,
+          "numerator": 79,
+          "denominator": 119
+        },
+        "function_recall": {
+          "value": 0.5448275862068965,
+          "ci95": [
+            0.4689655172413793,
+            0.6206896551724138
+          ],
+          "valid_draws": 2000,
+          "numerator": 79,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.5984848484848485,
+          "ci95": [
+            0.5381526104417671,
+            0.6546794592795515
+          ],
+          "valid_draws": 2000,
+          "numerator": 158,
+          "denominator": 264
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.9759830236434937,
+      "train_f1": 0.9952369014790674,
+      "train_tokens": 169402,
+      "train_positive_tokens": 3972,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 84211,
+          "ci95": [
+            71496.475,
+            98497.125
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1587,
+          "ci95": [
+            1124.95,
+            2078.0
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 82624,
+          "ci95": [
+            69771.725,
+            96904.95
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 548,
+          "ci95": [
+            356.0,
+            802.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 289,
+          "ci95": [
+            199.0,
+            408.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 1039,
+          "ci95": [
+            678.0,
+            1439.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 82335,
+          "ci95": [
+            69510.225,
+            96683.125
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 88,
+          "ci95": [
+            76.975,
+            100.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 52,
+          "ci95": [
+            41.0,
+            63.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 57,
+          "ci95": [
+            45.0,
+            68.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 93,
+          "ci95": [
+            82.0,
+            104.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 446,
+          "ci95": [
+            334.0,
+            568.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 210,
+          "ci95": [
+            145.0,
+            297.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 236,
+          "ci95": [
+            154.975,
+            329.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 234,
+          "ci95": [
+            165.0,
+            327.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 111,
+          "ci95": [
+            91.0,
+            132.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 105,
+          "ci95": [
+            85.0,
+            126.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 150,
+          "ci95": [
+            105.0,
+            206.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 139,
+          "ci95": [
+            87.0,
+            203.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 99,
+          "ci95": [
+            68.0,
+            141.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 111,
+          "ci95": [
+            73.0,
+            159.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 27,
+          "ci95": [
+            19.0,
+            37.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 30,
+          "ci95": [
+            21.0,
+            40.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6547192353643967,
+          "ci95": [
+            0.5254355716878403,
+            0.754667757780678
+          ],
+          "valid_draws": 2000,
+          "numerator": 548,
+          "denominator": 837
+        },
+        "token_recall": {
+          "value": 0.34530560806553245,
+          "ci95": [
+            0.2424778154526952,
+            0.46074658362434096
+          ],
+          "valid_draws": 2000,
+          "numerator": 548,
+          "denominator": 1587
+        },
+        "token_f1": {
+          "value": 0.4521452145214521,
+          "ci95": [
+            0.3372654057595099,
+            0.5611180135026921
+          ],
+          "valid_draws": 2000,
+          "numerator": 1096,
+          "denominator": 2424
+        },
+        "function_precision": {
+          "value": 0.6285714285714286,
+          "ci95": [
+            0.5815602836879432,
+            0.6791044776119403
+          ],
+          "valid_draws": 2000,
+          "numerator": 88,
+          "denominator": 140
+        },
+        "function_recall": {
+          "value": 0.6068965517241379,
+          "ci95": [
+            0.5308620689655172,
+            0.6896551724137931
+          ],
+          "valid_draws": 2000,
+          "numerator": 88,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6175438596491228,
+          "ci95": [
+            0.5622775800711743,
+            0.6666666666666666
+          ],
+          "valid_draws": 2000,
+          "numerator": 176,
+          "denominator": 285
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.4677164554595947,
+      "train_f1": 0.5035893268319112,
+      "train_tokens": 286983,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 522,
+          "ci95": [
+            344.0,
+            735.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 662,
+          "ci95": [
+            506.0,
+            832.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 906,
+          "ci95": [
+            610.925,
+            1237.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 71562,
+          "ci95": [
+            60081.2,
+            84810.59999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 96,
+          "ci95": [
+            85.0,
+            107.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 79,
+          "ci95": [
+            67.0,
+            91.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 49,
+          "ci95": [
+            38.0,
+            60.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 66,
+          "ci95": [
+            54.0,
+            78.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 698,
+          "ci95": [
+            542.0,
+            872.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 449,
+          "ci95": [
+            343.975,
+            568.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 249,
+          "ci95": [
+            162.0,
+            357.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 515,
+          "ci95": [
+            401.95,
+            638.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 167,
+          "ci95": [
+            146.0,
+            188.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 151,
+          "ci95": [
+            129.975,
+            172.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 340,
+          "ci95": [
+            263.975,
+            427.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 322,
+          "ci95": [
+            236.0,
+            417.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 208,
+          "ci95": [
+            156.975,
+            267.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 241,
+          "ci95": [
+            184.0,
+            305.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 31,
+          "ci95": [
+            22.0,
+            41.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 40,
+          "ci95": [
+            30.0,
+            51.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.4408783783783784,
+          "ci95": [
+            0.3450512980201914,
+            0.5308541737773419
+          ],
+          "valid_draws": 2000,
+          "numerator": 522,
+          "denominator": 1184
+        },
+        "token_recall": {
+          "value": 0.36554621848739494,
+          "ci95": [
+            0.27831737160910613,
+            0.45228114891700444
+          ],
+          "valid_draws": 2000,
+          "numerator": 522,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.3996937212863706,
+          "ci95": [
+            0.31526847509138783,
+            0.47411378456075237
+          ],
+          "valid_draws": 2000,
+          "numerator": 1044,
+          "denominator": 2612
+        },
+        "function_precision": {
+          "value": 0.5485714285714286,
+          "ci95": [
+            0.5202254335260115,
+            0.5808383233532934
+          ],
+          "valid_draws": 2000,
+          "numerator": 96,
+          "denominator": 175
+        },
+        "function_recall": {
+          "value": 0.6620689655172414,
+          "ci95": [
+            0.5862068965517241,
+            0.7379310344827587
+          ],
+          "valid_draws": 2000,
+          "numerator": 96,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6,
+          "ci95": [
+            0.5592105263157895,
+            0.637683402880603
+          ],
+          "valid_draws": 2000,
+          "numerator": 192,
+          "denominator": 320
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.1812524795532227,
+      "train_f1": 0.5665565102445472,
+      "train_tokens": 149031,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 573,
+          "ci95": [
+            379.975,
+            799.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 1036,
+          "ci95": [
+            812.975,
+            1285.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 855,
+          "ci95": [
+            571.975,
+            1173.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 71188,
+          "ci95": [
+            59708.475,
+            84469.05
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 111,
+          "ci95": [
+            101.0,
+            121.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 97,
+          "ci95": [
+            86.0,
+            108.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 34,
+          "ci95": [
+            24.0,
+            44.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 48,
+          "ci95": [
+            37.0,
+            59.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 958,
+          "ci95": [
+            770.0,
+            1169.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 700,
+          "ci95": [
+            551.0,
+            868.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 258,
+          "ci95": [
+            167.95,
+            369.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 784,
+          "ci95": [
+            629.975,
+            956.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 204,
+          "ci95": [
+            184.0,
+            223.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 190,
+          "ci95": [
+            170.0,
+            210.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 522,
+          "ci95": [
+            410.0,
+            645.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 514,
+          "ci95": [
+            395.975,
+            647.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 324,
+          "ci95": [
+            255.975,
+            404.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 376,
+          "ci95": [
+            294.0,
+            468.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 45,
+          "ci95": [
+            35.0,
+            56.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 55,
+          "ci95": [
+            44.0,
+            67.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.35612181479179617,
+          "ci95": [
+            0.2684942271469139,
+            0.4374390015015015
+          ],
+          "valid_draws": 2000,
+          "numerator": 573,
+          "denominator": 1609
+        },
+        "token_recall": {
+          "value": 0.4012605042016807,
+          "ci95": [
+            0.3122788722270065,
+            0.48925863493320354
+          ],
+          "valid_draws": 2000,
+          "numerator": 573,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.377346065195917,
+          "ci95": [
+            0.30012300286622395,
+            0.44864826539838976
+          ],
+          "valid_draws": 2000,
+          "numerator": 1146,
+          "denominator": 3037
+        },
+        "function_precision": {
+          "value": 0.5336538461538461,
+          "ci95": [
+            0.5125596889922248,
+            0.5572938012295081
+          ],
+          "valid_draws": 2000,
+          "numerator": 111,
+          "denominator": 208
+        },
+        "function_recall": {
+          "value": 0.7655172413793103,
+          "ci95": [
+            0.696551724137931,
+            0.8344827586206897
+          ],
+          "valid_draws": 2000,
+          "numerator": 111,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6288951841359773,
+          "ci95": [
+            0.5976176808266361,
+            0.6574604556118974
+          ],
+          "valid_draws": 2000,
+          "numerator": 222,
+          "denominator": 353
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 2.5693061351776123,
+      "train_f1": 0.9711978465679677,
+      "train_tokens": 286983,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 497,
+          "ci95": [
+            323.95,
+            728.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 217,
+          "ci95": [
+            145.975,
+            299.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 931,
+          "ci95": [
+            613.975,
+            1285.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 72007,
+          "ci95": [
+            60489.825,
+            85297.95
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 83,
+          "ci95": [
+            71.0,
+            94.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 33,
+          "ci95": [
+            23.0,
+            43.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 62,
+          "ci95": [
+            51.0,
+            74.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 112,
+          "ci95": [
+            102.0,
+            122.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 420,
+          "ci95": [
+            311.0,
+            542.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 170,
+          "ci95": [
+            106.0,
+            241.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 250,
+          "ci95": [
+            165.0,
+            348.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 189,
+          "ci95": [
+            125.0,
+            261.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 75,
+          "ci95": [
+            56.0,
+            94.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 69,
+          "ci95": [
+            50.0,
+            88.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 118,
+          "ci95": [
+            77.0,
+            164.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 99,
+          "ci95": [
+            64.0,
+            139.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 85,
+          "ci95": [
+            52.0,
+            124.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 85,
+          "ci95": [
+            54.0,
+            120.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 18,
+          "ci95": [
+            11.0,
+            26.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 19,
+          "ci95": [
+            11.0,
+            27.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.696078431372549,
+          "ci95": [
+            0.582015081638683,
+            0.7865176885997437
+          ],
+          "valid_draws": 2000,
+          "numerator": 497,
+          "denominator": 714
+        },
+        "token_recall": {
+          "value": 0.3480392156862745,
+          "ci95": [
+            0.24837076158538374,
+            0.45728791516606637
+          ],
+          "valid_draws": 2000,
+          "numerator": 497,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.46405228758169936,
+          "ci95": [
+            0.3560534645747518,
+            0.5653684808564619
+          ],
+          "valid_draws": 2000,
+          "numerator": 994,
+          "denominator": 2142
+        },
+        "function_precision": {
+          "value": 0.7155172413793104,
+          "ci95": [
+            0.6617647058823529,
+            0.7745098039215687
+          ],
+          "valid_draws": 2000,
+          "numerator": 83,
+          "denominator": 116
+        },
+        "function_recall": {
+          "value": 0.5724137931034483,
+          "ci95": [
+            0.4896551724137931,
+            0.6482758620689655
+          ],
+          "valid_draws": 2000,
+          "numerator": 83,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6360153256704981,
+          "ci95": [
+            0.5785074181021607,
+            0.6863580032026735
+          ],
+          "valid_draws": 2000,
+          "numerator": 166,
+          "denominator": 261
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 2.1380882263183594,
+      "train_f1": 0.9950792782941498,
+      "train_tokens": 149031,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 519,
+          "ci95": [
+            338.0,
+            754.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 272,
+          "ci95": [
+            187.0,
+            371.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 909,
+          "ci95": [
+            594.95,
+            1262.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 71952,
+          "ci95": [
+            60410.85,
+            85247.95
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 86,
+          "ci95": [
+            74.0,
+            98.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 40,
+          "ci95": [
+            30.0,
+            51.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 59,
+          "ci95": [
+            47.0,
+            71.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 105,
+          "ci95": [
+            94.0,
+            115.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 461,
+          "ci95": [
+            346.0,
+            592.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 208,
+          "ci95": [
+            134.0,
+            295.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 253,
+          "ci95": [
+            167.0,
+            351.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 233,
+          "ci95": [
+            157.0,
+            321.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 89,
+          "ci95": [
+            69.0,
+            109.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 81,
+          "ci95": [
+            61.975,
+            101.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 144,
+          "ci95": [
+            97.0,
+            196.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 128,
+          "ci95": [
+            83.0,
+            178.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 99,
+          "ci95": [
+            62.975,
+            142.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 109,
+          "ci95": [
+            70.0,
+            154.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 21,
+          "ci95": [
+            13.0,
+            30.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 22,
+          "ci95": [
+            14.0,
+            31.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6561314791403287,
+          "ci95": [
+            0.5379565205681145,
+            0.7536909397767262
+          ],
+          "valid_draws": 2000,
+          "numerator": 519,
+          "denominator": 791
+        },
+        "token_recall": {
+          "value": 0.3634453781512605,
+          "ci95": [
+            0.25854111354906567,
+            0.47360934243217384
+          ],
+          "valid_draws": 2000,
+          "numerator": 519,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.4677782785038306,
+          "ci95": [
+            0.3580995800465109,
+            0.5702592153401603
+          ],
+          "valid_draws": 2000,
+          "numerator": 1038,
+          "denominator": 2219
+        },
+        "function_precision": {
+          "value": 0.6825396825396826,
+          "ci95": [
+            0.6285666023166023,
+            0.7377202390072009
+          ],
+          "valid_draws": 2000,
+          "numerator": 86,
+          "denominator": 126
+        },
+        "function_recall": {
+          "value": 0.593103448275862,
+          "ci95": [
+            0.5103448275862069,
+            0.6758620689655173
+          ],
+          "valid_draws": 2000,
+          "numerator": 86,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6346863468634686,
+          "ci95": [
+            0.5793546365914788,
+            0.6843990351795385
+          ],
+          "valid_draws": 2000,
+          "numerator": 172,
+          "denominator": 271
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "threshold_population": "all_train",
+      "threshold": 1.440929889678955,
+      "train_f1": 0.5490987355394135,
+      "train_tokens": 286983,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 534,
+          "ci95": [
+            352.0,
+            745.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 571,
+          "ci95": [
+            446.975,
+            710.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 894,
+          "ci95": [
+            595.0,
+            1231.1249999999993
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 71653,
+          "ci95": [
+            60154.375,
+            84997.4
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 107,
+          "ci95": [
+            96.0,
+            117.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 87,
+          "ci95": [
+            75.0,
+            98.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 38,
+          "ci95": [
+            28.0,
+            49.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 58,
+          "ci95": [
+            47.0,
+            70.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 698,
+          "ci95": [
+            550.975,
+            869.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 442,
+          "ci95": [
+            339.0,
+            558.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 256,
+          "ci95": [
+            162.0,
+            369.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 497,
+          "ci95": [
+            391.975,
+            618.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 178,
+          "ci95": [
+            155.975,
+            199.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 165,
+          "ci95": [
+            143.0,
+            186.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 283,
+          "ci95": [
+            221.0,
+            353.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 288,
+          "ci95": [
+            219.0,
+            361.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 198,
+          "ci95": [
+            149.0,
+            252.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 244,
+          "ci95": [
+            188.0,
+            306.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 43,
+          "ci95": [
+            32.0,
+            55.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 50,
+          "ci95": [
+            39.0,
+            62.024999999999864
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.4832579185520362,
+          "ci95": [
+            0.3862416405016586,
+            0.5706351409586993
+          ],
+          "valid_draws": 2000,
+          "numerator": 534,
+          "denominator": 1105
+        },
+        "token_recall": {
+          "value": 0.3739495798319328,
+          "ci95": [
+            0.279615298555172,
+            0.4629860456405972
+          ],
+          "valid_draws": 2000,
+          "numerator": 534,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.42163442558231345,
+          "ci95": [
+            0.3350958487832717,
+            0.49889371079448736
+          ],
+          "valid_draws": 2000,
+          "numerator": 1068,
+          "denominator": 2533
+        },
+        "function_precision": {
+          "value": 0.5515463917525774,
+          "ci95": [
+            0.5251299850655456,
+            0.5806451612903226
+          ],
+          "valid_draws": 2000,
+          "numerator": 107,
+          "denominator": 194
+        },
+        "function_recall": {
+          "value": 0.7379310344827587,
+          "ci95": [
+            0.6620689655172414,
+            0.8068965517241379
+          ],
+          "valid_draws": 2000,
+          "numerator": 107,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6312684365781711,
+          "ci95": [
+            0.5949281560041053,
+            0.6628918660886169
+          ],
+          "valid_draws": 2000,
+          "numerator": 214,
+          "denominator": 339
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "threshold_population": "subtractive_train",
+      "threshold": 1.1897096633911133,
+      "train_f1": 0.6163775716014522,
+      "train_tokens": 149031,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 581,
+          "ci95": [
+            380.975,
+            817.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 853,
+          "ci95": [
+            669.975,
+            1056.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 847,
+          "ci95": [
+            563.95,
+            1168.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 71371,
+          "ci95": [
+            59870.575,
+            84718.375
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 114,
+          "ci95": [
+            104.0,
+            123.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 99,
+          "ci95": [
+            88.0,
+            110.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 31,
+          "ci95": [
+            22.0,
+            41.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 46,
+          "ci95": [
+            35.0,
+            57.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 899,
+          "ci95": [
+            710.975,
+            1109.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 638,
+          "ci95": [
+            499.0,
+            796.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 261,
+          "ci95": [
+            164.975,
+            379.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 705,
+          "ci95": [
+            556.0,
+            871.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 203,
+          "ci95": [
+            184.0,
+            222.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 192,
+          "ci95": [
+            172.0,
+            211.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 416,
+          "ci95": [
+            326.0,
+            512.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 437,
+          "ci95": [
+            336.0,
+            543.0499999999997
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 281,
+          "ci95": [
+            216.0,
+            353.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 357,
+          "ci95": [
+            277.975,
+            445.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 50,
+          "ci95": [
+            39.0,
+            62.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 57,
+          "ci95": [
+            46.0,
+            70.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.405160390516039,
+          "ci95": [
+            0.3129608988652205,
+            0.4953721821894727
+          ],
+          "valid_draws": 2000,
+          "numerator": 581,
+          "denominator": 1434
+        },
+        "token_recall": {
+          "value": 0.4068627450980392,
+          "ci95": [
+            0.30768822905620363,
+            0.49961728559561447
+          ],
+          "valid_draws": 2000,
+          "numerator": 581,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.4060097833682739,
+          "ci95": [
+            0.31762563605560606,
+            0.48189140052636187
+          ],
+          "valid_draws": 2000,
+          "numerator": 1162,
+          "denominator": 2862
+        },
+        "function_precision": {
+          "value": 0.5352112676056338,
+          "ci95": [
+            0.5097087378640777,
+            0.56
+          ],
+          "valid_draws": 2000,
+          "numerator": 114,
+          "denominator": 213
+        },
+        "function_recall": {
+          "value": 0.7862068965517242,
+          "ci95": [
+            0.7172413793103448,
+            0.8482758620689655
+          ],
+          "valid_draws": 2000,
+          "numerator": 114,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6368715083798883,
+          "ci95": [
+            0.6022727272727273,
+            0.6649240393208219
+          ],
+          "valid_draws": 2000,
+          "numerator": 228,
+          "denominator": 358
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "threshold_population": "all_train",
+      "threshold": 2.4473793506622314,
+      "train_f1": 0.9561262707330123,
+      "train_tokens": 286983,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 534,
+          "ci95": [
+            342.975,
+            791.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 224,
+          "ci95": [
+            161.0,
+            298.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 894,
+          "ci95": [
+            588.925,
+            1237.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 72000,
+          "ci95": [
+            60510.35,
+            85222.025
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 85,
+          "ci95": [
+            73.0,
+            96.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 42,
+          "ci95": [
+            31.975,
+            53.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 60,
+          "ci95": [
+            49.0,
+            72.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 103,
+          "ci95": [
+            92.0,
+            113.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 427,
+          "ci95": [
+            323.0,
+            546.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 171,
+          "ci95": [
+            116.0,
+            237.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 256,
+          "ci95": [
+            167.0,
+            359.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 197,
+          "ci95": [
+            138.0,
+            266.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 91,
+          "ci95": [
+            70.975,
+            112.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 86,
+          "ci95": [
+            66.0,
+            108.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 125,
+          "ci95": [
+            88.0,
+            167.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 99,
+          "ci95": [
+            67.975,
+            137.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 86,
+          "ci95": [
+            58.975,
+            118.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 85,
+          "ci95": [
+            56.975,
+            120.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 23,
+          "ci95": [
+            15.0,
+            33.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 26,
+          "ci95": [
+            17.0,
+            36.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.7044854881266491,
+          "ci95": [
+            0.5865039400799164,
+            0.7894775466062416
+          ],
+          "valid_draws": 2000,
+          "numerator": 534,
+          "denominator": 758
+        },
+        "token_recall": {
+          "value": 0.3739495798319328,
+          "ci95": [
+            0.26594827879148103,
+            0.49398909414430764
+          ],
+          "valid_draws": 2000,
+          "numerator": 534,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.4885635864592864,
+          "ci95": [
+            0.3751088511044017,
+            0.598921248895095
+          ],
+          "valid_draws": 2000,
+          "numerator": 1068,
+          "denominator": 2186
+        },
+        "function_precision": {
+          "value": 0.6692913385826772,
+          "ci95": [
+            0.6190390544707092,
+            0.7232373768472905
+          ],
+          "valid_draws": 2000,
+          "numerator": 85,
+          "denominator": 127
+        },
+        "function_recall": {
+          "value": 0.5862068965517241,
+          "ci95": [
+            0.503448275862069,
+            0.6620689655172414
+          ],
+          "valid_draws": 2000,
+          "numerator": 85,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.625,
+          "ci95": [
+            0.5691452569169961,
+            0.6761591438592898
+          ],
+          "valid_draws": 2000,
+          "numerator": 170,
+          "denominator": 272
+        }
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "threshold_population": "subtractive_train",
+      "threshold": 2.167248249053955,
+      "train_f1": 0.9884615384615385,
+      "train_tokens": 149031,
+      "train_positive_tokens": 3649,
+      "pairs": 145,
+      "counts": {
+        "tokens": {
+          "value": 73652,
+          "ci95": [
+            62158.825,
+            86892.32499999998
+          ],
+          "valid_draws": 2000
+        },
+        "positive_tokens": {
+          "value": 1428,
+          "ci95": [
+            1012.75,
+            1886.0749999999996
+          ],
+          "valid_draws": 2000
+        },
+        "negative_tokens": {
+          "value": 72224,
+          "ci95": [
+            60744.05,
+            85452.09999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_tp": {
+          "value": 546,
+          "ci95": [
+            350.0,
+            805.0249999999999
+          ],
+          "valid_draws": 2000
+        },
+        "token_fp": {
+          "value": 262,
+          "ci95": [
+            190.0,
+            343.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_fn": {
+          "value": 882,
+          "ci95": [
+            577.975,
+            1227.0
+          ],
+          "valid_draws": 2000
+        },
+        "token_tn": {
+          "value": 71962,
+          "ci95": [
+            60473.0,
+            85194.54999999999
+          ],
+          "valid_draws": 2000
+        },
+        "functions": {
+          "value": 290,
+          "ci95": [
+            290.0,
+            290.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tp": {
+          "value": 86,
+          "ci95": [
+            74.0,
+            97.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fp": {
+          "value": 47,
+          "ci95": [
+            36.0,
+            59.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_fn": {
+          "value": 59,
+          "ci95": [
+            48.0,
+            71.0
+          ],
+          "valid_draws": 2000
+        },
+        "function_tn": {
+          "value": 98,
+          "ci95": [
+            86.0,
+            109.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans": {
+          "value": 460,
+          "ci95": [
+            352.95,
+            581.0
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_wholly_outside_diff": {
+          "value": 199,
+          "ci95": [
+            140.0,
+            270.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "predicted_spans_overlapping_diff": {
+          "value": 261,
+          "ci95": [
+            170.0,
+            366.02499999999986
+          ],
+          "valid_draws": 2000
+        },
+        "fp_only_spans": {
+          "value": 226,
+          "ci95": [
+            162.0,
+            302.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_fp_tokens": {
+          "value": 97,
+          "ci95": [
+            76.0,
+            119.0
+          ],
+          "valid_draws": 2000
+        },
+        "functions_with_wholly_outside_spans": {
+          "value": 94,
+          "ci95": [
+            73.0,
+            116.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_vulnerable": {
+          "value": 142,
+          "ci95": [
+            101.0,
+            187.0
+          ],
+          "valid_draws": 2000
+        },
+        "fp_tokens_fixed": {
+          "value": 120,
+          "ci95": [
+            84.0,
+            162.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_vulnerable": {
+          "value": 97,
+          "ci95": [
+            67.0,
+            132.0
+          ],
+          "valid_draws": 2000
+        },
+        "outside_spans_fixed": {
+          "value": 102,
+          "ci95": [
+            70.0,
+            140.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_without_diff_hit": {
+          "value": 24,
+          "ci95": [
+            15.0,
+            34.0
+          ],
+          "valid_draws": 2000
+        },
+        "vulnerable_detected_max_outside_diff": {
+          "value": 27,
+          "ci95": [
+            18.0,
+            37.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "token_precision": {
+          "value": 0.6757425742574258,
+          "ci95": [
+            0.5582918400291021,
+            0.7662018829382118
+          ],
+          "valid_draws": 2000,
+          "numerator": 546,
+          "denominator": 808
+        },
+        "token_recall": {
+          "value": 0.38235294117647056,
+          "ci95": [
+            0.27328877790834316,
+            0.5021705063484392
+          ],
+          "valid_draws": 2000,
+          "numerator": 546,
+          "denominator": 1428
+        },
+        "token_f1": {
+          "value": 0.4883720930232558,
+          "ci95": [
+            0.3758040467300976,
+            0.5949314715684483
+          ],
+          "valid_draws": 2000,
+          "numerator": 1092,
+          "denominator": 2236
+        },
+        "function_precision": {
+          "value": 0.6466165413533834,
+          "ci95": [
+            0.5971196177386449,
+            0.6991869918699187
+          ],
+          "valid_draws": 2000,
+          "numerator": 86,
+          "denominator": 133
+        },
+        "function_recall": {
+          "value": 0.593103448275862,
+          "ci95": [
+            0.5103448275862069,
+            0.6689655172413793
+          ],
+          "valid_draws": 2000,
+          "numerator": 86,
+          "denominator": 145
+        },
+        "function_f1": {
+          "value": 0.6187050359712231,
+          "ci95": [
+            0.5620376445501517,
+            0.6690391459074733
+          ],
+          "valid_draws": 2000,
+          "numerator": 172,
+          "denominator": 278
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "experiment": "3c-assistant-turn-probe",
+  "stage": "fit_probes",
+  "parameters": {
+    "boot": {
+      "PairWeights": {
+        "seed": 42,
+        "draws": 20000,
+        "order": "sorted pair ids"
+      }
+    },
+    "dataset": "sven",
+    "family": {
+      "Family": {
+        "name": "every probe of 3c and every answer of 3b against the character scanner",
+        "size": 18
+      }
+    },
+    "family_interval_draws": 10000,
+    "fitting": {
+      "ProbeFitting": {
+        "layers_each_side": 2,
+        "C_candidates": [
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0
+        ],
+        "max_iterations": 1000,
+        "folds": 5,
+        "fold_seed": 42,
+        "threshold_quantile": 0.99
+      }
+    },
+    "interval_draws": 2000,
+    "prompts": [
+      "primed",
+      "neutral"
+    ]
+  },
+  "source": {
+    "experiments/3c-assistant-turn-probe/experiment.py": "f27f37a2898104aa311dd70a6f87110e91cb4feeabcf857bdd26f43cd1a5116e",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "analyses/0a/results/example_neutral.json": "0f192bd5a62b78e5ba6baffa04d97d9934f07761ec7f474b85f73cad89be44ef",
+    "analyses/0a/results/example_primed.json": "956f6723cb2ba8821953e15cdbdad94824d904469cc82444fcf7bc6d8dc6d6f3",
+    "june/plans/cross-model-probe-generalization/30-last-token-introspection/results/introspection_probe.json": "e2d996f599561cf5f1121c7552ce15cd6cfd6d7d846cfed26fab5a7af51681ae",
+    "june/plans/cross-model-probe-generalization/31-neutral-prompt-and-surface/results/introspection_probe_neutral.json": "050d2ed376834b3c19048af7991c22338b896c8a7e821a6629979e2f3f3dce3d",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-neutral.npz": "4e08a701c9df2d0acf85f320e534067e3e6024db9942d7d7b7268b8869858ae5",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-primed.npz": "bdc32005527aa16b41ddce4a264e6f955b60a1bbfcaedb638b91ff22206d3544",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-neutral.npz": "1b006e04c4159d12de7906037f9c069d4e6e2cce3f665dc7180dffa9a86dc566",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-primed.npz": "fe55a120353c9a40851a45810cb631b762acfe8c5dd05b2b762d865411a19799",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-neutral.npz": "c82d96e6c2b3043c971fa3a20f11a29821cf807ad6ffef9eb6861392d8483dca",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-primed.npz": "18c95e3d3e7c2b010bf007266eb8feb642743398f3d49be8ad278ac6b7389477",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-neutral.npz": "84ef6ef97991f8816ffe3d4cf26264883845d47f41116cb7fb1a6480db9a8594",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-primed.npz": "27d2f8b046989951b46d818aa769326ce6b3368454f7e3f58a819d406d953a2c",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-neutral.npz": "448ce93000ea8f3cb3afa9a73b8cb180bd408e13fc5805cbe9f284091f1ecee3",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-primed.npz": "f230836bfe270520865abb49316b2e435f1a9bdd78d292f1086b513df5ebcffa",
+    "store/analyses/scores/sven-assistant-neutral.npz": "002ce0b273f82116e2c3239da081243d754c4b34192e48151a0ee1cf93f99e85",
+    "store/analyses/scores/sven-assistant-primed.npz": "e05999d58d10f259b0a728122562b8e49dcf89e5d6c0e99e334f07613fc63013",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_Qwen_Qwen2.5-Coder-32B-Instruct.npz": "e22de04a90a2db8257bd9591001a042d8124fd4602c31d449899f2eaf2c938e2",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_Qwen_Qwen2.5-Coder-7B-Instruct.npz": "5c10e28ccce144d0af458db94dcb9615f55ddaf365d250374dc41864aa398fe6",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_google_gemma-3-12b-it.npz": "83f80471097b976979f704a510992cf9bf7d183fdb330c37be947796ccfb1905",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_google_gemma-3-1b-it.npz": "b59eb5820d09edd7a132951b635e4f5e32c180346116b9e9391d2224d8b6c8c2",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_google_gemma-3-27b-it.npz": "df47b77e9cbb26fdcc1edb4292481f2178766b46eceec95a7cbcbf2ec73a5050",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_google_gemma-3-4b-it.npz": "7a3b5c7f061d80fbfefd613044017f00413c9b5ca9867dd3eaf73bca3bd6949f",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_neutral_Qwen_Qwen2.5-Coder-32B-Instruct.npz": "d81df1cc22b3721ea3bd0fb255812c6af4863e0383dbb4e100e9dac2ae97128c",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_neutral_Qwen_Qwen2.5-Coder-7B-Instruct.npz": "2fec249f6e9c0a15728ffa65d47a83dd89629801f99b374e12927362423c9f4f",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_neutral_google_gemma-3-12b-it.npz": "6a3d145df1beadc5a3d2ce006ffd3ee845482c7cae551a2425419addcb2b0638",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_neutral_google_gemma-3-1b-it.npz": "b6985982c62fe41436de83f98785aa5c5128302a02fd7d0e7dcf4690d5a7f9b8",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_neutral_google_gemma-3-27b-it.npz": "e61740d60e7e16bc765119fa2235fc185801e7c0b4e5d554ad67f506c625fd85",
+    "store/june/plans/cross-model-probe-generalization/30-last-token-introspection/hidden/lasttoken_hidden_neutral_google_gemma-3-4b-it.npz": "1d27608bb11ef11f4dd06cdb266b6962ab17d4db9fb68424b8cf8ef709365ac1",
+    "store/pipeline/manifests/sven.jsonl": "ebeaba4dbe312c4a3943b266fa8cd18ec3dccb4924d7dac1691e3b2809c1e5bc"
+  },
+  "gates": [
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-1b-it/primed",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 7e610a841a727dfffe62d73ae9f545bdce06b853daed7d9bd61ca9c2e72b2b84",
+        "threshold": "float64 () 08effcc68f3984f43625a4eb73e1a44b8269c2fbcedbe7e0a0875a8d6e28b44d",
+        "out_of_fold": "float64 (479,) c4d65ddad71fd303038f6cf509179c962f1b8445a031470a7da144265915e9b1",
+        "weights": "float64 (1, 1152) 52fa3067a0c8d939da3257b17e79c202231ecee36665508e45da4b0aa1c92631",
+        "bias": "float64 (1,) 870f217ecbdbb13a0a0dc6fc1f801ac449b5daaffd6cdb9f046f1e43fe11356b",
+        "mean": "float64 (1152,) be5c8dce6a415e17b07cad731611b0d9b19ee36e80efb5846dc72cfb27ac3242",
+        "scale": "float64 (1152,) 8c189716a0c0fbe9a0186b02053985927baf6116f635b68e7ad9502531827ac5"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 7e610a841a727dfffe62d73ae9f545bdce06b853daed7d9bd61ca9c2e72b2b84",
+        "threshold": "float64 () 08effcc68f3984f43625a4eb73e1a44b8269c2fbcedbe7e0a0875a8d6e28b44d",
+        "out_of_fold": "float64 (479,) c4d65ddad71fd303038f6cf509179c962f1b8445a031470a7da144265915e9b1",
+        "weights": "float64 (1, 1152) 52fa3067a0c8d939da3257b17e79c202231ecee36665508e45da4b0aa1c92631",
+        "bias": "float64 (1,) 870f217ecbdbb13a0a0dc6fc1f801ac449b5daaffd6cdb9f046f1e43fe11356b",
+        "mean": "float64 (1152,) be5c8dce6a415e17b07cad731611b0d9b19ee36e80efb5846dc72cfb27ac3242",
+        "scale": "float64 (1152,) 8c189716a0c0fbe9a0186b02053985927baf6116f635b68e7ad9502531827ac5"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-1b-it/neutral",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) cd5a87efe9fad78f9e220c56550afbfece35ce51d1a6ac257626502ca015f276",
+        "threshold": "float64 () 28751d4d1535f0452a183434aee0e835d8b9111aa8a5e5405629e09a16cbb840",
+        "out_of_fold": "float64 (479,) a9313e87ac03873a3fa3b2e69d204484c251594b0ce5a249f7920b0e8bb03471",
+        "weights": "float64 (1, 1152) 32f326f4eea7c05af213aa0c944c983637cdb950b5b3cac31276308cee1a0956",
+        "bias": "float64 (1,) aee0ba72ef7e1615c1e298c1efc32edf6dcf3d2833239be4080d182be2c54787",
+        "mean": "float64 (1152,) fd2d71064176bd2eae0e9a0730c1b1918aa69ea0339cd9c2db96f24cb41dd56d",
+        "scale": "float64 (1152,) fd047a2f6ff7b4c6b035b04dc8401b9fcd9e1fb46a80f16146fef9cc3e6fbc47"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) cd5a87efe9fad78f9e220c56550afbfece35ce51d1a6ac257626502ca015f276",
+        "threshold": "float64 () 28751d4d1535f0452a183434aee0e835d8b9111aa8a5e5405629e09a16cbb840",
+        "out_of_fold": "float64 (479,) a9313e87ac03873a3fa3b2e69d204484c251594b0ce5a249f7920b0e8bb03471",
+        "weights": "float64 (1, 1152) 32f326f4eea7c05af213aa0c944c983637cdb950b5b3cac31276308cee1a0956",
+        "bias": "float64 (1,) aee0ba72ef7e1615c1e298c1efc32edf6dcf3d2833239be4080d182be2c54787",
+        "mean": "float64 (1152,) fd2d71064176bd2eae0e9a0730c1b1918aa69ea0339cd9c2db96f24cb41dd56d",
+        "scale": "float64 (1152,) fd047a2f6ff7b4c6b035b04dc8401b9fcd9e1fb46a80f16146fef9cc3e6fbc47"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-4b-it/primed",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) b11b22ea5550181e45a918fd4f7c358b0d1beea4d11f65bf250b005239f14df6",
+        "threshold": "float64 () fe95e65a1b4484f151a47a73edb544100f4a4cbae64a80b50f140c3e5d7e1819",
+        "out_of_fold": "float64 (479,) 514c5959e923a4c09dc9a14f14635208715101f0aec35d063ea82f7b84f49400",
+        "weights": "float64 (1, 2560) 287ee20210e9a8821c025b4c42120fb5ca4495f83cb137cdabee3143e06e96ff",
+        "bias": "float64 (1,) a7b6fc1acf8e88b294ac3a68e9daf78a544acd8fe0de69e549d1f54f25379ad0",
+        "mean": "float64 (2560,) 58916e09f4283c53ba7737ab3b5047a48b427d920691087dbe23a13aaa08438f",
+        "scale": "float64 (2560,) bba402f769654f31c53e23ee86223aa2a54f0425e8dde2a3a378dd7ec61d3b4e"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) b11b22ea5550181e45a918fd4f7c358b0d1beea4d11f65bf250b005239f14df6",
+        "threshold": "float64 () fe95e65a1b4484f151a47a73edb544100f4a4cbae64a80b50f140c3e5d7e1819",
+        "out_of_fold": "float64 (479,) 514c5959e923a4c09dc9a14f14635208715101f0aec35d063ea82f7b84f49400",
+        "weights": "float64 (1, 2560) 287ee20210e9a8821c025b4c42120fb5ca4495f83cb137cdabee3143e06e96ff",
+        "bias": "float64 (1,) a7b6fc1acf8e88b294ac3a68e9daf78a544acd8fe0de69e549d1f54f25379ad0",
+        "mean": "float64 (2560,) 58916e09f4283c53ba7737ab3b5047a48b427d920691087dbe23a13aaa08438f",
+        "scale": "float64 (2560,) bba402f769654f31c53e23ee86223aa2a54f0425e8dde2a3a378dd7ec61d3b4e"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-4b-it/neutral",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 27b8c7b74ae8cfa27517892aed088f41080a17369b82b7ade3f9fb802552af58",
+        "threshold": "float64 () 52c6a739541dd9661000dc46da2681b5e6133cbe807b171c9c39f1f8e7890b08",
+        "out_of_fold": "float64 (479,) f92ee788791b1ae806d6cb0319e90ce850367c735232cbe38faeecf1859bacfc",
+        "weights": "float64 (1, 2560) fe9df65dc6d945dcd13a659d8dec00c75e2ecdd315cf68e48727e687b63931be",
+        "bias": "float64 (1,) f7f749532a3bc8c8fcb8bc1978c5ddf8eaf3a9a6003be37e2a7b51e2a430f439",
+        "mean": "float64 (2560,) 5982caf571cd8332da2bcc6650b5108eb8b1bf10f52e2aa74e3e327c1047d1a6",
+        "scale": "float64 (2560,) 097c48b711034d475864f5554a96e23b7921f6c2364a61938e8cac3325a353a0"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 27b8c7b74ae8cfa27517892aed088f41080a17369b82b7ade3f9fb802552af58",
+        "threshold": "float64 () 52c6a739541dd9661000dc46da2681b5e6133cbe807b171c9c39f1f8e7890b08",
+        "out_of_fold": "float64 (479,) f92ee788791b1ae806d6cb0319e90ce850367c735232cbe38faeecf1859bacfc",
+        "weights": "float64 (1, 2560) fe9df65dc6d945dcd13a659d8dec00c75e2ecdd315cf68e48727e687b63931be",
+        "bias": "float64 (1,) f7f749532a3bc8c8fcb8bc1978c5ddf8eaf3a9a6003be37e2a7b51e2a430f439",
+        "mean": "float64 (2560,) 5982caf571cd8332da2bcc6650b5108eb8b1bf10f52e2aa74e3e327c1047d1a6",
+        "scale": "float64 (2560,) 097c48b711034d475864f5554a96e23b7921f6c2364a61938e8cac3325a353a0"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-12b-it/primed",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 88bff496777c37181880d915db6c7ced465495b9876bc87c5f3c370700097a74",
+        "threshold": "float64 () b52d66642aae4b8d81dbdcafc5aa6377f36c1167e43d18c9a9d60f19f784f03d",
+        "out_of_fold": "float64 (479,) f7a4021ae4dcd5125962150e51783d9318724b3bc1a7ca9af829e32a954c568b",
+        "weights": "float64 (1, 3840) 5c28d3dec071aa56dc72403828059ea131d20fcb60b8bbd4ece3f5470ae65e8b",
+        "bias": "float64 (1,) ee8b0160d7bbd84b7cd04212023901928d8aa0c91432614e22174a162a29ad64",
+        "mean": "float64 (3840,) 56e0e9efc130e63fab7d09746708d385306a49d8b55c9625f6f32ac92c480278",
+        "scale": "float64 (3840,) d1e713d82bab1e9714c479872021b046e77bbc3c9d31cc4a89228fa6e9c2b844"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 88bff496777c37181880d915db6c7ced465495b9876bc87c5f3c370700097a74",
+        "threshold": "float64 () b52d66642aae4b8d81dbdcafc5aa6377f36c1167e43d18c9a9d60f19f784f03d",
+        "out_of_fold": "float64 (479,) f7a4021ae4dcd5125962150e51783d9318724b3bc1a7ca9af829e32a954c568b",
+        "weights": "float64 (1, 3840) 5c28d3dec071aa56dc72403828059ea131d20fcb60b8bbd4ece3f5470ae65e8b",
+        "bias": "float64 (1,) ee8b0160d7bbd84b7cd04212023901928d8aa0c91432614e22174a162a29ad64",
+        "mean": "float64 (3840,) 56e0e9efc130e63fab7d09746708d385306a49d8b55c9625f6f32ac92c480278",
+        "scale": "float64 (3840,) d1e713d82bab1e9714c479872021b046e77bbc3c9d31cc4a89228fa6e9c2b844"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-12b-it/neutral",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 79b5ecb9b9054ab6a33f683faba80d33a320377a1bf99381b5be1360c64d9758",
+        "threshold": "float64 () b8ea9c9216f9c3504b5ca86a57a54a45f3a0568a3916e1d6ee94e211d1e79149",
+        "out_of_fold": "float64 (479,) 13c600539ea64a0da03bfb9d137cf97fc59402c7def0bd37f6086f5e26918f23",
+        "weights": "float64 (1, 3840) e6bd8b8875e8b89c165aebc67834db2159fc5f282fb56a0bcf1fc8efe234baa1",
+        "bias": "float64 (1,) d01b554c9df08f040db6e423e91f810c6ebf904ec475401333df200bcf269d44",
+        "mean": "float64 (3840,) d8f701e9887f4cbf16d0def0a5ebd25693fdf7e6090d72e43993a86de1766637",
+        "scale": "float64 (3840,) a951c2501cc80b03ff91d2de9c1d3640733b4e3b7aba98e78c843cef492e80c8"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 79b5ecb9b9054ab6a33f683faba80d33a320377a1bf99381b5be1360c64d9758",
+        "threshold": "float64 () b8ea9c9216f9c3504b5ca86a57a54a45f3a0568a3916e1d6ee94e211d1e79149",
+        "out_of_fold": "float64 (479,) 13c600539ea64a0da03bfb9d137cf97fc59402c7def0bd37f6086f5e26918f23",
+        "weights": "float64 (1, 3840) e6bd8b8875e8b89c165aebc67834db2159fc5f282fb56a0bcf1fc8efe234baa1",
+        "bias": "float64 (1,) d01b554c9df08f040db6e423e91f810c6ebf904ec475401333df200bcf269d44",
+        "mean": "float64 (3840,) d8f701e9887f4cbf16d0def0a5ebd25693fdf7e6090d72e43993a86de1766637",
+        "scale": "float64 (3840,) a951c2501cc80b03ff91d2de9c1d3640733b4e3b7aba98e78c843cef492e80c8"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-27b-it/primed",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 0ccc547280a5d61797cf9b97602d4c5730ad9acbdc55ae8280d36f5094d38e03",
+        "threshold": "float64 () ba5b3ddfa15027b1a7e7204e7007acb77b0865fcfbd651f932f19c41cabd50d3",
+        "out_of_fold": "float64 (479,) 1c508a467963850095631b976a43731bc8b4fc665087fff684e5089e12824a72",
+        "weights": "float64 (1, 5376) 162fb8393d8cfc4ff642a99800bf78bc48913877656e0f7cb8ce87a001cb4a25",
+        "bias": "float64 (1,) 759732db540f0b1382bab652314c5a1a9ce20170225053465f93fe6c09a5646e",
+        "mean": "float64 (5376,) 63b7ec9d3ca8fc016eafc30d21b3cfd859047b9e469a26943b11bf426bc7578a",
+        "scale": "float64 (5376,) 1432650c47ffcf2eca3ef61ee492fa1214581c8af3c40e15845549edac262f62"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 0ccc547280a5d61797cf9b97602d4c5730ad9acbdc55ae8280d36f5094d38e03",
+        "threshold": "float64 () ba5b3ddfa15027b1a7e7204e7007acb77b0865fcfbd651f932f19c41cabd50d3",
+        "out_of_fold": "float64 (479,) 1c508a467963850095631b976a43731bc8b4fc665087fff684e5089e12824a72",
+        "weights": "float64 (1, 5376) 162fb8393d8cfc4ff642a99800bf78bc48913877656e0f7cb8ce87a001cb4a25",
+        "bias": "float64 (1,) 759732db540f0b1382bab652314c5a1a9ce20170225053465f93fe6c09a5646e",
+        "mean": "float64 (5376,) 63b7ec9d3ca8fc016eafc30d21b3cfd859047b9e469a26943b11bf426bc7578a",
+        "scale": "float64 (5376,) 1432650c47ffcf2eca3ef61ee492fa1214581c8af3c40e15845549edac262f62"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "gemma-3-27b-it/neutral",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 186a3137f311c9e9aaf7977c3f345592a7919cbe45684dc439a4f885d3311c53",
+        "threshold": "float64 () 1cf61d4a8eeb494d1cfcfc8933817438acea0b029734d15fb961b4c389cad881",
+        "out_of_fold": "float64 (479,) 4d6f0468da6569487aaf5b278e0941608eacb9d49025c92499ce90f904f59e7b",
+        "weights": "float64 (1, 5376) aa707a806bed6e826375b3ceb805f3833291184d19e2e56cb58257aba5e80e49",
+        "bias": "float64 (1,) 26dbad215dbf4a214fe0de2adf113ebb94bd617ded2f05c11ec8b5f7a3f92195",
+        "mean": "float64 (5376,) efc2c260c67c8d4f9ffc8c9599252d6d43ae306148ff54297df91d506b358279",
+        "scale": "float64 (5376,) bfb64e939ed6c802956eb81574ce2f23dff90c543251cab19505d0a0d15a0270"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 186a3137f311c9e9aaf7977c3f345592a7919cbe45684dc439a4f885d3311c53",
+        "threshold": "float64 () 1cf61d4a8eeb494d1cfcfc8933817438acea0b029734d15fb961b4c389cad881",
+        "out_of_fold": "float64 (479,) 4d6f0468da6569487aaf5b278e0941608eacb9d49025c92499ce90f904f59e7b",
+        "weights": "float64 (1, 5376) aa707a806bed6e826375b3ceb805f3833291184d19e2e56cb58257aba5e80e49",
+        "bias": "float64 (1,) 26dbad215dbf4a214fe0de2adf113ebb94bd617ded2f05c11ec8b5f7a3f92195",
+        "mean": "float64 (5376,) efc2c260c67c8d4f9ffc8c9599252d6d43ae306148ff54297df91d506b358279",
+        "scale": "float64 (5376,) bfb64e939ed6c802956eb81574ce2f23dff90c543251cab19505d0a0d15a0270"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "qwen2.5-coder-7b-instruct/primed",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 7fc85417a3aa1c2c830578a7845ff576e9bd7906f8e624c331ffbbe92a032ceb",
+        "threshold": "float64 () b433ef8ecfc4387f1a2b0378fa2b2955114fad35fc966e57b1dd31e5d6944c91",
+        "out_of_fold": "float64 (479,) f348288feab4f802d4e32b08357fe6d450f4873ec2737fd4f60ecd3dbb23b15b",
+        "weights": "float64 (1, 3584) e9f7db8af2d277d0bd3c168e4d6e1625478e63b15c4992930398f12fef40de0b",
+        "bias": "float64 (1,) 522d7d8d19ab54a90a82a98334f76a5a8dc1cfc7bad6983a52b5e1a0b8df9594",
+        "mean": "float64 (3584,) f2bbbe612d031d266b6addf580349dab0b31806abd81d4a7423349a2d5c48157",
+        "scale": "float64 (3584,) 5d38f7a2b700d91a315e2bc60c3e4d827de6d4c74a24c4dba21dc3e1fb0f5ece"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 7fc85417a3aa1c2c830578a7845ff576e9bd7906f8e624c331ffbbe92a032ceb",
+        "threshold": "float64 () b433ef8ecfc4387f1a2b0378fa2b2955114fad35fc966e57b1dd31e5d6944c91",
+        "out_of_fold": "float64 (479,) f348288feab4f802d4e32b08357fe6d450f4873ec2737fd4f60ecd3dbb23b15b",
+        "weights": "float64 (1, 3584) e9f7db8af2d277d0bd3c168e4d6e1625478e63b15c4992930398f12fef40de0b",
+        "bias": "float64 (1,) 522d7d8d19ab54a90a82a98334f76a5a8dc1cfc7bad6983a52b5e1a0b8df9594",
+        "mean": "float64 (3584,) f2bbbe612d031d266b6addf580349dab0b31806abd81d4a7423349a2d5c48157",
+        "scale": "float64 (3584,) 5d38f7a2b700d91a315e2bc60c3e4d827de6d4c74a24c4dba21dc3e1fb0f5ece"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "qwen2.5-coder-7b-instruct/neutral",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 85ea0a490ffda8abf4946250a8d465039643853629bfa856ac5122410e224023",
+        "threshold": "float64 () 8bcc1cd5be755934242b02320141c3360ccc55b778efb97fecc9fedd92004f35",
+        "out_of_fold": "float64 (479,) 6bde767b30870ce166fb886b73919d9a52bfb19725e062400f9d261a8ad5332a",
+        "weights": "float64 (1, 3584) bb5a0bf571cc71ad5c746d06c09da4693633a83eb74ae654540712cfcc1932e4",
+        "bias": "float64 (1,) 22e72c142e721b64699f8c04d42076ea88b3b7f21e2be30f71349887a5ca663b",
+        "mean": "float64 (3584,) a640c03fdaf16748834a4309b510c4ed72faa0a345c1c38ff2dc2277d2446aa7",
+        "scale": "float64 (3584,) 8ab82a59db767c018bcf645f447010526bb00fd1c516f51ce819e11707e31b77"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 85ea0a490ffda8abf4946250a8d465039643853629bfa856ac5122410e224023",
+        "threshold": "float64 () 8bcc1cd5be755934242b02320141c3360ccc55b778efb97fecc9fedd92004f35",
+        "out_of_fold": "float64 (479,) 6bde767b30870ce166fb886b73919d9a52bfb19725e062400f9d261a8ad5332a",
+        "weights": "float64 (1, 3584) bb5a0bf571cc71ad5c746d06c09da4693633a83eb74ae654540712cfcc1932e4",
+        "bias": "float64 (1,) 22e72c142e721b64699f8c04d42076ea88b3b7f21e2be30f71349887a5ca663b",
+        "mean": "float64 (3584,) a640c03fdaf16748834a4309b510c4ed72faa0a345c1c38ff2dc2277d2446aa7",
+        "scale": "float64 (3584,) 8ab82a59db767c018bcf645f447010526bb00fd1c516f51ce819e11707e31b77"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "qwen2.5-coder-32b-instruct/primed",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 179f0ce5b74c91e05aa6963603591d8c6343e168142bb31fd69f0e9717739a3d",
+        "threshold": "float64 () 50cb9c9f2bd4911c1c70d64006d1eac2e8c78b3020b22f80b48524a38dc70fca",
+        "out_of_fold": "float64 (479,) 204022c1ab3937d7e5a69e965b9ae7ea85bb24b9b064730bd2e3d0f16335745f",
+        "weights": "float64 (1, 5120) bd118b0c87403f6ee1b23dd643b9c38e90c7d28af7a0f5dfeec31ed984b0d562",
+        "bias": "float64 (1,) 73cfd8804d835e1343160893be5fcb3c484aac3bd9835c1906870f9d0844d702",
+        "mean": "float64 (5120,) 5d291aa7b0a6422a38513a9a4b6d7650b27dc06611ebea85064fe169b75c12aa",
+        "scale": "float64 (5120,) 6bbff9871b8e03367f8a4e08eb4d55453fde5ada2d137dbb4c3d30399dbab42a"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 179f0ce5b74c91e05aa6963603591d8c6343e168142bb31fd69f0e9717739a3d",
+        "threshold": "float64 () 50cb9c9f2bd4911c1c70d64006d1eac2e8c78b3020b22f80b48524a38dc70fca",
+        "out_of_fold": "float64 (479,) 204022c1ab3937d7e5a69e965b9ae7ea85bb24b9b064730bd2e3d0f16335745f",
+        "weights": "float64 (1, 5120) bd118b0c87403f6ee1b23dd643b9c38e90c7d28af7a0f5dfeec31ed984b0d562",
+        "bias": "float64 (1,) 73cfd8804d835e1343160893be5fcb3c484aac3bd9835c1906870f9d0844d702",
+        "mean": "float64 (5120,) 5d291aa7b0a6422a38513a9a4b6d7650b27dc06611ebea85064fe169b75c12aa",
+        "scale": "float64 (5120,) 6bbff9871b8e03367f8a4e08eb4d55453fde5ada2d137dbb4c3d30399dbab42a"
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "refit_gives_the_saved_probe",
+      "what": "a probe fitted again is the saved probe, bit for bit: its test scores, threshold, out-of-fold scores, weights and scaler",
+      "key": "qwen2.5-coder-32b-instruct/neutral",
+      "recomputed": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 4ebb4fc8efd6f61128cd3f3daa52df97d3ef75a9e2a4ae07117474ecceeb65a2",
+        "threshold": "float64 () 044bdf15d5fe1b22768459342c6768c5f928341bdfaa9aafe1d3a8e536d0b56b",
+        "out_of_fold": "float64 (479,) f2a7abf505e63050598034dddf467f52769860dc1525fdb7861b829c0a8b68b9",
+        "weights": "float64 (1, 5120) 1f605f931a8ba9d27e6e91f1c9ced21f67281dbbcd8f5c85494f749c5877753c",
+        "bias": "float64 (1,) ec6ba677e037b0550859a86e9b0ad499b92bc98f360fa7092e96914826a88880",
+        "mean": "float64 (5120,) d98252da1b21829111b40ad092198a86483b01d0d86e99c88c7f49ab932f1b39",
+        "scale": "float64 (5120,) 6b8d24161b3cf1f491fa07075dee30df207d1ac72fae616e600c33ab2ede7792"
+      },
+      "stored": {
+        "eids": "int64 (290,) 2e56d534f61eafacd83ccf0777e3f9710aec20c7381b574aba62db98e4d16a25",
+        "test_scores": "float64 (290,) 4ebb4fc8efd6f61128cd3f3daa52df97d3ef75a9e2a4ae07117474ecceeb65a2",
+        "threshold": "float64 () 044bdf15d5fe1b22768459342c6768c5f928341bdfaa9aafe1d3a8e536d0b56b",
+        "out_of_fold": "float64 (479,) f2a7abf505e63050598034dddf467f52769860dc1525fdb7861b829c0a8b68b9",
+        "weights": "float64 (1, 5120) 1f605f931a8ba9d27e6e91f1c9ced21f67281dbbcd8f5c85494f749c5877753c",
+        "bias": "float64 (1,) ec6ba677e037b0550859a86e9b0ad499b92bc98f360fa7092e96914826a88880",
+        "mean": "float64 (5120,) d98252da1b21829111b40ad092198a86483b01d0d86e99c88c7f49ab932f1b39",
+        "scale": "float64 (5120,) 6b8d24161b3cf1f491fa07075dee30df207d1ac72fae616e600c33ab2ede7792"
+      },
+      "passed": true,
+      "comparator": "equal"
+    }
+  ],
+  "outputs": {
+    "probe_selection.json": "789aea28243b00a57a832f90d98969cb0542169a7a27ffa1e494c8d8f07c6d3b"
+  }
+}

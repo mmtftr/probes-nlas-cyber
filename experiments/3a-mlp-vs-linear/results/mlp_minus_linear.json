@@ -1,0 +1,121 @@
+{
+  "key": [
+    "dataset",
+    "model"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 10000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "linear_auc": 0.767228875248497,
+      "mlp_auc": 0.7540879306814615,
+      "pairs": 145,
+      "delta": {
+        "value": -0.013140944567035517,
+        "ci95": [
+          -0.03742590177567155,
+          0.012197812633963741
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "linear_auc": 0.7759097345870813,
+      "mlp_auc": 0.7886794855275019,
+      "pairs": 145,
+      "delta": {
+        "value": 0.012769750940420543,
+        "ci95": [
+          -0.0075943408651358455,
+          0.03202139623735517
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "linear_auc": 0.797533649906263,
+      "mlp_auc": 0.7867613931295475,
+      "pairs": 145,
+      "delta": {
+        "value": -0.01077225677671545,
+        "ci95": [
+          -0.041643203451689176,
+          0.019641615756975966
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "linear_auc": 0.7859180672920032,
+      "mlp_auc": 0.7885990656437349,
+      "pairs": 145,
+      "delta": {
+        "value": 0.002680998351731745,
+        "ci95": [
+          -0.019301201281190696,
+          0.021053101768275472
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "linear_auc": 0.7751535169441683,
+      "mlp_auc": 0.7968512286602463,
+      "pairs": 145,
+      "delta": {
+        "value": 0.021697711716077928,
+        "ci95": [
+          -0.012957139175577514,
+          0.05560605064035688
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "linear_auc": 0.808098170731518,
+      "mlp_auc": 0.8144503252951601,
+      "pairs": 145,
+      "delta": {
+        "value": 0.006352154563642132,
+        "ci95": [
+          -0.01732393746006245,
+          0.02958901773856295
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "linear_auc": 0.8133217945740546,
+      "mlp_auc": 0.7983791953589146,
+      "pairs": 145,
+      "delta": {
+        "value": -0.014942599215140073,
+        "ci95": [
+          -0.047592769707475495,
+          0.011971356496636758
+        ],
+        "valid_draws": 10000
+      }
+    }
+  ]
+}

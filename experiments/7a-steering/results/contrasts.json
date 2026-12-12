@@ -1,0 +1,497 @@
+{
+  "key": [
+    "model",
+    "alpha"
+  ],
+  "description": "The memory direction only. memory_minus_negative: its mean shift on the 40 memory functions minus its mean shift on the 40 fixed functions, the two groups resampled independently. memory_minus_random: on the 40 memory functions, the shift under the memory direction minus the mean of the shifts under the two random directions, function by function. Nominal 95% intervals.",
+  "bootstrap": {
+    "strategy": "SharedFunctionIndices",
+    "seed": 42,
+    "draws": 10000,
+    "cluster": "function",
+    "order": "one generator for the stage, in the order of its loops",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "model": "qwen3.6-27b",
+      "alpha": -4.0,
+      "memory_minus_negative": {
+        "value": 0.01889282555845228,
+        "ci95": [
+          0.005207916073187859,
+          0.03238555659681426
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.04271796221546276,
+        "ci95": [
+          0.03039407129435842,
+          0.055818641960558364
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3.6-27b",
+      "alpha": -2.0,
+      "memory_minus_negative": {
+        "value": 0.011409548277134765,
+        "ci95": [
+          0.004075185802403656,
+          0.019138552872591526
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.019369803253829414,
+        "ci95": [
+          0.012687038699355042,
+          0.027235906605697628
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3.6-27b",
+      "alpha": -1.0,
+      "memory_minus_negative": {
+        "value": 0.006203946831627096,
+        "ci95": [
+          -0.0007848591268515342,
+          0.013420395618066785
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.010230017439075754,
+        "ci95": [
+          0.005270318140202001,
+          0.015754879884530355
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3.6-27b",
+      "alpha": 1.0,
+      "memory_minus_negative": {
+        "value": 0.003029234092555184,
+        "ci95": [
+          -0.003537191371660943,
+          0.00946709551790654
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.005662983838357583,
+        "ci95": [
+          -0.00968624798981463,
+          -0.0015967923900139503
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3.6-27b",
+      "alpha": 2.0,
+      "memory_minus_negative": {
+        "value": -0.013050291030123597,
+        "ci95": [
+          -0.020449228669239802,
+          -0.006019017868994623
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.01981706359325316,
+        "ci95": [
+          -0.02794219425213174,
+          -0.012338131003889618
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3.6-27b",
+      "alpha": 4.0,
+      "memory_minus_negative": {
+        "value": -0.015432468243905408,
+        "ci95": [
+          -0.025947347243787604,
+          -0.00509610000458943
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.027412174169298486,
+        "ci95": [
+          -0.03779124839588178,
+          -0.017580511225931184
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "alpha": -4.0,
+      "memory_minus_negative": {
+        "value": 0.0013656004756818886,
+        "ci95": [
+          -0.002354364718661582,
+          0.005806506331654582
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.001186862577397168,
+        "ci95": [
+          0.00022661793897341752,
+          0.002559724444819686
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "alpha": -2.0,
+      "memory_minus_negative": {
+        "value": 0.0031404464326352283,
+        "ci95": [
+          -0.0009066313106613423,
+          0.007767523748272012
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.0015314188451081344,
+        "ci95": [
+          -8.769269627031007e-05,
+          0.0041696020277801355
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "alpha": -1.0,
+      "memory_minus_negative": {
+        "value": 0.0001918378750706436,
+        "ci95": [
+          -0.002530564581592309,
+          0.0028419687725621105
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.0006470717266535362,
+        "ci95": [
+          0.00020621127939571805,
+          0.0012786343369973886
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "alpha": 1.0,
+      "memory_minus_negative": {
+        "value": -0.0002627903046368003,
+        "ci95": [
+          -0.0024444297654169236,
+          0.0021569485142220544
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.00041250581900041026,
+        "ci95": [
+          -0.0017685220600869654,
+          0.000844441540606112
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "alpha": 2.0,
+      "memory_minus_negative": {
+        "value": -0.000929956301877085,
+        "ci95": [
+          -0.004101486657383213,
+          0.0021308212238864963
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.0007082538628179378,
+        "ci95": [
+          -0.0016262344649423117,
+          -0.0001085119317923259
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "alpha": 4.0,
+      "memory_minus_negative": {
+        "value": -0.0004458635135124972,
+        "ci95": [
+          -0.004776290674258038,
+          0.004179947503230666
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.0017379486392982528,
+        "ci95": [
+          -0.003499535672837688,
+          -0.0004919434030398768
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "alpha": -4.0,
+      "memory_minus_negative": {
+        "value": 0.00041741516881305487,
+        "ci95": [
+          -0.00017797034969655034,
+          0.0013498242473498618
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.0016340466239497045,
+        "ci95": [
+          0.00028253261290757744,
+          0.0034420085657676687
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "alpha": -2.0,
+      "memory_minus_negative": {
+        "value": 0.0001707693593916969,
+        "ci95": [
+          3.637546299598387e-05,
+          0.00035109617190999754
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.00045486643767562513,
+        "ci95": [
+          7.55175552247369e-05,
+          0.0009724529987657132
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "alpha": -1.0,
+      "memory_minus_negative": {
+        "value": 0.00010044353013536218,
+        "ci95": [
+          -3.0826785288530128e-06,
+          0.00022776003238194354
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.00028181232480190314,
+        "ci95": [
+          4.432525070679385e-05,
+          0.0006319708641151025
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "alpha": 1.0,
+      "memory_minus_negative": {
+        "value": -0.00015438666467303046,
+        "ci95": [
+          -0.0004334008403207321,
+          4.038929295127916e-05
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.0002166871871983682,
+        "ci95": [
+          -0.0005192690465924115,
+          1.4516064913755516e-05
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "alpha": 2.0,
+      "memory_minus_negative": {
+        "value": -0.00039299653919317975,
+        "ci95": [
+          -0.0008958257985557177,
+          -1.9295543007923745e-05
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.0004818846940796342,
+        "ci95": [
+          -0.0010069329885791902,
+          -8.468528205123604e-05
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "alpha": 4.0,
+      "memory_minus_negative": {
+        "value": -0.0008051650861130955,
+        "ci95": [
+          -0.0017904351323471813,
+          -8.39627406201472e-05
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -8.117920851560726e-05,
+        "ci95": [
+          -0.0006435150170284768,
+          0.0004323678950823756
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "alpha": -4.0,
+      "memory_minus_negative": {
+        "value": -0.004506611550319834,
+        "ci95": [
+          -0.012779345341153799,
+          0.003314775870980741
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.004959740579757956,
+        "ci95": [
+          -0.00021765187109900358,
+          0.010024770550362086
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "alpha": -2.0,
+      "memory_minus_negative": {
+        "value": -0.008541487565073124,
+        "ci95": [
+          -0.015875449301955526,
+          -0.0013401762225355152
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.0021987282344059474,
+        "ci95": [
+          -0.0031157762590843653,
+          0.007327943335919803
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "alpha": -1.0,
+      "memory_minus_negative": {
+        "value": -0.002449465442712245,
+        "ci95": [
+          -0.009210141691962688,
+          0.004360291726747274
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": 0.0009298044776693028,
+        "ci95": [
+          -0.002496760029507344,
+          0.004381807887909031
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "alpha": 1.0,
+      "memory_minus_negative": {
+        "value": -0.003600752638337067,
+        "ci95": [
+          -0.00917810158237421,
+          0.0016588760814427738
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.00032656198247222305,
+        "ci95": [
+          -0.004271921922612248,
+          0.0036523127839901397
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "alpha": 2.0,
+      "memory_minus_negative": {
+        "value": -0.005489730972744502,
+        "ci95": [
+          -0.011671660215334436,
+          0.0009083507781628751
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -8.839823053317548e-05,
+        "ci95": [
+          -0.004757320825953344,
+          0.004802020785606181
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "alpha": 4.0,
+      "memory_minus_negative": {
+        "value": -0.002331888095961887,
+        "ci95": [
+          -0.008752130952478789,
+          0.003869669775719829
+        ],
+        "valid_draws": 10000
+      },
+      "memory_minus_random": {
+        "value": -0.004443019590799292,
+        "ci95": [
+          -0.010819430952857482,
+          0.0013892653225918434
+        ],
+        "valid_draws": 10000
+      }
+    }
+  ]
+}

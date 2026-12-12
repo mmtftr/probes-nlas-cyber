@@ -1,0 +1,163 @@
+{
+  "key": [
+    "model",
+    "language"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 20000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "draws_used": {
+    "ci95": 2000
+  },
+  "rows": [
+    {
+      "model": "gemma-3-1b-it",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.513267429760666,
+        "ci95": [
+          0.4755463059313215,
+          0.5515088449531738
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-1b-it",
+      "language": "Python",
+      "auc": {
+        "value": 0.4653795906517637,
+        "ci95": [
+          0.4306829728552765,
+          0.5000762084482508
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-4b-it",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5014308012486993,
+        "ci95": [
+          0.4772340010405827,
+          0.5287493496357961
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-4b-it",
+      "language": "Python",
+      "auc": {
+        "value": 0.5699666134417187,
+        "ci95": [
+          0.5305468863405429,
+          0.6125725794745246
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.48309053069719043,
+        "ci95": [
+          0.4476977107180021,
+          0.5124934963579604
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "language": "Python",
+      "auc": {
+        "value": 0.6456670053708812,
+        "ci95": [
+          0.597619393235593,
+          0.7008310349833067
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5046826222684704,
+        "ci95": [
+          0.48191987513007284,
+          0.5303069719042663
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "language": "Python",
+      "auc": {
+        "value": 0.6461024822180287,
+        "ci95": [
+          0.6048029467266657,
+          0.6922648425025403
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.4877731529656608,
+        "ci95": [
+          0.468522372528616,
+          0.5065101456815816
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "language": "Python",
+      "auc": {
+        "value": 0.691537233270431,
+        "ci95": [
+          0.6378284221222238,
+          0.751923356074902
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.5027315296566077,
+        "ci95": [
+          0.4888137356919875,
+          0.5187304890738814
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "language": "Python",
+      "auc": {
+        "value": 0.7661489330817245,
+        "ci95": [
+          0.7045942807374075,
+          0.8281318043257366
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

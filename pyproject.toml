@@ -1,0 +1,32 @@
+[project]
+name = "probes"
+version = "0.1.0"
+requires-python = "==3.11.*"
+# Core CPU analysis, dataset preparation, and text baseline dependencies.
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "scikit-learn==1.8.0",
+    "joblib==1.5.3",
+    "threadpoolctl==3.6.0",
+    "tokenizers==0.23.3",
+    # Tree-sitter parsers for live-code masking.
+    "tree-sitter==0.25.2",
+    "tree-sitter-c==0.24.2",
+    "tree-sitter-cpp==0.23.4",
+    "tree-sitter-python==0.25.0",
+]
+
+[dependency-groups]
+# Optional figure rendering: `uv sync --inexact --group figures`
+figures = [
+    "matplotlib==3.11.2",
+    "pillow==13.0.0",
+]
+# Optional GPU activation extraction, probe training, and dataset download: `uv sync --inexact --group train`
+train = [
+    "torch>=2.4",
+    "transformers>=4.46",
+    "datasets>=3.0",
+    "accelerate>=1.0",
+]

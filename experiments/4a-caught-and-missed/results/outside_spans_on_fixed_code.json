@@ -1,0 +1,50 @@
+{
+  "key": [
+    "dataset",
+    "model"
+  ],
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "spans": 220,
+      "in_injection_pairs": 205
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "spans": 220,
+      "in_injection_pairs": 193
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "spans": 269,
+      "in_injection_pairs": 213
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "spans": 304,
+      "in_injection_pairs": 223
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "spans": 231,
+      "in_injection_pairs": 170
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "spans": 241,
+      "in_injection_pairs": 192
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "spans": 244,
+      "in_injection_pairs": 159
+    }
+  ]
+}

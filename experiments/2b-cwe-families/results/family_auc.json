@@ -1,0 +1,1308 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head",
+    "slice"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8430252526536322,
+        "ci95": [
+          0.7718057868163161,
+          0.9088683527651331
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5321107586826737,
+        "ci95": [
+          0.4538357192676938,
+          0.6062589371331261
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5462379351428926,
+        "ci95": [
+          0.4717418869215172,
+          0.6164734005381239
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9458603133908196,
+        "ci95": [
+          0.9264563146215904,
+          0.9651327079410992
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.4946242231032003,
+        "ci95": [
+          0.44025247053866473,
+          0.5404806108824003
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8340795422183978,
+        "ci95": [
+          0.7523860105657554,
+          0.9165494710568746
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5109868291793802,
+        "ci95": [
+          0.4543451576255273,
+          0.5669402935160065
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5216480603910464,
+        "ci95": [
+          0.4673282279621981,
+          0.5773383653431748
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9638409407941235,
+        "ci95": [
+          0.939262373152088,
+          0.9809661347840162
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5123524254384708,
+        "ci95": [
+          0.46396775341645546,
+          0.5766898246365877
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8546182097473881,
+        "ci95": [
+          0.7981348398384087,
+          0.9128209843379584
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5491869713080284,
+        "ci95": [
+          0.47037168597880347,
+          0.6193038727939862
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5464727613452088,
+        "ci95": [
+          0.4739731460428597,
+          0.6128276040535899
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9481306543990329,
+        "ci95": [
+          0.9284293720790685,
+          0.9652463495889975
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.504743448019731,
+        "ci95": [
+          0.4251025347233958,
+          0.5766715997598526
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8576534630741466,
+        "ci95": [
+          0.7852488995131882,
+          0.9289555959036734
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5853912636729367,
+        "ci95": [
+          0.5228361035206037,
+          0.6482425670855007
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5863048416846067,
+        "ci95": [
+          0.5285054454055423,
+          0.6447034956909907
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9636944086093744,
+        "ci95": [
+          0.9333151647732616,
+          0.9808320619487401
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5708419585962454,
+        "ci95": [
+          0.5217680417569074,
+          0.6377631690390044
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8748821131623783,
+        "ci95": [
+          0.8300233068616746,
+          0.9204113868242091
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5745435979752648,
+        "ci95": [
+          0.5120225765512496,
+          0.6416214417410371
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5713216615050363,
+        "ci95": [
+          0.5136439993512172,
+          0.6319506620246363
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9437424056274584,
+        "ci95": [
+          0.9180100237761045,
+          0.9636882842469647
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5121995386289228,
+        "ci95": [
+          0.46572901434154823,
+          0.5805196077316193
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8504356978936689,
+        "ci95": [
+          0.7771142251819736,
+          0.9235524572970641
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.594636462501671,
+        "ci95": [
+          0.5437915596126597,
+          0.6426876677429262
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5993686131072606,
+        "ci95": [
+          0.5529059072628085,
+          0.6445523863159275
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9695957497149874,
+        "ci95": [
+          0.9423191097886637,
+          0.9837431995755576
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5747006758550384,
+        "ci95": [
+          0.5304348713235666,
+          0.6237203449065887
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.84931683848002,
+        "ci95": [
+          0.779520107440394,
+          0.911653760829073
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5892401399807713,
+        "ci95": [
+          0.5373343315599184,
+          0.6456357007440744
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5993250400897766,
+        "ci95": [
+          0.5480968819644227,
+          0.6540243320258591
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9379952702462887,
+        "ci95": [
+          0.9192304803049325,
+          0.9568036654642764
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5403968264848434,
+        "ci95": [
+          0.48760623899508454,
+          0.6230540775658997
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8586519198898199,
+        "ci95": [
+          0.7776624261381326,
+          0.9295005639655798
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5810648304977579,
+        "ci95": [
+          0.515780872354656,
+          0.6504573815532436
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5831876950492095,
+        "ci95": [
+          0.5228257766666004,
+          0.6465279213635313
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9607918868161973,
+        "ci95": [
+          0.9315498977903008,
+          0.9791264867919687
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5325259754907521,
+        "ci95": [
+          0.48052914085601584,
+          0.606953475292212
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8244368046025499,
+        "ci95": [
+          0.7441098311262072,
+          0.9011740419036046
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.6170410043890692,
+        "ci95": [
+          0.559791580774857,
+          0.6687712388782975
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.6286226066407705,
+        "ci95": [
+          0.5705810595760497,
+          0.6857819501718411
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9432254252081269,
+        "ci95": [
+          0.9249710714477555,
+          0.9617241657277458
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.6429710079001385,
+        "ci95": [
+          0.5486968795789205,
+          0.7279758351477041
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8738527953272365,
+        "ci95": [
+          0.8079449799510933,
+          0.932962278788683
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5587176452691704,
+        "ci95": [
+          0.4936349713192169,
+          0.625993311882379
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5716354999197597,
+        "ci95": [
+          0.5079714266002272,
+          0.6385983787985116
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9703754461947176,
+        "ci95": [
+          0.9425553626244619,
+          0.9853285969650316
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5222069415035812,
+        "ci95": [
+          0.4571892233300016,
+          0.6139055999783116
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8770593101202336,
+        "ci95": [
+          0.8060534570753465,
+          0.9375587382138206
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.6006643643926362,
+        "ci95": [
+          0.51597873311195,
+          0.6874824587558901
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5994988272970344,
+        "ci95": [
+          0.5203495487405323,
+          0.6781927469309317
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9656674265104839,
+        "ci95": [
+          0.9512108620770006,
+          0.9783246339776626
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5486489122348629,
+        "ci95": [
+          0.45386386125285527,
+          0.654327689685478
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8751271596291108,
+        "ci95": [
+          0.7995197142553695,
+          0.9407208167625698
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.624564091104578,
+        "ci95": [
+          0.5653302330848077,
+          0.6852989759297635
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.6296509083237469,
+        "ci95": [
+          0.5746050346920415,
+          0.6870743740315794
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9686594411296364,
+        "ci95": [
+          0.9471386861246265,
+          0.9830049899594385
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.6162547370208222,
+        "ci95": [
+          0.5500014917389323,
+          0.6968683214349469
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8836468224102163,
+        "ci95": [
+          0.8231721456350025,
+          0.9347407905932473
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5859203292294657,
+        "ci95": [
+          0.512119815478077,
+          0.6747650018063863
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.6006221053534393,
+        "ci95": [
+          0.5244671402028763,
+          0.693308785274105
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9569846669863937,
+        "ci95": [
+          0.9350438862608832,
+          0.9739529745787955
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.580028070574482,
+        "ci95": [
+          0.5061639864312992,
+          0.6582921706834352
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.8607239719090253,
+        "ci95": [
+          0.7707298436352497,
+          0.9355556200639135
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.6023977697255245,
+        "ci95": [
+          0.532236290919147,
+          0.6694435858032899
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.6092174663018457,
+        "ci95": [
+          0.5395144574792999,
+          0.6753973558367832
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "CWE-089",
+      "auc": {
+        "value": 0.9694527877837922,
+        "ci95": [
+          0.940858772199045,
+          0.9852733204298225
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.6330249085644818,
+        "ci95": [
+          0.5547987697198022,
+          0.7180356830207942
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 145
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.47853933986863856,
+        "ci95": [
+          0.4141082524681836,
+          0.8158326932958286
+        ],
+        "valid_draws": 1970
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5510843104914316,
+        "ci95": [
+          0.47683457930755874,
+          0.6293360061211626
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.580620612199674,
+        "ci95": [
+          0.533079527826079,
+          0.6234526149213973
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5458131995590323,
+        "ci95": [
+          0.44693067617643184,
+          0.710340626577391
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.30588425638348327,
+        "ci95": [
+          0.2886198371953718,
+          0.7600553620397935
+        ],
+        "valid_draws": 1970
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5534584069266222,
+        "ci95": [
+          0.5030454807016663,
+          0.6229868566961976
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5146956868815515,
+        "ci95": [
+          0.4578746493218148,
+          0.5934864799465733
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.6284699918178931,
+        "ci95": [
+          0.5457620499053203,
+          0.7940896099680781
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "injection",
+      "auc": {
+        "value": 0.5228351698614878,
+        "ci95": [
+          0.4580573876227946,
+          0.9270969303444526
+        ],
+        "valid_draws": 1970
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5698163500383764,
+        "ci95": [
+          0.5049698873393351,
+          0.6533105673837665
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5694118056288466,
+        "ci95": [
+          0.5310824407848528,
+          0.6202575196810549
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.5944082418248681,
+        "ci95": [
+          0.4226090727048771,
+          0.7605254648653953
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "injection",
+      "auc": {
+        "value": 0.45136670501314624,
+        "ci95": [
+          0.4288891421367701,
+          0.8262561678151594
+        ],
+        "valid_draws": 1970
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "memory",
+      "auc": {
+        "value": 0.5397087326816183,
+        "ci95": [
+          0.48935015047740815,
+          0.6118767192090648
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "memory_all",
+      "auc": {
+        "value": 0.5194571460746463,
+        "ci95": [
+          0.4690459852600532,
+          0.5910267710216065
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "slice": "CWE-416",
+      "auc": {
+        "value": 0.6144018607827602,
+        "ci95": [
+          0.5082225091240691,
+          0.7180062447251293
+        ],
+        "valid_draws": 2000
+      },
+      "pairs": 329
+    }
+  ]
+}

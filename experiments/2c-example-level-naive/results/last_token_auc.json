@@ -1,0 +1,108 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "auc": {
+        "value": 0.5037336504161712,
+        "ci95": [
+          0.49445778834720566,
+          0.5149120095124851
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "auc": {
+        "value": 0.5141498216409037,
+        "ci95": [
+          0.50130677764566,
+          0.5286575505350772
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "auc": {
+        "value": 0.5175267538644471,
+        "ci95": [
+          0.5043507728894174,
+          0.5318917954815695
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "auc": {
+        "value": 0.5164328180737218,
+        "ci95": [
+          0.5031141498216409,
+          0.5327491082045184
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "auc": {
+        "value": 0.513436385255648,
+        "ci95": [
+          0.49845422116527943,
+          0.5297502972651605
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "auc": {
+        "value": 0.5154340071343638,
+        "ci95": [
+          0.49973721759809747,
+          0.5348394768133174
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "auc": {
+        "value": 0.514244946492271,
+        "ci95": [
+          0.5007847800237812,
+          0.5288965517241379
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

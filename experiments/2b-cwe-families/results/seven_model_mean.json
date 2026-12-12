@@ -1,0 +1,68 @@
+{
+  "key": [
+    "dataset",
+    "slice"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "slice": "CWE-089",
+      "models": 7,
+      "auc": {
+        "value": 0.948800880338372,
+        "ci95": [
+          0.9313536131327799,
+          0.9636776769409654
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "slice": "CWE-416",
+      "models": 7,
+      "auc": {
+        "value": 0.5462302895637402,
+        "ci95": [
+          0.5161141841585336,
+          0.5906452460346892
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "slice": "Python",
+      "models": 7,
+      "auc": {
+        "value": 0.8546701015674715,
+        "ci95": [
+          0.7950038061998366,
+          0.9091086017365939
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "slice": "C/C++",
+      "models": 7,
+      "auc": {
+        "value": 0.5851984685190821,
+        "ci95": [
+          0.5370285719568129,
+          0.6349922227205541
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

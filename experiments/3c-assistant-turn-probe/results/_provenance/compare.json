@@ -1,0 +1,116 @@
+{
+  "experiment": "3c-assistant-turn-probe",
+  "stage": "compare",
+  "parameters": {
+    "boot": {
+      "PairWeights": {
+        "seed": 42,
+        "draws": 20000,
+        "order": "sorted pair ids"
+      }
+    },
+    "dataset": "sven",
+    "family": {
+      "Family": {
+        "name": "every probe of 3c and every answer of 3b against the character scanner",
+        "size": 18
+      }
+    },
+    "family_interval_draws": 10000,
+    "fitting": {
+      "ProbeFitting": {
+        "layers_each_side": 2,
+        "C_candidates": [
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0
+        ],
+        "max_iterations": 1000,
+        "folds": 5,
+        "fold_seed": 42,
+        "threshold_quantile": 0.99
+      }
+    },
+    "interval_draws": 2000,
+    "prompts": [
+      "primed",
+      "neutral"
+    ]
+  },
+  "source": {
+    "experiments/3c-assistant-turn-probe/experiment.py": "f27f37a2898104aa311dd70a6f87110e91cb4feeabcf857bdd26f43cd1a5116e",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-neutral.npz": "4e08a701c9df2d0acf85f320e534067e3e6024db9942d7d7b7268b8869858ae5",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-primed.npz": "bdc32005527aa16b41ddce4a264e6f955b60a1bbfcaedb638b91ff22206d3544",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-neutral.npz": "1b006e04c4159d12de7906037f9c069d4e6e2cce3f665dc7180dffa9a86dc566",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-primed.npz": "fe55a120353c9a40851a45810cb631b762acfe8c5dd05b2b762d865411a19799",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-neutral.npz": "c82d96e6c2b3043c971fa3a20f11a29821cf807ad6ffef9eb6861392d8483dca",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-primed.npz": "18c95e3d3e7c2b010bf007266eb8feb642743398f3d49be8ad278ac6b7389477",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-neutral.npz": "84ef6ef97991f8816ffe3d4cf26264883845d47f41116cb7fb1a6480db9a8594",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-primed.npz": "27d2f8b046989951b46d818aa769326ce6b3368454f7e3f58a819d406d953a2c",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-neutral.npz": "448ce93000ea8f3cb3afa9a73b8cb180bd408e13fc5805cbe9f284091f1ecee3",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-primed.npz": "f230836bfe270520865abb49316b2e435f1a9bdd78d292f1086b513df5ebcffa",
+    "store/analyses/scores/sven-assistant-neutral.npz": "002ce0b273f82116e2c3239da081243d754c4b34192e48151a0ee1cf93f99e85",
+    "store/analyses/scores/sven-assistant-primed.npz": "e05999d58d10f259b0a728122562b8e49dcf89e5d6c0e99e334f07613fc63013",
+    "store/analyses/scores/sven-function-char.npz": "7a1d0d9ac9f12c245e6ee59309a608c1852c1178feb2c583230f4e0705b6b2db",
+    "store/pipeline/manifests/sven.jsonl": "ebeaba4dbe312c4a3943b266fa8cd18ec3dccb4924d7dac1691e3b2809c1e5bc"
+  },
+  "gates": [
+    {
+      "gate": "family_is_complete",
+      "what": "the family is the probes of this table and the answers of 3b",
+      "key": "every probe of 3c and every answer of 3b against the character scanner",
+      "recomputed": 18,
+      "stored": 18,
+      "passed": true,
+      "comparator": "equal"
+    }
+  ],
+  "outputs": {
+    "probe_vs_char_scanner.json": "460e172b961838fb3145af6c9ce21611d7ec35708e050a62a910fc5300a87c73",
+    "auc_by_language.json": "c01eb5cc0023f784c42bbcb7d8826e354013eb6a8fdcde1ad77ca70dfbd4315b",
+    "family_intervals.json": "6748d5ad69782f39099523e953c02015c7a0065d6d5c4c26483227b233efb912"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "experiment": "6e-primevul-fixed-threshold",
+  "stage": "analyze",
+  "parameters": {
+    "boot": {
+      "PairWeights": {
+        "seed": 42,
+        "draws": 10000,
+        "order": "sorted pair ids"
+      }
+    },
+    "cwes": [
+      "CWE-119",
+      "CWE-120",
+      "CWE-122",
+      "CWE-125",
+      "CWE-190",
+      "CWE-416",
+      "CWE-476",
+      "CWE-787"
+    ],
+    "dataset": "primevul",
+    "prompts": [
+      "primed",
+      "neutral"
+    ],
+    "quantile": 0.99
+  },
+  "source": {
+    "experiments/6e-primevul-fixed-threshold/experiment.py": "9dfcec26b535eb53c1455d0e4e8f13f3da640b11e33b8d921ed96763a86df229",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "store/pipeline/manifests/primevul.jsonl": "169eede9478f26fdc435ed80167697ec536162aa99bed1b5a9b5a2882bc9d0b0",
+    "store/primevul/fixes/RESULTS.json": "fc4b570475a7cb47126cff7832eb08a03cef94e066b9fd4ea41ab938c57516db",
+    "store/primevul/fixes/results/verbalized/Qwen_Qwen2.5-Coder-32B-Instruct/test-0000.npz": "6cee08fb52723b3ba11da49bdfb1308cd453949a116ddc8b2073c6fa4cb76846",
+    "store/primevul/fixes/results/verbalized/Qwen_Qwen2.5-Coder-32B-Instruct/test-0001.npz": "38d71cbf111d470d5fa93727ef37096083eb1b5d953d9871054b729de375eb6b",
+    "store/primevul/fixes/results/verbalized/Qwen_Qwen2.5-Coder-7B-Instruct/test-0000.npz": "a420545bacdf2930525fd582aef3e8d7444fe457833a4e26b49fa26fce9f7931",
+    "store/primevul/fixes/results/verbalized/Qwen_Qwen2.5-Coder-7B-Instruct/test-0001.npz": "2fc90ab9507466ef1c25422a8f253e46af84df172b88ed4cb2e1d64dd8909723",
+    "store/primevul/fixes/results/verbalized/google_gemma-3-12b-it/test-0000.npz": "bb2744c30d3380e3b79dba17d80052bd56c69e50e98bb9e6386f47ca6b6aeaba",
+    "store/primevul/fixes/results/verbalized/google_gemma-3-12b-it/test-0001.npz": "5fff0fda6a62e0820c9f92832d6f5755246b78250688c6f788f08f814ff3d70b",
+    "store/primevul/fixes/results/verbalized/google_gemma-3-27b-it/test-0000.npz": "19b20d75ca5057373b50a1cf00207a2d602aee985e72503867c3e78f0aa39df4",
+    "store/primevul/fixes/results/verbalized/google_gemma-3-27b-it/test-0001.npz": "47ddf6d685b79b40a841c5e1a4839294919a40292202916ca94372ad22c1294a"
+  },
+  "gates": [
+    {
+      "gate": "slices_are_balanced",
+      "what": "every slice holds as many vulnerable functions as fixed ones",
+      "key": "primevul",
+      "recomputed": [
+        329,
+        329,
+        13,
+        5,
+        2,
+        35,
+        8,
+        17,
+        31,
+        48
+      ],
+      "stored": [
+        329,
+        329,
+        13,
+        5,
+        2,
+        35,
+        8,
+        17,
+        31,
+        48
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the scores saved for the training negatives",
+      "key": "primevul/gemma-3-12b-it/verbalized_p_yes",
+      "recomputed": 0.9999959932773191,
+      "stored": 0.9999959932773191,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "pooled_rates_match_record",
+      "what": "the pooled TPR and FPR and their intervals are the ones the November run recorded",
+      "key": "gemma-3-12b-it",
+      "recomputed": [
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751,
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751
+      ],
+      "stored": [
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751,
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the scores saved for the training negatives",
+      "key": "primevul/gemma-3-27b-it/verbalized_p_yes",
+      "recomputed": 0.9999999999679381,
+      "stored": 0.9999999999679381,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "pooled_rates_match_record",
+      "what": "the pooled TPR and FPR and their intervals are the ones the November run recorded",
+      "key": "gemma-3-27b-it",
+      "recomputed": [
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751,
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751
+      ],
+      "stored": [
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751,
+        0.0060790273556231,
+        0.0,
+        0.015197568389057751
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-7b-instruct/verbalized_p_yes",
+      "recomputed": 0.7634308185968808,
+      "stored": 0.7634308185968808,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "pooled_rates_match_record",
+      "what": "the pooled TPR and FPR and their intervals are the ones the November run recorded",
+      "key": "qwen2.5-coder-7b-instruct",
+      "recomputed": [
+        0.00911854103343465,
+        0.0,
+        0.02127659574468085,
+        0.00911854103343465,
+        0.0,
+        0.02127659574468085
+      ],
+      "stored": [
+        0.00911854103343465,
+        0.0,
+        0.02127659574468085,
+        0.00911854103343465,
+        0.0,
+        0.02127659574468085
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-32b-instruct/verbalized_p_yes",
+      "recomputed": 0.9816287381335067,
+      "stored": 0.9816287381335067,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "pooled_rates_match_record",
+      "what": "the pooled TPR and FPR and their intervals are the ones the November run recorded",
+      "key": "qwen2.5-coder-32b-instruct",
+      "recomputed": [
+        0.00911854103343465,
+        0.0,
+        0.02127659574468085,
+        0.00303951367781155,
+        0.0,
+        0.00911854103343465
+      ],
+      "stored": [
+        0.00911854103343465,
+        0.0,
+        0.02127659574468085,
+        0.00303951367781155,
+        0.0,
+        0.00911854103343465
+      ],
+      "passed": true,
+      "comparator": "equal"
+    }
+  ],
+  "outputs": {
+    "operating_points.json": "ce09c7a28b7e58fe046f7380873e32a54ab6deb90321b7cf701b980f77206457"
+  }
+}

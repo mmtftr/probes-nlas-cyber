@@ -1,0 +1,667 @@
+{
+  "key": [
+    "model",
+    "layer",
+    "source",
+    "target"
+  ],
+  "bootstrap": {
+    "strategy": "PairIndices",
+    "seed": 42,
+    "draws": 1000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "point": "mann-whitney",
+  "rows": [
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "sven",
+      "target": "sven",
+      "auc": {
+        "value": 0.7727944040390138,
+        "ci95": [
+          0.7098963637398461,
+          0.8319937361778029
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 84211,
+      "positive_tokens": 1587
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "sven",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5355963489097268,
+        "ci95": [
+          0.46486957163801934,
+          0.6042299357988505
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 54927,
+      "positive_tokens": 414
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "sven",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5386578116306274,
+        "ci95": [
+          0.47934669440389255,
+          0.5980297940543204
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 321919,
+      "positive_tokens": 3353
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "sven_cpp",
+      "target": "sven",
+      "auc": {
+        "value": 0.5327073997152991,
+        "ci95": [
+          0.4866932696568281,
+          0.5825320168579234
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 84211,
+      "positive_tokens": 1587
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "sven_cpp",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5722329141716939,
+        "ci95": [
+          0.47611037396984474,
+          0.6513774861635908
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 54927,
+      "positive_tokens": 414
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "sven_cpp",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5571951609447181,
+        "ci95": [
+          0.5226735137524199,
+          0.6021192537389498
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 321919,
+      "positive_tokens": 3353
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "primevul",
+      "target": "sven",
+      "auc": {
+        "value": 0.653061033208432,
+        "ci95": [
+          0.6021849546964245,
+          0.7148819062893524
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 145,
+      "tokens": 84211,
+      "positive_tokens": 1587
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "primevul",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.6474509780984742,
+        "ci95": [
+          0.5799895506133754,
+          0.7122064057823063
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 62,
+      "tokens": 54927,
+      "positive_tokens": 414
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 17,
+      "source": "primevul",
+      "target": "primevul",
+      "auc": {
+        "value": 0.6181006831015979,
+        "ci95": [
+          0.5746284737645112,
+          0.6650359520367334
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 329,
+      "tokens": 321919,
+      "positive_tokens": 3353
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "sven",
+      "target": "sven",
+      "auc": {
+        "value": 0.7859180672920031,
+        "ci95": [
+          0.728671985805654,
+          0.8405610509114627
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 145,
+      "tokens": 84211,
+      "positive_tokens": 1587
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "sven",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.6020593766978953,
+        "ci95": [
+          0.5488628099027132,
+          0.6601529006961485
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 62,
+      "tokens": 54927,
+      "positive_tokens": 414
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "sven",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5314675765775381,
+        "ci95": [
+          0.49057224474138866,
+          0.5808625472212983
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 329,
+      "tokens": 321919,
+      "positive_tokens": 3353
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "sven_cpp",
+      "target": "sven",
+      "auc": {
+        "value": 0.5498097270888518,
+        "ci95": [
+          0.5232342594257545,
+          0.5874224426192791
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 84211,
+      "positive_tokens": 1587
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "sven_cpp",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5682006135840841,
+        "ci95": [
+          0.5121467686720415,
+          0.6184842550724952
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 54927,
+      "positive_tokens": 414
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "sven_cpp",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5373835423717557,
+        "ci95": [
+          0.5055358025413382,
+          0.5762490945025123
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 321919,
+      "positive_tokens": 3353
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "primevul",
+      "target": "sven",
+      "auc": {
+        "value": 0.647878255781263,
+        "ci95": [
+          0.5922929895141225,
+          0.7139581408005137
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 84211,
+      "positive_tokens": 1587
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "primevul",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.6360788513771168,
+        "ci95": [
+          0.5757321870962181,
+          0.6971977183028787
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 54927,
+      "positive_tokens": 414
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "layer": 24,
+      "source": "primevul",
+      "target": "primevul",
+      "auc": {
+        "value": 0.6004525103088391,
+        "ci95": [
+          0.5515383578468532,
+          0.6576598358461048
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 321919,
+      "positive_tokens": 3353
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "sven",
+      "target": "sven",
+      "auc": {
+        "value": 0.8083087036875007,
+        "ci95": [
+          0.747327756372427,
+          0.8658992642245311
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 145,
+      "tokens": 73652,
+      "positive_tokens": 1428
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "sven",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5908458251895697,
+        "ci95": [
+          0.5120026488466511,
+          0.6670410059287488
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 62,
+      "tokens": 48410,
+      "positive_tokens": 365
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "sven",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5186830056134248,
+        "ci95": [
+          0.46758223544230004,
+          0.5834145961739979
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 329,
+      "tokens": 280480,
+      "positive_tokens": 3127
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "sven_cpp",
+      "target": "sven",
+      "auc": {
+        "value": 0.5206240705464729,
+        "ci95": [
+          0.4942936371609846,
+          0.5494672471791457
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 73652,
+      "positive_tokens": 1428
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "sven_cpp",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5815027578311999,
+        "ci95": [
+          0.5011435482161238,
+          0.6558967212842107
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 48410,
+      "positive_tokens": 365
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "sven_cpp",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5341858260537847,
+        "ci95": [
+          0.5029083775781447,
+          0.5737554278397391
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 280480,
+      "positive_tokens": 3127
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "primevul",
+      "target": "sven",
+      "auc": {
+        "value": 0.686714143455344,
+        "ci95": [
+          0.6350271546673965,
+          0.7454686865527399
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 73652,
+      "positive_tokens": 1428
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "primevul",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.689840774274118,
+        "ci95": [
+          0.6245770741915823,
+          0.7655083050697372
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 48410,
+      "positive_tokens": 365
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 13,
+      "source": "primevul",
+      "target": "primevul",
+      "auc": {
+        "value": 0.625989677870148,
+        "ci95": [
+          0.5871896124395443,
+          0.6773552114927341
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 280480,
+      "positive_tokens": 3127
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "sven",
+      "target": "sven",
+      "auc": {
+        "value": 0.8039605851201801,
+        "ci95": [
+          0.7443911845112253,
+          0.8595345529991057
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 73652,
+      "positive_tokens": 1428
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "sven",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5803187650846737,
+        "ci95": [
+          0.5136529489548066,
+          0.6482887962924442
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 48410,
+      "positive_tokens": 365
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "sven",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5205230218606738,
+        "ci95": [
+          0.47413550566622514,
+          0.5730522217663863
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 280480,
+      "positive_tokens": 3127
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "sven_cpp",
+      "target": "sven",
+      "auc": {
+        "value": 0.5028851552251383,
+        "ci95": [
+          0.47226339220312674,
+          0.5360876648345415
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 145,
+      "tokens": 73652,
+      "positive_tokens": 1428
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "sven_cpp",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.5736920723579635,
+        "ci95": [
+          0.5039285582746009,
+          0.6467292195327137
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 62,
+      "tokens": 48410,
+      "positive_tokens": 365
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "sven_cpp",
+      "target": "primevul",
+      "auc": {
+        "value": 0.5209238178727419,
+        "ci95": [
+          0.47357992485661243,
+          0.5724656146352656
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "refit",
+      "pairs": 329,
+      "tokens": 280480,
+      "positive_tokens": 3127
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "primevul",
+      "target": "sven",
+      "auc": {
+        "value": 0.689213341794405,
+        "ci95": [
+          0.6317222069098224,
+          0.7508893890368862
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 145,
+      "tokens": 73652,
+      "positive_tokens": 1428
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "primevul",
+      "target": "sven_cpp",
+      "auc": {
+        "value": 0.6719713966786275,
+        "ci95": [
+          0.6020802421297267,
+          0.7420775572569813
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 62,
+      "tokens": 48410,
+      "positive_tokens": 365
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "layer": 15,
+      "source": "primevul",
+      "target": "primevul",
+      "auc": {
+        "value": 0.6121748252387577,
+        "ci95": [
+          0.5712157260340055,
+          0.6661435792176775
+        ],
+        "valid_draws": 1000
+      },
+      "probe": "own head",
+      "pairs": 329,
+      "tokens": 280480,
+      "positive_tokens": 3127
+    }
+  ]
+}

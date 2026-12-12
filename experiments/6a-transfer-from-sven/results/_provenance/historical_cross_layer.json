@@ -1,0 +1,176 @@
+{
+  "experiment": "6a-transfer-from-sven",
+  "stage": "historical_cross_layer",
+  "parameters": {
+    "boot": {
+      "PairIndices": {
+        "seed": 42,
+        "draws": 1000
+      }
+    },
+    "chance": 0.5,
+    "head_layers": {
+      "gemma-3-12b-it": {
+        "sven": 24,
+        "primevul": 17
+      },
+      "qwen2.5-coder-7b-instruct": {
+        "sven": 13,
+        "primevul": 15
+      }
+    },
+    "historical_layers": {
+      "gemma-3-12b-it": {
+        "sven": 15,
+        "primevul": 17
+      },
+      "qwen2.5-coder-7b-instruct": {
+        "sven": 13,
+        "primevul": 15
+      }
+    },
+    "later_boot": {
+      "PairIndices": {
+        "seed": 42,
+        "draws": 10000
+      }
+    },
+    "maximum_auc_drift": 0.005,
+    "minimum_correlation": 0.99,
+    "populations": {
+      "sven": [
+        "sven",
+        null
+      ],
+      "sven_cpp": [
+        "sven",
+        "C/C++"
+      ],
+      "primevul": [
+        "primevul",
+        null
+      ]
+    }
+  },
+  "source": {
+    "experiments/6a-transfer-from-sven/experiment.py": "faa37fab3524df5f36a2e0afbde9bbe6df5150eb941bdaa0da24218dfa608506",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "store/analyses/scores/primevul-gemma-metadata.npz": "2fc0b31311d7f8b396c393df5441f2eb4c4b16282b317d27439117014d59c5fc",
+    "store/analyses/scores/primevul-qwen-metadata.npz": "a616a9e4d035dae959d9034159d5cf5c4d0b7b7669c6ba2ff69781933804d21c",
+    "store/analyses/scores/sven-gemma-metadata.npz": "452ce2c2f46cea49964827d6ec82f2fe7db1c3aea5e248e9cc1cb06a7bc8c9b8",
+    "store/analyses/scores/sven-qwen-metadata.npz": "cc34b30622644ffd3abdeae17cda43c6945a4e6a12b9a3d06bc27ea00c05009b",
+    "store/heads/qwen7/results/linear-scores.npz": "d2f3378cd608c2fdbd973ce0ad2e639311f4fe5aeb345a52f6c2d3320fa7c504",
+    "store/heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/linear-scores.npz": "be265bbf0d125e69f1aa9daeebf3e01af390995921b4e50df9fb24c7d8842e96",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-primevul-to-primevul.npz": "fcc0e96014f5d1a10b65782753875f19960451e28d7ce71d045d2fb81a73fa77",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-primevul-to-sven.npz": "7ec9ea41f9c2abeeac9429104b66385d86224bacbd1956046e2c5e162d8c12dc",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-primevul-to-sven_cpp.npz": "38ed36daae8614118c64f5261fb1b11e7b9711d9f7992aaf4383f1240c86c33d",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-sven-to-primevul.npz": "b837c2ba7ea85a0e20ac10681ca082e94b6c1c294ea55ee9861f925a5e10abc8",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-sven-to-sven.npz": "9f8b680b3ed2eef0127f1fc4289bcb4bb833f07998bbb12286908e04e687eefe",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-sven-to-sven_cpp.npz": "494cd274f6a555477e64caa21ab6f23ed8998a1110144a1cdb0e520ffefb3c49",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-sven_cpp-to-primevul.npz": "e0b973fc5ca836b89a1dd2cf02a637c5f79d8811f155e62af7d0f8469984fe65",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-sven_cpp-to-sven.npz": "e5ac6fbfcdcdb093bbd48f053b723896ec5b867c7737f058862faf23fac88a50",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-full-sven_cpp-to-sven_cpp.npz": "cd441bb7945198e9f1158aff589cf9282249edb6ec58a1fe0f5bfce4b5c3dea1",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-transfer-full.json": "c99f8b7a60be3a684124600ccaafdaac56f6e72acee596028f12c5a23d3672f6",
+    "store/heads/stage3-google_gemma-3-12b-it/results/linear-scores.npz": "8ddaaea3b9dc36c91cd18ff33af31fc37b6cedaa327bc9e6beb70a2c921fcf5f",
+    "store/pipeline/manifests/primevul.jsonl": "169eede9478f26fdc435ed80167697ec536162aa99bed1b5a9b5a2882bc9d0b0",
+    "store/pipeline/manifests/sven.jsonl": "ebeaba4dbe312c4a3943b266fa8cd18ec3dccb4924d7dac1691e3b2809c1e5bc",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-primevul-to-primevul.npz": "6dfedf4f975c44dc9f088de30e2ddb6aca4c676b11a00e903fe844ba8a19f170",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-primevul-to-sven.npz": "35c3783df33d27e89aeabcc8e9932b25c8d70d3227165e23342d6fe9d7527f18",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-primevul-to-sven_cpp.npz": "e3b28e0cd20008fcc67a644d2549779f8665507cd167cbd53239f990f1bb822e",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-sven-to-primevul.npz": "7a3584476212b96be763df9e1f5fcaddaafee1aedc7fcb993344808119b6d3e4",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-sven-to-sven.npz": "cc59fd8a08a5904ed6554cea3db12007921458475a0731a722da8315a14da6ad",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-sven-to-sven_cpp.npz": "755a7ad1293cbcfa67f4df6bf76341c53ef4a2ce364f048398d4c16d28a91f07",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-sven_cpp-to-primevul.npz": "7e0d7fe76ddb5998e55bdbb487f02591e5c0de2ac7e7fcf28bdb4a4b47a65a4b",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-sven_cpp-to-sven.npz": "1bfcef75ac9e781bf24d7a66a3f31f4555e777c6414dcaf38dca2a87220ecaa3",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/full-sven_cpp-to-sven_cpp.npz": "cd3fc191e0495542b09ccf565da0c8f6362990e7f639c60c2ce6a9a9e0d299e3",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/transfer-full.json": "c896af5a1badd00890033c0ce5491fcffd252e6dd212a9f486683d5bc2d65a81"
+  },
+  "gates": [
+    {
+      "gate": "historical_diagonal_agrees",
+      "what": "the historical diagonal agrees with the saved head at that layer",
+      "key": "primevul/gemma-3-12b-it/linear",
+      "recomputed": true,
+      "stored": true,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "cell_aucs_match_run",
+      "what": "every transfer cell has the AUC the run recorded, to less than 1e-12",
+      "key": "gemma-3-12b-it",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "historical_diagonal_agrees",
+      "what": "the historical diagonal agrees with the saved head at that layer",
+      "key": "sven/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": true,
+      "stored": true,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "historical_diagonal_agrees",
+      "what": "the historical diagonal agrees with the saved head at that layer",
+      "key": "primevul/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": true,
+      "stored": true,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "cell_aucs_match_run",
+      "what": "every transfer cell has the AUC the run recorded, to less than 1e-12",
+      "key": "qwen2.5-coder-7b-instruct",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    }
+  ],
+  "outputs": {
+    "historical_cross_layer.json": "6dd59ececd7536f48182491a80ba20e79ac6b56d01eefbfcd0ee135b08f97bc9",
+    "historical_cross_layer_minus_chance.json": "3233573a68febbde244ba18677579c44a5659cb44b307e00343bce9934864536"
+  }
+}

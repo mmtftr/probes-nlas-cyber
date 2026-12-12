@@ -1,0 +1,186 @@
+{
+  "key": [
+    "dataset",
+    "tokenizer",
+    "scanner",
+    "language"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.4942767950052029,
+        "ci95": [
+          0.4778876170655567,
+          0.5111862643080125
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "char48",
+      "language": "Python",
+      "auc": {
+        "value": 0.8093337204238642,
+        "ci95": [
+          0.7500308462766729,
+          0.8665336042967048
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.47112382934443287,
+        "ci95": [
+          0.43652445369406867,
+          0.49336953694068675
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "causal_char",
+      "language": "Python",
+      "auc": {
+        "value": 0.7631731746262157,
+        "ci95": [
+          0.7045906517636813,
+          0.8238822760923209
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.4867325702393341,
+        "ci95": [
+          0.46045785639958375,
+          0.5
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "qwen",
+      "scanner": "unigram",
+      "language": "Python",
+      "auc": {
+        "value": 0.6697633909130498,
+        "ci95": [
+          0.6074012919146465,
+          0.7265949339526782
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.49245577523413114,
+        "ci95": [
+          0.4763267429760666,
+          0.5081978407908428
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "char48",
+      "language": "Python",
+      "auc": {
+        "value": 0.8022935113949775,
+        "ci95": [
+          0.7419055741036436,
+          0.8576734649441138
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.47177419354838707,
+        "ci95": [
+          0.43795525494276794,
+          0.496491285119667
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "causal_char",
+      "language": "Python",
+      "auc": {
+        "value": 0.7648425025402816,
+        "ci95": [
+          0.7080091450137901,
+          0.8296577877776165
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "language": "C/C++",
+      "auc": {
+        "value": 0.4920655567117586,
+        "ci95": [
+          0.4787981269510926,
+          0.5
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "tokenizer": "gemma",
+      "scanner": "unigram",
+      "language": "Python",
+      "auc": {
+        "value": 0.6626506024096385,
+        "ci95": [
+          0.6060331688198577,
+          0.7185494992016257
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

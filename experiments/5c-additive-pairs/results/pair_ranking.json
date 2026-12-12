@@ -1,0 +1,882 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head",
+    "subset"
+  ],
+  "bootstrap": {
+    "strategy": "PairIndices",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 6,
+      "pair_ranking": {
+        "value": 0.6482758620689655,
+        "ci95": [
+          0.5758620689655173,
+          0.7241379310344828
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.7268041237113402,
+        "ci95": [
+          0.6391752577319587,
+          0.8092783505154639
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.4895833333333333,
+        "ci95": [
+          0.3541666666666667,
+          0.625
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.6689655172413793,
+        "ci95": [
+          0.5896551724137931,
+          0.7448275862068966
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.7938144329896907,
+        "ci95": [
+          0.711340206185567,
+          0.8711340206185567
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-1b-it",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.4166666666666667,
+        "ci95": [
+          0.2708333333333333,
+          0.5625
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.6689655172413793,
+        "ci95": [
+          0.593103448275862,
+          0.7448275862068966
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.7783505154639175,
+        "ci95": [
+          0.6957474226804123,
+          0.8608247422680413
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.4479166666666667,
+        "ci95": [
+          0.31223958333333335,
+          0.5833333333333334
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.6517241379310345,
+        "ci95": [
+          0.5724137931034483,
+          0.7275862068965517
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.7422680412371134,
+        "ci95": [
+          0.654639175257732,
+          0.8247422680412371
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-4b-it",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.46875,
+        "ci95": [
+          0.3229166666666667,
+          0.6041666666666666
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.6586206896551724,
+        "ci95": [
+          0.5862068965517241,
+          0.7379310344827587
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.7680412371134021,
+        "ci95": [
+          0.6804123711340206,
+          0.8505154639175257
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.4375,
+        "ci95": [
+          0.2916666666666667,
+          0.5630208333333305
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.7137931034482758,
+        "ci95": [
+          0.6413793103448275,
+          0.7862068965517242
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.7989690721649485,
+        "ci95": [
+          0.7164948453608248,
+          0.8762886597938144
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-pt",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.5416666666666666,
+        "ci95": [
+          0.3958333333333333,
+          0.6875
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.6793103448275862,
+        "ci95": [
+          0.603448275862069,
+          0.7517241379310344
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.7989690721649485,
+        "ci95": [
+          0.7216494845360825,
+          0.8762886597938144
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.4375,
+        "ci95": [
+          0.3125,
+          0.5833333333333334
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.7137931034482758,
+        "ci95": [
+          0.6379310344827587,
+          0.7862068965517242
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.8505154639175257,
+        "ci95": [
+          0.7783505154639175,
+          0.9175257731958762
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.4375,
+        "ci95": [
+          0.3125,
+          0.5833333333333334
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.6931034482758621,
+        "ci95": [
+          0.6172413793103448,
+          0.7656034482758616
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.8092783505154639,
+        "ci95": [
+          0.7268041237113402,
+          0.8865979381443299
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.4583333333333333,
+        "ci95": [
+          0.3125,
+          0.6041666666666666
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.6586206896551724,
+        "ci95": [
+          0.5793103448275863,
+          0.7310344827586207
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.8092783505154639,
+        "ci95": [
+          0.7268041237113402,
+          0.8814432989690721
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "gemma-3-27b-it",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.3541666666666667,
+        "ci95": [
+          0.21875,
+          0.4791666666666667
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.6862068965517242,
+        "ci95": [
+          0.6103448275862069,
+          0.7586206896551724
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.7938144329896907,
+        "ci95": [
+          0.711340206185567,
+          0.8711340206185567
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.46875,
+        "ci95": [
+          0.3333333333333333,
+          0.6041666666666666
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 4,
+      "pair_ranking": {
+        "value": 0.6551724137931034,
+        "ci95": [
+          0.5793103448275863,
+          0.7275862068965517
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.7938144329896907,
+        "ci95": [
+          0.7112113402061856,
+          0.8711340206185567
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.375,
+        "ci95": [
+          0.23958333333333334,
+          0.5104166666666666
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.6241379310344828,
+        "ci95": [
+          0.5481896551724138,
+          0.7
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.7628865979381443,
+        "ci95": [
+          0.6752577319587629,
+          0.845360824742268
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.34375,
+        "ci95": [
+          0.20833333333333334,
+          0.4895833333333333
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 145,
+      "ties": 3,
+      "pair_ranking": {
+        "value": 0.6862068965517242,
+        "ci95": [
+          0.6102586206896552,
+          0.7586206896551724
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 97,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.865979381443299,
+        "ci95": [
+          0.7938144329896907,
+          0.9278350515463918
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 48,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.3229166666666667,
+        "ci95": [
+          0.19791666666666666,
+          0.4479166666666667
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 329,
+      "ties": 6,
+      "pair_ranking": {
+        "value": 0.5319148936170213,
+        "ci95": [
+          0.47720364741641336,
+          0.5851443768996959
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 149,
+      "ties": 6,
+      "pair_ranking": {
+        "value": 0.5302013422818792,
+        "ci95": [
+          0.44966442953020136,
+          0.6073825503355704
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 180,
+      "ties": 0,
+      "pair_ranking": {
+        "value": 0.5333333333333333,
+        "ci95": [
+          0.46111111111111114,
+          0.6055555555555555
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 329,
+      "ties": 6,
+      "pair_ranking": {
+        "value": 0.547112462006079,
+        "ci95": [
+          0.4939209726443769,
+          0.601823708206687
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 149,
+      "ties": 5,
+      "pair_ranking": {
+        "value": 0.587248322147651,
+        "ci95": [
+          0.5067114093959731,
+          0.6677852348993288
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 180,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.5138888888888888,
+        "ci95": [
+          0.4388888888888889,
+          0.5805555555555556
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "subset": "all",
+      "pairs": 329,
+      "ties": 11,
+      "pair_ranking": {
+        "value": 0.4756838905775076,
+        "ci95": [
+          0.42401215805471126,
+          0.5289133738601822
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "subset": "subtractive",
+      "pairs": 149,
+      "ties": 9,
+      "pair_ranking": {
+        "value": 0.45302013422818793,
+        "ci95": [
+          0.3724832214765101,
+          0.5302013422818792
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "linear",
+      "subset": "additive",
+      "pairs": 180,
+      "ties": 2,
+      "pair_ranking": {
+        "value": 0.49444444444444446,
+        "ci95": [
+          0.4222222222222222,
+          0.5722222222222222
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "subset": "all",
+      "pairs": 329,
+      "ties": 10,
+      "pair_ranking": {
+        "value": 0.513677811550152,
+        "ci95": [
+          0.4574468085106383,
+          0.5668693009118541
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "subset": "subtractive",
+      "pairs": 149,
+      "ties": 9,
+      "pair_ranking": {
+        "value": 0.5671140939597316,
+        "ci95": [
+          0.4899328859060403,
+          0.6409395973154363
+        ],
+        "valid_draws": 2000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "mlp",
+      "subset": "additive",
+      "pairs": 180,
+      "ties": 1,
+      "pair_ranking": {
+        "value": 0.46944444444444444,
+        "ci95": [
+          0.3972222222222222,
+          0.5388888888888889
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

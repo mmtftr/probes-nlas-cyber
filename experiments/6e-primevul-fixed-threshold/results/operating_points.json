@@ -1,0 +1,1138 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head",
+    "slice"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 10000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "pooled",
+      "threshold": 0.9999959932773191,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "C/C++",
+      "threshold": 0.9999959932773191,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-119",
+      "threshold": 0.9999959932773191,
+      "pairs": 13,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-120",
+      "threshold": 0.9999959932773191,
+      "pairs": 5,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-122",
+      "threshold": 0.9999959932773191,
+      "pairs": 2,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-125",
+      "threshold": 0.9999959932773191,
+      "pairs": 35,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 35
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 35
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-190",
+      "threshold": 0.9999959932773191,
+      "pairs": 8,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-416",
+      "threshold": 0.9999959932773191,
+      "pairs": 17,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-476",
+      "threshold": 0.9999959932773191,
+      "pairs": 31,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-787",
+      "threshold": 0.9999959932773191,
+      "pairs": 48,
+      "tpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      },
+      "fpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "pooled",
+      "threshold": 0.9999999999679381,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "C/C++",
+      "threshold": 0.9999999999679381,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-119",
+      "threshold": 0.9999999999679381,
+      "pairs": 13,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-120",
+      "threshold": 0.9999999999679381,
+      "pairs": 5,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-122",
+      "threshold": 0.9999999999679381,
+      "pairs": 2,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-125",
+      "threshold": 0.9999999999679381,
+      "pairs": 35,
+      "tpr": {
+        "value": 0.02857142857142857,
+        "ci95": [
+          0.0,
+          0.08571428571428572
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 35
+      },
+      "fpr": {
+        "value": 0.02857142857142857,
+        "ci95": [
+          0.0,
+          0.08571428571428572
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 35
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-190",
+      "threshold": 0.9999999999679381,
+      "pairs": 8,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-416",
+      "threshold": 0.9999999999679381,
+      "pairs": 17,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-476",
+      "threshold": 0.9999999999679381,
+      "pairs": 31,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-787",
+      "threshold": 0.9999999999679381,
+      "pairs": 48,
+      "tpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      },
+      "fpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "pooled",
+      "threshold": 0.7634308185968808,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "C/C++",
+      "threshold": 0.7634308185968808,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-119",
+      "threshold": 0.7634308185968808,
+      "pairs": 13,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-120",
+      "threshold": 0.7634308185968808,
+      "pairs": 5,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-122",
+      "threshold": 0.7634308185968808,
+      "pairs": 2,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-125",
+      "threshold": 0.7634308185968808,
+      "pairs": 35,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 35
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 35
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-190",
+      "threshold": 0.7634308185968808,
+      "pairs": 8,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-416",
+      "threshold": 0.7634308185968808,
+      "pairs": 17,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-476",
+      "threshold": 0.7634308185968808,
+      "pairs": 31,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-787",
+      "threshold": 0.7634308185968808,
+      "pairs": 48,
+      "tpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      },
+      "fpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "pooled",
+      "threshold": 0.9816287381335067,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "C/C++",
+      "threshold": 0.9816287381335067,
+      "pairs": 329,
+      "tpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-119",
+      "threshold": 0.9816287381335067,
+      "pairs": 13,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 13
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-120",
+      "threshold": 0.9816287381335067,
+      "pairs": 5,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 5
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-122",
+      "threshold": 0.9816287381335067,
+      "pairs": 2,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 2
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-125",
+      "threshold": 0.9816287381335067,
+      "pairs": 35,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 35
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 35
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-190",
+      "threshold": 0.9816287381335067,
+      "pairs": 8,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 8
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-416",
+      "threshold": 0.9816287381335067,
+      "pairs": 17,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 17
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-476",
+      "threshold": 0.9816287381335067,
+      "pairs": 31,
+      "tpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 31
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "verbalized_p_yes",
+      "slice": "CWE-787",
+      "threshold": 0.9816287381335067,
+      "pairs": 48,
+      "tpr": {
+        "value": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 48
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 48
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "key": [
+    "model",
+    "prompt"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 20000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "family": {
+    "name": "every PrimeVul probe against the character scanner",
+    "size": 8,
+    "correction": "Bonferroni"
+  },
+  "draws_used": {
+    "ci95": 10000,
+    "ci_family": 10000
+  },
+  "rows": [
+    {
+      "model": "gemma-3-12b-it",
+      "prompt": "primed",
+      "delta": {
+        "value": 0.011806986262137276,
+        "ci95": [
+          -0.008269971637364853,
+          0.03109773560850318
+        ],
+        "ci_family": [
+          -0.01598296856089646,
+          0.03963903465415126
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "prompt": "neutral",
+      "delta": {
+        "value": -0.004933435574320355,
+        "ci95": [
+          -0.02425143891870918,
+          0.013313809000286387
+        ],
+        "ci_family": [
+          -0.03181834979351633,
+          0.020618948688574456
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "prompt": "primed",
+      "delta": {
+        "value": 0.039393575447381424,
+        "ci95": [
+          0.020870095435186253,
+          0.0577424450993616
+        ],
+        "ci_family": [
+          0.014146643831819737,
+          0.06556904846592328
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "prompt": "neutral",
+      "delta": {
+        "value": 0.008397926848421555,
+        "ci95": [
+          -0.013396956790864894,
+          0.029231991574357238
+        ],
+        "ci_family": [
+          -0.020292853447399766,
+          0.037968543574061535
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "prompt": "primed",
+      "delta": {
+        "value": 0.01097550835635297,
+        "ci95": [
+          -0.009248574939255952,
+          0.029923965964837707
+        ],
+        "ci_family": [
+          -0.01627620887648862,
+          0.03736142034903581
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "prompt": "neutral",
+      "delta": {
+        "value": 0.004342162396873572,
+        "ci95": [
+          -0.01572486396097599,
+          0.02343913119797495
+        ],
+        "ci_family": [
+          -0.023567779307286485,
+          0.0305245932687244
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "prompt": "primed",
+      "delta": {
+        "value": 0.040825565174009815,
+        "ci95": [
+          0.020600327047976305,
+          0.06092030746205227
+        ],
+        "ci_family": [
+          0.012843879629715189,
+          0.06816282647056106
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "prompt": "neutral",
+      "delta": {
+        "value": 0.030034829685609,
+        "ci95": [
+          0.01120624347520803,
+          0.04833681322234641
+        ],
+        "ci_family": [
+          0.0033411842555039154,
+          0.055690542400753884
+        ],
+        "valid_draws": 10000
+      }
+    }
+  ]
+}

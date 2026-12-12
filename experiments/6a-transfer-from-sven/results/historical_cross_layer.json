@@ -1,0 +1,306 @@
+{
+  "key": [
+    "model",
+    "source",
+    "target"
+  ],
+  "bootstrap": {
+    "strategy": "PairIndices",
+    "seed": 42,
+    "draws": 1000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "point": "mann-whitney",
+  "rows": [
+    {
+      "model": "gemma-3-12b-it",
+      "source": "sven",
+      "target": "sven",
+      "source_layer": 15,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.7665717696785511,
+        "ci95": [
+          0.7077192102643668,
+          0.824559818102284
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 145
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "sven",
+      "target": "sven_cpp",
+      "source_layer": 15,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.5312432676830798,
+        "ci95": [
+          0.463773251642606,
+          0.5853961335102762
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 62
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "sven",
+      "target": "primevul",
+      "source_layer": 15,
+      "target_layer": 17,
+      "auc": {
+        "value": 0.5157168578767866,
+        "ci95": [
+          0.4767372614427948,
+          0.5616411052966207
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 329
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "sven_cpp",
+      "target": "sven",
+      "source_layer": 15,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.5024975731422084,
+        "ci95": [
+          0.4674514026547233,
+          0.5402250862025381
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 145
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "sven_cpp",
+      "target": "sven_cpp",
+      "source_layer": 15,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.5481596332426489,
+        "ci95": [
+          0.47787221226548515,
+          0.6060173484524781
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 62
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "sven_cpp",
+      "target": "primevul",
+      "source_layer": 15,
+      "target_layer": 17,
+      "auc": {
+        "value": 0.5218976769442277,
+        "ci95": [
+          0.4915458059159893,
+          0.5636024766046508
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 329
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "primevul",
+      "target": "sven",
+      "source_layer": 17,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.6093181264785972,
+        "ci95": [
+          0.5643429356606853,
+          0.6633566671396399
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 145
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "primevul",
+      "target": "sven_cpp",
+      "source_layer": 17,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.5879820493999083,
+        "ci95": [
+          0.536965658146024,
+          0.6542907873041256
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 62
+    },
+    {
+      "model": "gemma-3-12b-it",
+      "source": "primevul",
+      "target": "primevul",
+      "source_layer": 17,
+      "target_layer": 17,
+      "auc": {
+        "value": 0.6181006831015979,
+        "ci95": [
+          0.5746284737645112,
+          0.6650359520367334
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 329
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "sven",
+      "target": "sven",
+      "source_layer": 13,
+      "target_layer": 13,
+      "auc": {
+        "value": 0.8080981561875968,
+        "ci95": [
+          0.7473001419667555,
+          0.8657260742369287
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 145
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "sven",
+      "target": "sven_cpp",
+      "source_layer": 13,
+      "target_layer": 13,
+      "auc": {
+        "value": 0.5905196184513092,
+        "ci95": [
+          0.5120598647079325,
+          0.666291339848864
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 62
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "sven",
+      "target": "primevul",
+      "source_layer": 13,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.51229555067717,
+        "ci95": [
+          0.4534558972564213,
+          0.5761321020524841
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 329
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "sven_cpp",
+      "target": "sven",
+      "source_layer": 13,
+      "target_layer": 13,
+      "auc": {
+        "value": 0.5231741192821834,
+        "ci95": [
+          0.49698220205740945,
+          0.5530249936326919
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 145
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "sven_cpp",
+      "target": "sven_cpp",
+      "source_layer": 13,
+      "target_layer": 13,
+      "auc": {
+        "value": 0.5813155760082229,
+        "ci95": [
+          0.5011978601563943,
+          0.655823203551614
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 62
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "sven_cpp",
+      "target": "primevul",
+      "source_layer": 13,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.527226676991603,
+        "ci95": [
+          0.4858690585653725,
+          0.5784958895898029
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 329
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "primevul",
+      "target": "sven",
+      "source_layer": 15,
+      "target_layer": 13,
+      "auc": {
+        "value": 0.6333478132613258,
+        "ci95": [
+          0.580371377313963,
+          0.6980659044352855
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 145
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "primevul",
+      "target": "sven_cpp",
+      "source_layer": 15,
+      "target_layer": 13,
+      "auc": {
+        "value": 0.6369235177637403,
+        "ci95": [
+          0.5714009357601024,
+          0.6998082609298569
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 62
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "primevul",
+      "target": "primevul",
+      "source_layer": 15,
+      "target_layer": 15,
+      "auc": {
+        "value": 0.6114009277557115,
+        "ci95": [
+          0.5705220847948593,
+          0.665285644991234
+        ],
+        "valid_draws": 1000
+      },
+      "pairs": 329
+    }
+  ]
+}

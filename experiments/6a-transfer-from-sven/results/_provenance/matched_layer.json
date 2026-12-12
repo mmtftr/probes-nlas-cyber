@@ -1,0 +1,333 @@
+{
+  "experiment": "6a-transfer-from-sven",
+  "stage": "matched_layer",
+  "parameters": {
+    "boot": {
+      "PairIndices": {
+        "seed": 42,
+        "draws": 1000
+      }
+    },
+    "chance": 0.5,
+    "head_layers": {
+      "gemma-3-12b-it": {
+        "sven": 24,
+        "primevul": 17
+      },
+      "qwen2.5-coder-7b-instruct": {
+        "sven": 13,
+        "primevul": 15
+      }
+    },
+    "historical_layers": {
+      "gemma-3-12b-it": {
+        "sven": 15,
+        "primevul": 17
+      },
+      "qwen2.5-coder-7b-instruct": {
+        "sven": 13,
+        "primevul": 15
+      }
+    },
+    "later_boot": {
+      "PairIndices": {
+        "seed": 42,
+        "draws": 10000
+      }
+    },
+    "maximum_auc_drift": 0.005,
+    "minimum_correlation": 0.99,
+    "populations": {
+      "sven": [
+        "sven",
+        null
+      ],
+      "sven_cpp": [
+        "sven",
+        "C/C++"
+      ],
+      "primevul": [
+        "primevul",
+        null
+      ]
+    }
+  },
+  "source": {
+    "experiments/6a-transfer-from-sven/experiment.py": "faa37fab3524df5f36a2e0afbde9bbe6df5150eb941bdaa0da24218dfa608506",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "heads/google_gemma-3-12b-it/results/new-regime.json": "bdc810b67b15fc33bd4256d2f2642e59971d163353ad92e992c8c575f4e6c238",
+    "heads/qwen7/results/new-regime.json": "26488260301dd07a2cfb378aa54bdfb8336720dca85073edf4575b10247b45e2",
+    "heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/new-regime.json": "311ce784ef4f75ef8db93ec6401d1f7b91501dfb04d97a715b456758fe02b591",
+    "heads/stage3-google_gemma-3-12b-it/results/new-regime.json": "b180b2160500821197d14b049f4fc90326a65a544874c2cccb1d05466ae0ff80",
+    "store/analyses/scores/primevul-gemma-metadata.npz": "2fc0b31311d7f8b396c393df5441f2eb4c4b16282b317d27439117014d59c5fc",
+    "store/analyses/scores/primevul-qwen-metadata.npz": "a616a9e4d035dae959d9034159d5cf5c4d0b7b7669c6ba2ff69781933804d21c",
+    "store/analyses/scores/sven-gemma-metadata.npz": "452ce2c2f46cea49964827d6ec82f2fe7db1c3aea5e248e9cc1cb06a7bc8c9b8",
+    "store/analyses/scores/sven-qwen-metadata.npz": "cc34b30622644ffd3abdeae17cda43c6945a4e6a12b9a3d06bc27ea00c05009b",
+    "store/heads/google_gemma-3-12b-it/results/linear-scores.npz": "9515fba53eb73c2b12268a28aad1ac0f6dce3b89966b3a885564bda518c5de83",
+    "store/heads/qwen7/results/linear-scores.npz": "d2f3378cd608c2fdbd973ce0ad2e639311f4fe5aeb345a52f6c2d3320fa7c504",
+    "store/heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/linear-scores.npz": "be265bbf0d125e69f1aa9daeebf3e01af390995921b4e50df9fb24c7d8842e96",
+    "store/heads/stage3-google_gemma-3-12b-it/results/linear-scores.npz": "8ddaaea3b9dc36c91cd18ff33af31fc37b6cedaa327bc9e6beb70a2c921fcf5f",
+    "store/pipeline/manifests/primevul.jsonl": "169eede9478f26fdc435ed80167697ec536162aa99bed1b5a9b5a2882bc9d0b0",
+    "store/pipeline/manifests/sven.jsonl": "ebeaba4dbe312c4a3943b266fa8cd18ec3dccb4924d7dac1691e3b2809c1e5bc",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/B2.json": "ae82147e49700c6b27f3130d3bee18a14974831d217dc86e360cd066e00880c8",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-grid.json": "76fbb9fe8f8e7be70ddbcb43c4388a562042a9abeeff326c158db4d0bb0f53a3",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-primevul-to-primevul.npz": "2129cf186eece2c33dacc3d00f9ffe6b8f6ac5a355018260e8edcaef80e6efd4",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-primevul-to-sven.npz": "233b874db18a850b2954c2fc369fbe72b00b2ce737e273980461890185a8bdc2",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-primevul-to-sven_cpp.npz": "84ee9c1b66f7fcbc402e5fc712365e337cf8413643d2b5031c7907e5bb925887",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-sven-to-primevul.npz": "e2bb094be203f9b20d639c47cf1d90dd9d8161baeb48f2b4c0baa4a77a5db0ae",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-sven-to-sven.npz": "f5c7e6911a6cfbb0c4ec5e633e9a9e422f89329a6b11b43e3892b9d29c3b5e97",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-sven-to-sven_cpp.npz": "d63e6d3c421a31403e1fb1c365ea3f45db2fab136b53c79ff950fe1aa36c5bb9",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-sven_cpp-to-primevul.npz": "b965bc8c767cbd37434861f68fec9a842b2a25becc007d1bf1b506d0f787f4e8",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-sven_cpp-to-sven.npz": "70d250aad64dbb3d27022bd546c19c17e03f4ffd0c362c1f7075ba5444841fa6",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L13-sven_cpp-to-sven_cpp.npz": "218c9cd5ff5b70741a23ea58d243c74aee72fa9198384765e4dc5eda246d1a03",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-grid.json": "9d8a6c299b5767981fb69360575066983c9652414a6cdb81acfa0b5e901d6ed3",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-primevul-to-primevul.npz": "0fae92933b7b445dda60eb053838ae8fdc43e12f6753a6efa506d35294cc6f31",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-primevul-to-sven.npz": "0f6f15ed044149a9846bef9c19265e4260289076151d3d1a720f28dccb6c5cd1",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-primevul-to-sven_cpp.npz": "e193f841d52f173825e4f34d7eac4956ac690be60d79ac637d6bef95e8107496",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-sven-to-primevul.npz": "1915f8fc1e52b09e21028bb9373181d1df22160ea4acab814d8ea6d10556a68b",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-sven-to-sven.npz": "20e1d0f7483a7a52f5228932ff4de9c7f04b6376d84a2306cd07107f6486bc9a",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-sven-to-sven_cpp.npz": "31c4591e159f8a9f2d9da60829ba652fa91bc1063a61b80a916d22a7b498bc26",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-sven_cpp-to-primevul.npz": "157bbf122a0ff126e56bdd42f4733d0088e4d48e5ebb5f690a8f9066d5868142",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-sven_cpp-to-sven.npz": "7d551fed3998ec7a46a62c997fb467cf26ef7ecb702cb385ff5327660003b8c6",
+    "store/primevul/c15/results/transfer/Qwen_Qwen2.5-Coder-7B-Instruct/L15-sven_cpp-to-sven_cpp.npz": "2f5d0175442591ff6c94c2fbe6cb1944d52a2763b266d6ec4d759d6ac66529c7",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/B2.json": "5f8858751feb0691df824f852b1cb6e6c2b7fb5c1ee2cf0db2cbe601fe504059",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-grid.json": "24cc4f395b4a757d54b0790f06f7b014ef08693e506de898522761a52be10361",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-primevul-to-primevul.npz": "fcc0e96014f5d1a10b65782753875f19960451e28d7ce71d045d2fb81a73fa77",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-primevul-to-sven.npz": "ee798e4d20aa868ba7b6a5002b4c22182b094554cba13518470322c59f66a2c0",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-primevul-to-sven_cpp.npz": "4eb34f0e903d9ce891883539c22df8aebf7cc16c80faee5904737731ec50fdea",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-sven-to-primevul.npz": "d50587bf06a6ec4d55d6725855af5e0ecce90cb05e60c5724e92352f61629011",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-sven-to-sven.npz": "9efcabde49dddc1e8daede2b263dfbad6ae4515d0fb820821c95cd7f733a9f6c",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-sven-to-sven_cpp.npz": "bb18cbb09a1c6415006683bac6dd14906aa282b36c7cc330ec8d92da3344e421",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-sven_cpp-to-primevul.npz": "3016fe05e9a445e534bb153dad1072ac626117f8820f3512d6cc223f4dcea7b9",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-sven_cpp-to-sven.npz": "d31a2b8f97d66280573a755df26a5d04ae7373527410b22bbbe8cd4ded2008be",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L17-sven_cpp-to-sven_cpp.npz": "ad19bed3502ed49ddb12644b8c599ae736cd81bbc44890ff22edaa87199a9dd1",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-grid.json": "ae04009790315468ef5f6ccc2d9c46b06c198b6659ca2bd5c10c8922a164af41",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-primevul-to-primevul.npz": "e1480229e7889d0c5615d308898bcda0b38f204cae6a7d46430660da95c5963e",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-primevul-to-sven.npz": "894b8f010447aef8f3546d0642f52cb697d69e8405253503665e77d894e7b62f",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-primevul-to-sven_cpp.npz": "352b836deb5152b7e2dd1677d6e700ee95cb37d345555eb9b51764199fc4aaee",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-sven-to-primevul.npz": "11edbb1984cc8e97cb8396301d135e6866f60060ee3ac3290bde9d9726cd7670",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-sven-to-sven.npz": "11eed64ed50c0d1d2e49f4684ee4279f74826c504a7b0c733578793fa982a42d",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-sven-to-sven_cpp.npz": "6cdb03b7080aedc0a7791ece219ada1477b39df1156b636384250b014f87ae40",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-sven_cpp-to-primevul.npz": "e8d8a07899bd90fd0c7d08b718812e0b395be49ee39361ccc11642b4c26366c4",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-sven_cpp-to-sven.npz": "393d96659fd033cd448f70faf27405158b20e0b3bd96ec9d86b0fcd331c86a7d",
+    "store/primevul/c15/results/transfer/google_gemma-3-12b-it/L24-sven_cpp-to-sven_cpp.npz": "d715a2f429a9cef6b4d3396ddb58798ac632aa03ecb7440004d0a0d1b1a8171a"
+  },
+  "gates": [
+    {
+      "gate": "layers_are_the_heads",
+      "what": "the matched layers are those of the model's own linear heads",
+      "key": "gemma-3-12b-it",
+      "recomputed": {
+        "sven": 24,
+        "primevul": 17
+      },
+      "stored": {
+        "sven": 24,
+        "primevul": 17
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rescoring_agrees_with_saved_scores",
+      "what": "the rescored head agrees with its saved scores as recorded in November",
+      "key": "primevul/gemma-3-12b-it/linear",
+      "recomputed": [
+        1.0,
+        0.0
+      ],
+      "stored": [
+        1.0,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-09)"
+    },
+    {
+      "gate": "rescoring_passed",
+      "what": "the rescoring meets both thresholds and the run marked it passed",
+      "key": "primevul/gemma-3-12b-it/linear",
+      "recomputed": [
+        true,
+        true,
+        true
+      ],
+      "stored": [
+        true,
+        true,
+        true
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rescoring_agrees_with_saved_scores",
+      "what": "the rescored head agrees with its saved scores as recorded in November",
+      "key": "sven/gemma-3-12b-it/linear",
+      "recomputed": [
+        0.9999999999999998,
+        0.0
+      ],
+      "stored": [
+        0.9999999999999998,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-09)"
+    },
+    {
+      "gate": "rescoring_passed",
+      "what": "the rescoring meets both thresholds and the run marked it passed",
+      "key": "sven/gemma-3-12b-it/linear",
+      "recomputed": [
+        true,
+        true,
+        true
+      ],
+      "stored": [
+        true,
+        true,
+        true
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "cell_aucs_match_run",
+      "what": "every transfer cell has the AUC the run recorded, to less than 1e-12",
+      "key": "gemma-3-12b-it",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "layers_are_the_heads",
+      "what": "the matched layers are those of the model's own linear heads",
+      "key": "qwen2.5-coder-7b-instruct",
+      "recomputed": {
+        "sven": 13,
+        "primevul": 15
+      },
+      "stored": {
+        "sven": 13,
+        "primevul": 15
+      },
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rescoring_agrees_with_saved_scores",
+      "what": "the rescored head agrees with its saved scores as recorded in November",
+      "key": "sven/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": [
+        0.9995429524522645,
+        0.00021053295598272292
+      ],
+      "stored": [
+        0.9995429524522665,
+        0.00021053295598272292
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-09)"
+    },
+    {
+      "gate": "rescoring_passed",
+      "what": "the rescoring meets both thresholds and the run marked it passed",
+      "key": "sven/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": [
+        true,
+        true,
+        true
+      ],
+      "stored": [
+        true,
+        true,
+        true
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rescoring_agrees_with_saved_scores",
+      "what": "the rescored head agrees with its saved scores as recorded in November",
+      "key": "primevul/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": [
+        0.9994908982058843,
+        0.000773911895876167
+      ],
+      "stored": [
+        0.9994908982058842,
+        0.000773911895876167
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-09)"
+    },
+    {
+      "gate": "rescoring_passed",
+      "what": "the rescoring meets both thresholds and the run marked it passed",
+      "key": "primevul/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": [
+        true,
+        true,
+        true
+      ],
+      "stored": [
+        true,
+        true,
+        true
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "cell_aucs_match_run",
+      "what": "every transfer cell has the AUC the run recorded, to less than 1e-12",
+      "key": "qwen2.5-coder-7b-instruct",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    }
+  ],
+  "outputs": {
+    "matched_layer.json": "5f508cab703647ac2cea0327e8ac3027c39b4f9dd779efca2ab938e871046c21"
+  }
+}

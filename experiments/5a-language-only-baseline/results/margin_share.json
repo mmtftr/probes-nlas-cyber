@@ -1,0 +1,46 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "head"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 2000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "sven",
+      "model": "qwen2.5-coder-32b-instruct",
+      "head": "linear",
+      "probe_auc": {
+        "value": 0.8133217945740546,
+        "ci95": [
+          0.7489026491246007,
+          0.8701653618318909
+        ],
+        "valid_draws": 2000
+      },
+      "language_auc": {
+        "value": 0.7048099229722904,
+        "ci95": [
+          0.6354948221102272,
+          0.7632326470458628
+        ],
+        "valid_draws": 2000
+      },
+      "margin_share": {
+        "value": 0.6536727623774761,
+        "ci95": [
+          0.46125125750375817,
+          0.859516233895963
+        ],
+        "valid_draws": 2000
+      }
+    }
+  ]
+}

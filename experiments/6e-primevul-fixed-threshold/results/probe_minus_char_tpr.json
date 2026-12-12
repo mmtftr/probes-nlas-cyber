@@ -1,0 +1,457 @@
+{
+  "key": [
+    "dataset",
+    "model",
+    "prompt"
+  ],
+  "bootstrap": {
+    "strategy": "PairWeights",
+    "seed": 42,
+    "draws": 10000,
+    "cluster": "pair_id",
+    "order": "sorted pair ids",
+    "interval": "percentile 95%"
+  },
+  "rows": [
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "prompt": "primed",
+      "tpr": {
+        "value": 0.015197568389057751,
+        "ci95": [
+          0.00303951367781155,
+          0.030395136778115502
+        ],
+        "valid_draws": 10000,
+        "numerator": 5,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000,
+        "numerator": 0,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 1.2302119731903076,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": -0.003039513677811549,
+        "ci95": [
+          -0.02127659574468085,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-12b-it",
+      "prompt": "neutral",
+      "tpr": {
+        "value": 0.030395136778115502,
+        "ci95": [
+          0.0121580547112462,
+          0.0486322188449848
+        ],
+        "valid_draws": 10000,
+        "numerator": 10,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0121580547112462,
+        "ci95": [
+          0.00303951367781155,
+          0.0243161094224924
+        ],
+        "valid_draws": 10000,
+        "numerator": 4,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 0.9832618832588196,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.012158054711246202,
+        "ci95": [
+          -0.012158054711246199,
+          0.0364741641337386
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "prompt": "primed",
+      "tpr": {
+        "value": 0.03343465045592705,
+        "ci95": [
+          0.015197568389057751,
+          0.0547112462006079
+        ],
+        "valid_draws": 10000,
+        "numerator": 11,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0121580547112462,
+        "ci95": [
+          0.00303951367781155,
+          0.0243161094224924
+        ],
+        "valid_draws": 10000,
+        "numerator": 4,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 0.7708643674850464,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.01519756838905775,
+        "ci95": [
+          -0.006079027355623101,
+          0.03951367781155015
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "gemma-3-27b-it",
+      "prompt": "neutral",
+      "tpr": {
+        "value": 0.0243161094224924,
+        "ci95": [
+          0.00911854103343465,
+          0.0425531914893617
+        ],
+        "valid_draws": 10000,
+        "numerator": 8,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0060790273556231,
+        "ci95": [
+          0.0,
+          0.015197568389057751
+        ],
+        "valid_draws": 10000,
+        "numerator": 2,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 1.0480250120162964,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.006079027355623101,
+        "ci95": [
+          -0.01519756838905775,
+          0.027355623100303948
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "prompt": "primed",
+      "tpr": {
+        "value": 0.03343465045592705,
+        "ci95": [
+          0.015197568389057751,
+          0.0547112462006079
+        ],
+        "valid_draws": 10000,
+        "numerator": 11,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.0121580547112462,
+        "ci95": [
+          0.00303951367781155,
+          0.0243161094224924
+        ],
+        "valid_draws": 10000,
+        "numerator": 4,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 0.7673466205596924,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.01519756838905775,
+        "ci95": [
+          -0.006079027355623101,
+          0.03951367781155015
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-7b-instruct",
+      "prompt": "neutral",
+      "tpr": {
+        "value": 0.02127659574468085,
+        "ci95": [
+          0.0060790273556231,
+          0.03951367781155015
+        ],
+        "valid_draws": 10000,
+        "numerator": 7,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00911854103343465,
+        "ci95": [
+          0.0,
+          0.02127659574468085
+        ],
+        "valid_draws": 10000,
+        "numerator": 3,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 1.3852407932281494,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.0030395136778115506,
+        "ci95": [
+          -0.018237082066869303,
+          0.0243161094224924
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "prompt": "primed",
+      "tpr": {
+        "value": 0.0243161094224924,
+        "ci95": [
+          0.00911854103343465,
+          0.0425531914893617
+        ],
+        "valid_draws": 10000,
+        "numerator": 8,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 1.2763428688049316,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.006079027355623101,
+        "ci95": [
+          -0.015197568389057751,
+          0.02735562310030395
+        ],
+        "valid_draws": 10000
+      }
+    },
+    {
+      "dataset": "primevul",
+      "model": "qwen2.5-coder-32b-instruct",
+      "prompt": "neutral",
+      "tpr": {
+        "value": 0.0243161094224924,
+        "ci95": [
+          0.00911854103343465,
+          0.0425531914893617
+        ],
+        "valid_draws": 10000,
+        "numerator": 8,
+        "denominator": 329
+      },
+      "fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "char_tpr": {
+        "value": 0.0182370820668693,
+        "ci95": [
+          0.0060790273556231,
+          0.03343465045592705
+        ],
+        "valid_draws": 10000,
+        "numerator": 6,
+        "denominator": 329
+      },
+      "char_fpr": {
+        "value": 0.00303951367781155,
+        "ci95": [
+          0.0,
+          0.00911854103343465
+        ],
+        "valid_draws": 10000,
+        "numerator": 1,
+        "denominator": 329
+      },
+      "threshold": 1.1676902770996094,
+      "char_threshold": 2.2752290726713302,
+      "delta": {
+        "value": 0.006079027355623101,
+        "ci95": [
+          -0.0121580547112462,
+          0.0243161094224924
+        ],
+        "valid_draws": 10000
+      }
+    }
+  ]
+}

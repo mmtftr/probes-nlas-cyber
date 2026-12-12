@@ -1,0 +1,925 @@
+{
+  "experiment": "3d-tpr-at-1pct-fpr",
+  "stage": "analyze",
+  "parameters": {
+    "boot": {
+      "PairWeights": {
+        "seed": 42,
+        "draws": 2000,
+        "order": "sorted pair ids"
+      }
+    },
+    "datasets": [
+      "sven",
+      "primevul"
+    ],
+    "kinds": [
+      "linear",
+      "mlp"
+    ],
+    "prompts": [
+      "neutral",
+      "primed"
+    ],
+    "quantile": 0.99
+  },
+  "source": {
+    "experiments/3d-tpr-at-1pct-fpr/experiment.py": "bf6bc406754d15c2db755a3e8a0a13dd08857dfe6dabd5f679ed5eeafb449e43",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "analyses/inputs/Qwen2.5-Coder-32B-Instruct/results/new-regime.json": "5dc8d75e7ea3d0075d54ee06c1b3b9c2913e3eb8d90b536abf2fc2ec6e800e0c",
+    "heads/google_gemma-3-12b-it/results/new-regime.json": "bdc810b67b15fc33bd4256d2f2642e59971d163353ad92e992c8c575f4e6c238",
+    "heads/google_gemma-3-12b-pt/results/new-regime.json": "7af8ff198a1caf38dc8337d63aa59512f5160f9d7b7f430a92ae470e750f1275",
+    "heads/google_gemma-3-1b-it/results/new-regime.json": "4c00537e75a3b56cd8c2a4c5092c9cdc5ca0bfeee0de8610703b05aa5e6c4a0b",
+    "heads/google_gemma-3-27b-it/results/new-regime.json": "6c58982fd29d8a1dc0aea6a0e741b454ed592ab09c0ddcf7fc4b4f0ac447c489",
+    "heads/google_gemma-3-4b-it/results/new-regime.json": "4b51ef55311d70279ceb100ef4ad5b03c414a50c5c32423f8b9e56aadae2486c",
+    "heads/qwen7/results/new-regime.json": "26488260301dd07a2cfb378aa54bdfb8336720dca85073edf4575b10247b45e2",
+    "heads/stage2-Qwen_Qwen2.5-Coder-32B-Instruct/results/results.json": "13c75ab29e10a0313551ba6e5c1efcad3819cd7a55658719d509a519c8c16121",
+    "heads/stage2-Qwen_Qwen2.5-Coder-7B-Instruct/results/results.json": "b87a02a75c069e0807ee215bbffa67e43588e1f4c6b8f43be5e1dbc4d12460bf",
+    "heads/stage2-google_gemma-3-12b-it/results/results.json": "9e5de6f1a8db378cb52ab42fb2c47276ed36f4ef0cba2f3c7fdda6ecd7dc7e6b",
+    "heads/stage2-google_gemma-3-27b-it/results/results.json": "3e87d85992c472600e36524f31c59f9b07e8eefea960ea01a0e8dc2acaf0d1dd",
+    "heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/new-regime.json": "311ce784ef4f75ef8db93ec6401d1f7b91501dfb04d97a715b456758fe02b591",
+    "heads/stage3-google_gemma-3-12b-it/results/new-regime.json": "b180b2160500821197d14b049f4fc90326a65a544874c2cccb1d05466ae0ff80",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/Qwen_Qwen2.5-Coder-32B-Instruct/example_scores_verbalized.json": "149c31d3e67913252ff4a394b6ba2298a541dba5e2d049acbef781c4d7ffe932",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/Qwen_Qwen2.5-Coder-7B-Instruct/example_scores_verbalized.json": "c4ee61f9e3d4da494c30a6557ea75b50e8ae6acb1e1f4f7e96d764ccf9fbf9d3",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-12b-it/example_scores_verbalized.json": "d558e4f266b3c1d851550e8417e1813b2ffc52682422b005519a5b159f872b5f",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-1b-it/example_scores_verbalized.json": "e5d7289075ab97f5bd67f4a3b3017a275b757171e5ff039892746f3cfd9c5ced",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-27b-it/example_scores_verbalized.json": "064821a567e87d15f5582b6adc66950ac51e392e21dd05a24bc1d134daef84d3",
+    "june/plans/cross-model-probe-generalization/17-verbalized-logit-dump/results/google_gemma-3-4b-it/example_scores_verbalized.json": "8b882cc6c773c6c1fd0c4256f15f97ea88f83f232c59977e9fb20466beadf5cb",
+    "store/analyses/inputs/Qwen2.5-Coder-32B-Instruct/results/linear-scores.npz": "fbf86f90b1858dd6ff51d09c852996246b031d8264f20a8b9115f5b6a5e98b74",
+    "store/analyses/inputs/Qwen2.5-Coder-32B-Instruct/results/mlp-scores.npz": "f0b1faff537588569bf18a08ee0a4cc4d3af43ad4efca73d632cbdb9106bc624",
+    "store/analyses/scores/primevul-function-char.npz": "c7d59b3dbffb08d25971e3a2ce1d3db00a1f08be727923e5ff92fa1284aa2799",
+    "store/analyses/scores/primevul-gemma-metadata.npz": "2fc0b31311d7f8b396c393df5441f2eb4c4b16282b317d27439117014d59c5fc",
+    "store/analyses/scores/primevul-qwen-metadata.npz": "a616a9e4d035dae959d9034159d5cf5c4d0b7b7669c6ba2ff69781933804d21c",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-neutral.npz": "4e08a701c9df2d0acf85f320e534067e3e6024db9942d7d7b7268b8869858ae5",
+    "store/analyses/scores/sven-assistant-Qwen_Qwen2.5-Coder-7B-Instruct-primed.npz": "bdc32005527aa16b41ddce4a264e6f955b60a1bbfcaedb638b91ff22206d3544",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-neutral.npz": "1b006e04c4159d12de7906037f9c069d4e6e2cce3f665dc7180dffa9a86dc566",
+    "store/analyses/scores/sven-assistant-google_gemma-3-12b-it-primed.npz": "fe55a120353c9a40851a45810cb631b762acfe8c5dd05b2b762d865411a19799",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-neutral.npz": "c82d96e6c2b3043c971fa3a20f11a29821cf807ad6ffef9eb6861392d8483dca",
+    "store/analyses/scores/sven-assistant-google_gemma-3-1b-it-primed.npz": "18c95e3d3e7c2b010bf007266eb8feb642743398f3d49be8ad278ac6b7389477",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-neutral.npz": "84ef6ef97991f8816ffe3d4cf26264883845d47f41116cb7fb1a6480db9a8594",
+    "store/analyses/scores/sven-assistant-google_gemma-3-27b-it-primed.npz": "27d2f8b046989951b46d818aa769326ce6b3368454f7e3f58a819d406d953a2c",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-neutral.npz": "448ce93000ea8f3cb3afa9a73b8cb180bd408e13fc5805cbe9f284091f1ecee3",
+    "store/analyses/scores/sven-assistant-google_gemma-3-4b-it-primed.npz": "f230836bfe270520865abb49316b2e435f1a9bdd78d292f1086b513df5ebcffa",
+    "store/analyses/scores/sven-assistant-neutral.npz": "002ce0b273f82116e2c3239da081243d754c4b34192e48151a0ee1cf93f99e85",
+    "store/analyses/scores/sven-assistant-primed.npz": "e05999d58d10f259b0a728122562b8e49dcf89e5d6c0e99e334f07613fc63013",
+    "store/analyses/scores/sven-function-char.npz": "7a1d0d9ac9f12c245e6ee59309a608c1852c1178feb2c583230f4e0705b6b2db",
+    "store/analyses/scores/sven-gemma-metadata.npz": "452ce2c2f46cea49964827d6ec82f2fe7db1c3aea5e248e9cc1cb06a7bc8c9b8",
+    "store/analyses/scores/sven-qwen-metadata.npz": "cc34b30622644ffd3abdeae17cda43c6945a4e6a12b9a3d06bc27ea00c05009b",
+    "store/heads/google_gemma-3-12b-it/results/linear-scores.npz": "9515fba53eb73c2b12268a28aad1ac0f6dce3b89966b3a885564bda518c5de83",
+    "store/heads/google_gemma-3-12b-it/results/mlp-scores.npz": "6c5d53935ccc61e6b752706e3fd09a08b5c50865effa626c9cbcdc3608384c61",
+    "store/heads/google_gemma-3-12b-pt/results/linear-scores.npz": "1cb28e1e58bb0c976ecd20d62c62ca483bccbf191a5f526ed80512c1931c54c4",
+    "store/heads/google_gemma-3-12b-pt/results/mlp-scores.npz": "16f5ac8645789582b10cb4b019079ceacb878fcb7b92dee98f1442472ad062d9",
+    "store/heads/google_gemma-3-1b-it/results/linear-scores.npz": "9f8f0af8f04bdbf85a2e36e8edf7677b17c909b9858c57ffdeafce68b9a685aa",
+    "store/heads/google_gemma-3-1b-it/results/mlp-scores.npz": "50b757cb5bcebf4b68cd6b4868a6ab08cc46a2bf51a78a590d629498468cecbb",
+    "store/heads/google_gemma-3-27b-it/results/linear-scores.npz": "e9ceb29b848fd6a0628a501344d22a818112255a7b6368259f651f36d8593d94",
+    "store/heads/google_gemma-3-27b-it/results/mlp-scores.npz": "9431ccd4b3547b98b88758a983f69642d39b31a1d8865a7b66f2aff4652e40fe",
+    "store/heads/google_gemma-3-4b-it/results/linear-scores.npz": "65b5a17a57c0190809476ee9830812e3d6b333435ab449adf6c343f30f04c562",
+    "store/heads/google_gemma-3-4b-it/results/mlp-scores.npz": "b44c39bfcf91e48c4aacb2abe96cf065db8fc25850d10382f79952b70a7ef24b",
+    "store/heads/qwen7/results/linear-scores.npz": "d2f3378cd608c2fdbd973ce0ad2e639311f4fe5aeb345a52f6c2d3320fa7c504",
+    "store/heads/qwen7/results/mlp-scores.npz": "d64a094d7837adac80278bb80864b7056b201a0884c82be914aebe817e21c13b",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-32B-Instruct/results/neutral-scores.npz": "fa7a8ab56d73e280a213100c99293f6edddbf163b81ed03659fb717b7ef3d8d7",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-32B-Instruct/results/primed-scores.npz": "b3104ddf95596d54d1e08ceb804d1091f84b630235e80da5423d713b04da3c1f",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-7B-Instruct/results/neutral-scores.npz": "c0b679b9971c20774d748a5f2639ffe9fc4cdf8c357122d44851e7450d859de0",
+    "store/heads/stage2-Qwen_Qwen2.5-Coder-7B-Instruct/results/primed-scores.npz": "686f8a2e32a62257524fd06d21e475916110cb5484687adb03ee5f1a55828a20",
+    "store/heads/stage2-google_gemma-3-12b-it/results/neutral-scores.npz": "894703eb729c0decdfa0cb46ee00e483a6593c1ddbbcea1a78b6f22c0d91dc4c",
+    "store/heads/stage2-google_gemma-3-12b-it/results/primed-scores.npz": "53f3f462ce908018c0fabfde05611e1b2366c33ed2c1f036c2c73e4f1953411e",
+    "store/heads/stage2-google_gemma-3-27b-it/results/neutral-scores.npz": "121990ac480ff8a10186abe0e307606327472fbb25bcdbd470a9f6c3b8065b98",
+    "store/heads/stage2-google_gemma-3-27b-it/results/primed-scores.npz": "b51d19133ad6e3d56dd8a714743b45ff83d9467f7a0a71ccdf8048d4766cd688",
+    "store/heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/linear-scores.npz": "be265bbf0d125e69f1aa9daeebf3e01af390995921b4e50df9fb24c7d8842e96",
+    "store/heads/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/results/mlp-scores.npz": "ebe7f2323e414a26f9eba9c2753cb0e5bfbcbbf6e8893fbcc01ad2ae9bbb422b",
+    "store/heads/stage3-google_gemma-3-12b-it/results/linear-scores.npz": "8ddaaea3b9dc36c91cd18ff33af31fc37b6cedaa327bc9e6beb70a2c921fcf5f",
+    "store/heads/stage3-google_gemma-3-12b-it/results/mlp-scores.npz": "680078b9ae3d6b99c221fbaa65e28e28b24b4e86a27d29c2e5a435ff04c5a00a",
+    "store/pipeline/manifests/primevul.jsonl": "169eede9478f26fdc435ed80167697ec536162aa99bed1b5a9b5a2882bc9d0b0",
+    "store/pipeline/manifests/sven.jsonl": "ebeaba4dbe312c4a3943b266fa8cd18ec3dccb4924d7dac1691e3b2809c1e5bc"
+  },
+  "gates": [
+    {
+      "gate": "slices_are_balanced",
+      "what": "every slice holds as many vulnerable functions as fixed ones",
+      "key": "sven",
+      "recomputed": [
+        145,
+        62,
+        83,
+        15,
+        19,
+        10,
+        44,
+        18,
+        4,
+        14,
+        16,
+        5
+      ],
+      "stored": [
+        145,
+        62,
+        83,
+        15,
+        19,
+        10,
+        44,
+        18,
+        4,
+        14,
+        16,
+        5
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/char/function",
+      "recomputed": 1.4776700189945466,
+      "stored": 1.4776700189945466,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-1b-it/assistant_neutral",
+      "recomputed": 2.1257910757361262,
+      "stored": 2.1257910757361262,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-1b-it/assistant_primed",
+      "recomputed": 2.7481316315435547,
+      "stored": 2.7481316315435547,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-4b-it/assistant_neutral",
+      "recomputed": 4.945686606289766,
+      "stored": 4.945686606289766,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-4b-it/assistant_primed",
+      "recomputed": 2.241224396703194,
+      "stored": 2.241224396703194,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-12b-it/assistant_neutral",
+      "recomputed": 2.6292254202464282,
+      "stored": 2.6292254202464282,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-12b-it/assistant_primed",
+      "recomputed": 3.2025958694635643,
+      "stored": 3.2025958694635643,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-27b-it/assistant_neutral",
+      "recomputed": 2.2712370015041077,
+      "stored": 2.2712370015041077,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-27b-it/assistant_primed",
+      "recomputed": 1.9483407639375336,
+      "stored": 1.9483407639375336,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-7b-instruct/assistant_neutral",
+      "recomputed": 1.8905871731910027,
+      "stored": 1.8905871731910027,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-7b-instruct/assistant_primed",
+      "recomputed": 1.2984101524928515,
+      "stored": 1.2984101524928515,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-32b-instruct/assistant_neutral",
+      "recomputed": 1.7002775303521935,
+      "stored": 1.7002775303521935,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-32b-instruct/assistant_primed",
+      "recomputed": 2.9917675986436607,
+      "stored": 2.9917675986436607,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-1b-it/linear",
+      "recomputed": 3.954669713973999,
+      "stored": 3.954669713973999,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-1b-it/linear",
+      "recomputed": [
+        0.1793103448275862,
+        0.020689655172413793
+      ],
+      "stored": [
+        0.1793103448275862,
+        0.020689655172413793
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-1b-it/mlp",
+      "recomputed": 7.1601104736328125,
+      "stored": 7.1601104736328125,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-1b-it/mlp",
+      "recomputed": [
+        0.2206896551724138,
+        0.020689655172413793
+      ],
+      "stored": [
+        0.2206896551724138,
+        0.020689655172413793
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-4b-it/linear",
+      "recomputed": 4.339986801147461,
+      "stored": 4.339986801147461,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-4b-it/linear",
+      "recomputed": [
+        0.23448275862068965,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.23448275862068965,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-4b-it/mlp",
+      "recomputed": 9.688770294189453,
+      "stored": 9.688770294189453,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-4b-it/mlp",
+      "recomputed": [
+        0.20689655172413793,
+        0.0
+      ],
+      "stored": [
+        0.20689655172413793,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-12b-pt/linear",
+      "recomputed": 5.351391315460205,
+      "stored": 5.351391315460205,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-12b-pt/linear",
+      "recomputed": [
+        0.2,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.2,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-12b-pt/mlp",
+      "recomputed": 9.566832542419434,
+      "stored": 9.566832542419434,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-12b-pt/mlp",
+      "recomputed": [
+        0.19310344827586207,
+        0.0
+      ],
+      "stored": [
+        0.19310344827586207,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-12b-it/linear",
+      "recomputed": 5.314293384552002,
+      "stored": 5.314293384552002,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-12b-it/linear",
+      "recomputed": [
+        0.2,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.2,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-12b-it/mlp",
+      "recomputed": 8.047724723815918,
+      "stored": 8.047724723815918,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-12b-it/mlp",
+      "recomputed": [
+        0.296551724137931,
+        0.006896551724137931
+      ],
+      "stored": [
+        0.296551724137931,
+        0.006896551724137931
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-27b-it/linear",
+      "recomputed": 5.334465980529785,
+      "stored": 5.334465980529785,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-27b-it/linear",
+      "recomputed": [
+        0.18620689655172415,
+        0.006896551724137931
+      ],
+      "stored": [
+        0.18620689655172415,
+        0.006896551724137931
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/gemma-3-27b-it/mlp",
+      "recomputed": 8.409560203552246,
+      "stored": 8.409560203552246,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/gemma-3-27b-it/mlp",
+      "recomputed": [
+        0.32413793103448274,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.32413793103448274,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": 5.8180832862854,
+      "stored": 5.8180832862854,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": [
+        0.2482758620689655,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.2482758620689655,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-7b-instruct/mlp",
+      "recomputed": 9.1489896774292,
+      "stored": 9.1489896774292,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/qwen2.5-coder-7b-instruct/mlp",
+      "recomputed": [
+        0.2896551724137931,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.2896551724137931,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-32b-instruct/linear",
+      "recomputed": 8.028568267822266,
+      "stored": 8.028568267822266,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/qwen2.5-coder-32b-instruct/linear",
+      "recomputed": [
+        0.09655172413793103,
+        0.006896551724137931
+      ],
+      "stored": [
+        0.09655172413793103,
+        0.006896551724137931
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "sven/qwen2.5-coder-32b-instruct/mlp",
+      "recomputed": 9.623055458068848,
+      "stored": 9.623055458068848,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "sven/qwen2.5-coder-32b-instruct/mlp",
+      "recomputed": [
+        0.27586206896551724,
+        0.013793103448275862
+      ],
+      "stored": [
+        0.27586206896551724,
+        0.013793103448275862
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "slices_are_balanced",
+      "what": "every slice holds as many vulnerable functions as fixed ones",
+      "key": "primevul",
+      "recomputed": [
+        329,
+        329,
+        13,
+        5,
+        2,
+        35,
+        1,
+        1,
+        5,
+        8,
+        3,
+        2,
+        10,
+        15,
+        1,
+        5,
+        1,
+        4,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        8,
+        12,
+        2,
+        1,
+        6,
+        10,
+        17,
+        31,
+        1,
+        2,
+        9,
+        1,
+        1,
+        35,
+        1,
+        1,
+        2,
+        1,
+        1,
+        48,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "stored": [
+        329,
+        329,
+        13,
+        5,
+        2,
+        35,
+        1,
+        1,
+        5,
+        8,
+        3,
+        2,
+        10,
+        15,
+        1,
+        5,
+        1,
+        4,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        8,
+        12,
+        2,
+        1,
+        6,
+        10,
+        17,
+        31,
+        1,
+        2,
+        9,
+        1,
+        1,
+        35,
+        1,
+        1,
+        2,
+        1,
+        1,
+        48,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/char/function",
+      "recomputed": 2.2752290726713302,
+      "stored": 2.2752290726713302,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/gemma-3-12b-it/assistant_neutral",
+      "recomputed": 0.9832618832588196,
+      "stored": 0.9832618832588196,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/gemma-3-12b-it/assistant_primed",
+      "recomputed": 1.2302119731903076,
+      "stored": 1.2302119731903076,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/gemma-3-27b-it/assistant_neutral",
+      "recomputed": 1.0480250120162964,
+      "stored": 1.0480250120162964,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/gemma-3-27b-it/assistant_primed",
+      "recomputed": 0.7708643674850464,
+      "stored": 0.7708643674850464,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-7b-instruct/assistant_neutral",
+      "recomputed": 1.3852407932281494,
+      "stored": 1.3852407932281494,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-7b-instruct/assistant_primed",
+      "recomputed": 0.7673466205596924,
+      "stored": 0.7673466205596924,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-32b-instruct/assistant_neutral",
+      "recomputed": 1.1676902770996094,
+      "stored": 1.1676902770996094,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-32b-instruct/assistant_primed",
+      "recomputed": 1.2763428688049316,
+      "stored": 1.2763428688049316,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/gemma-3-12b-it/linear",
+      "recomputed": 4.602238655090332,
+      "stored": 4.602238655090332,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "primevul/gemma-3-12b-it/linear",
+      "recomputed": [
+        0.0243161094224924,
+        0.02127659574468085
+      ],
+      "stored": [
+        0.0243161094224924,
+        0.02127659574468085
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/gemma-3-12b-it/mlp",
+      "recomputed": 62.0409049987793,
+      "stored": 62.0409049987793,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "primevul/gemma-3-12b-it/mlp",
+      "recomputed": [
+        0.0,
+        0.0
+      ],
+      "stored": [
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": 5.472524642944336,
+      "stored": 5.472524642944336,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "primevul/qwen2.5-coder-7b-instruct/linear",
+      "recomputed": [
+        0.00303951367781155,
+        0.0
+      ],
+      "stored": [
+        0.00303951367781155,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    },
+    {
+      "gate": "threshold_is_training_quantile",
+      "what": "the saved threshold is the 99% quantile of the out-of-fold scores saved for the training negatives",
+      "key": "primevul/qwen2.5-coder-7b-instruct/mlp",
+      "recomputed": 104.09700012207031,
+      "stored": 104.09700012207031,
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "rates_match_training",
+      "what": "the saved token scores give the test TPR and FPR recorded when the head was trained",
+      "key": "primevul/qwen2.5-coder-7b-instruct/mlp",
+      "recomputed": [
+        0.0,
+        0.0
+      ],
+      "stored": [
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "comparator": "close(tol=1e-10)"
+    }
+  ],
+  "outputs": {
+    "operating_points.json": "0bc0dc04aadfbc8b9a700c8721aa9b1596ca64da3302e6e53e9745449ce4f3c9"
+  }
+}

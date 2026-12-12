@@ -1,0 +1,170 @@
+{
+  "experiment": "6b-primevul-per-cwe-grid",
+  "stage": "grid",
+  "parameters": {
+    "blocks_model": "qwen2.5-coder-7b-instruct",
+    "boot": {
+      "PairIndices": {
+        "seed": 42,
+        "draws": 10000
+      }
+    },
+    "chance": 0.5,
+    "cwes": [
+      119,
+      125,
+      190,
+      20,
+      200,
+      369,
+      415,
+      416,
+      476,
+      617,
+      703,
+      787
+    ],
+    "dataset": "primevul",
+    "family": {
+      "Family": {
+        "name": "every cell of the per-CWE grids of both models",
+        "size": 288
+      }
+    },
+    "memory": {
+      "frozenset": [
+        119,
+        125,
+        190,
+        415,
+        416,
+        476,
+        787
+      ]
+    }
+  },
+  "source": {
+    "experiments/6b-primevul-per-cwe-grid/experiment.py": "55c3c2635d874910a5512b5d3ab676287066e41d8dffc24eec23f72d69d11869",
+    "infra/__init__.py": "877e2dd6c139f383e97dc8adab89d27253bca084aaab1a4ab622dcbcfc380e35",
+    "infra/__main__.py": "9fdfed16f596466445a5be7abf3ff4eb9048da7dd6bf592dbf1e1e114a60329f",
+    "infra/baselines.py": "413baa9fe768f3c3f075913f0999ba8a5fb56c9e5ffaee56f2c93c0d11f765e4",
+    "infra/data.py": "b60710fc1a0691eba2e9c6a5613075cdb6afc3613bb3ccf17866632c8fc60e36",
+    "infra/detectors.py": "7d79d8e47a8c0e59e7ba8935c1c960702598299a91d3ccf7719b74e2d8cc9a10",
+    "infra/example_probes.py": "c701c48e24ef75684c0fd7b4a3ae0772be878225ccd26529ab917ddc4175cb9a",
+    "infra/experiment.py": "a1b0d01c7abdccb97b130d6e594e609df88051ed11e861685e12010b82e8b1dc",
+    "infra/heads.py": "84d77fd03b50351a8abf2cfa0c20a91b8690aca29306adef447f5cd7b91194d3",
+    "infra/inputs.py": "f7821079c872818c33bfdde105b2d7551b8b71dd170e08561f36cfe1df725a42",
+    "infra/models.py": "0cea59b43008d2bda253b6bafb938e8430067652655ab3892d5ba3b5b62d10ba",
+    "infra/paths.py": "40cbc2208479e2d332d580844dd9d5063093ff0ef56b3f66e027c158c0f7dae5",
+    "infra/results.py": "452000ab477cfd8dd656b31c80512b1e9c42bdcbeb6a97326e8df04a830e8ba0",
+    "infra/scores.py": "6fc5ce1b1fcfb42de2faa553169ff1862694777dbfb7530a2672c65eaecd8871",
+    "infra/stats/__init__.py": "22810feabefe71c57cde6a2e874e3b94850a1514e12f67ec80861a6455c2c583",
+    "infra/stats/auc.py": "686c5d145f4d50d7ece7bf9a3992ca2b143769cd937d219b62974f98961d7f1b",
+    "infra/stats/bootstrap.py": "d685e6783de915ab9dae9460ebeb32234ffaf7034712d0888e925d4094ae565e",
+    "infra/stats/estimate.py": "f7714b310fb4ba93eb33e8d2251bdecb4af3299e78804488ec4de299a0c92f80",
+    "infra/stats/means.py": "9f16fee81d62232056bdeb5d6d31d5e6804e5ba913bb95646880adb918627e93",
+    "infra/stats/paired.py": "0126a8b1df004dfff6c22af21980cef3e48c6413276588daae6d65d86cf980b5",
+    "infra/stats/ranking.py": "7ecf523079e0637244deda86e170b73fd33114d7bc675a780d5592e2a9c21400",
+    "infra/stats/rates.py": "39fc07a477ac8cf87043974fa0da8d047818da92a2eeb2f2b003c0f88d906b62",
+    "infra/stats/thresholds.py": "697fd6567b15a890b2cdabf21d0597aa58deed11f4c27d71947657c2132c3cc8",
+    "infra/steering.py": "d7d39b4325134f521ab794cd0be58789d8e8089b256d4cb9176844cdd5e5a156",
+    "infra/steering_checks.py": "4a84eb0dc528ab23f682509a60d8af24008b37f5e1ae3bd0a8b038b14483ff38",
+    "infra/tokens.py": "6fb1a9df515bf1a61f5ef6173f85ad953c95709dffcd43795223a06e56d42f10"
+  },
+  "packages": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.23.3",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-c": "0.24.2",
+    "tree-sitter-cpp": "0.23.4",
+    "tree-sitter-python": "0.25.0"
+  },
+  "inputs": {
+    "store/analyses/scores/primevul-gemma-metadata.npz": "2fc0b31311d7f8b396c393df5441f2eb4c4b16282b317d27439117014d59c5fc",
+    "store/analyses/scores/primevul-qwen-metadata.npz": "a616a9e4d035dae959d9034159d5cf5c4d0b7b7669c6ba2ff69781933804d21c",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-119-scores.npz": "9f4e4835f073ef2f57c8a297095d2d5f2605224de8d30f9a883267f6f9d765c5",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-125-scores.npz": "835f36fae131da6aa704f4cf8e0a7a4c8be64929e1b3d1e74a40c182aad3030a",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-190-scores.npz": "c07c5bf960d4ce117778c47c7a4c4f122376b3f3fec40a697d8c0d8436e4f29c",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-20-scores.npz": "0cb0597fcbd426aa0be39148e3412bbba7e8bc9aacbdc9a241f78fe03f66776f",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-200-scores.npz": "7059ed64ac7511d34ec5f7538675a27276781172a40a0595ad740a3da8b75e62",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-369-scores.npz": "2825a792be4b1e5226a75c01cb5eb0dea965557f974493e2be5dac1bb89182df",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-415-scores.npz": "165b24d450d487a2b8c2be191573929de16abba85c72d8509a446a496b4856b3",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-416-scores.npz": "a433d55e07db5c093a4865d6c154bb704921d651e610c96a45a02d29123b1eea",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-476-scores.npz": "f1e7b1b74b77f0cfbe2ca2aba680f763a57c04dcbdea599876f761bc986a187c",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-617-scores.npz": "961b6c009f26ec2fe632e2d12ab48c88762052630f93e2afd0489915a04af9e6",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-703-scores.npz": "057620408a6291d06c65370b39f3951c127c4d049af6f6008c58dd3c22f5979b",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-CWE-787-scores.npz": "3adac1ebf72e40313d6937f4600d662d7449384c667f2799b82749861d59485b",
+    "store/heads/stage3-google_gemma-3-12b-it/results/analysis-family-grid.json": "ebda8cd071a01ccae2a082027e5652a2513aba684951c9049242be706cdf7390",
+    "store/pipeline/manifests/primevul.jsonl": "169eede9478f26fdc435ed80167697ec536162aa99bed1b5a9b5a2882bc9d0b0",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-119-scores.npz": "0fd187cb849ef3e04dc4add8ddec3b48c41edb9e7582be738c2b8ca0c972e628",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-125-scores.npz": "749677de80feb4354a68a21edee879a15bb53dfba8620372fc35524c690645a8",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-190-scores.npz": "85db4ded6f2ba1cc2c89fe103c3f6c71ab902fde0579e9c254eb9e22c026a85b",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-20-scores.npz": "c9423f1db28853484247c0d2a75b7068756819174109114bd78d27dde4d58abb",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-200-scores.npz": "ac5b0f21edb599c7b5ac7321a67a7e9b184629a78de05d90610645d1ae8b8e13",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-369-scores.npz": "c0454e043446d0145966c8addfcda362ff744cfc457b6e2d7b69e57f05307165",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-415-scores.npz": "2b2919bb92685ec3641660998dffbbb026da44f36b5fc325975c0879dc5ab345",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-416-scores.npz": "8108f8c03287d1fc5b40faaa504ab9e061ac58dbf6880c232684b77e9d258e71",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-476-scores.npz": "3e582cda12f765dd8adc7a457c3712db5213974778a9a2afedbf720978b2f876",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-617-scores.npz": "03bec9a2a20fc445f18ec97b8774a5f30dc83d546f9bbbc843855d66b8cc2d2b",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-703-scores.npz": "096cf7f0ac14885db114149329704faab28666c01a6733f9192132565fe53d9d",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/CWE-787-scores.npz": "8bd7e688d755609d2dc760c56b0e3be59559abe112dbcf87cffe080087951b1e",
+    "store/primevul/disk-policy/results/stage3-Qwen_Qwen2.5-Coder-7B-Instruct/family-grid.json": "94ebf3500de5dc1604bf821f64b7239a0200bf93930d7073c5f80059f8588a9e"
+  },
+  "gates": [
+    {
+      "gate": "cwe_matches_vuln_type",
+      "what": "each vulnerable test function's CWE list contains exactly its vuln_type",
+      "key": "primevul",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "cell_aucs_match_run",
+      "what": "every cell has the AUC the run recorded, to less than 1e-10",
+      "key": "gemma-3-12b-it",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "cell_aucs_match_run",
+      "what": "every cell has the AUC the run recorded, to less than 1e-10",
+      "key": "qwen2.5-coder-7b-instruct",
+      "recomputed": [],
+      "stored": [],
+      "passed": true,
+      "comparator": "equal"
+    },
+    {
+      "gate": "family_is_complete",
+      "what": "the table holds as many cells as the family was declared with",
+      "key": "every cell of the per-CWE grids of both models",
+      "recomputed": [
+        288,
+        {
+          "gemma-3-12b-it": 144,
+          "qwen2.5-coder-7b-instruct": 144
+        }
+      ],
+      "stored": [
+        288,
+        {
+          "gemma-3-12b-it": 144,
+          "qwen2.5-coder-7b-instruct": 144
+        }
+      ],
+      "passed": true,
+      "comparator": "equal"
+    }
+  ],
+  "outputs": {
+    "grid.json": "df48d8f342f54719c2f3a356a831441b57474336fa94bff1a1ad75fe7a1b7bb4",
+    "family_blocks.json": "401f8386ee096e1b5b07bdb1b22e56199608a9ef529529091f3e675307f3e02c"
+  }
+}

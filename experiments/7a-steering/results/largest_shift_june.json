@@ -1,0 +1,40 @@
+{
+  "key": [
+    "model"
+  ],
+  "description": "The same maximum on the memory direction of the June steering run of each model. Not like for like: the June run fitted its own probes and steered Qwen2.5-Coder-32B and gemma-3-27b at other layers (25 and 19).",
+  "rows": [
+    {
+      "model": "qwen3.6-27b",
+      "subset": "memory_pos",
+      "alpha": -4.0,
+      "mean": 0.31825231024916983,
+      "mean_at_alpha_0": 0.3436169773122469,
+      "difference_of_means": -0.02536466706307705
+    },
+    {
+      "model": "qwen2.5-coder-32b-instruct",
+      "subset": "memory_pos",
+      "alpha": 4.0,
+      "mean": 0.0839163480030938,
+      "mean_at_alpha_0": 0.07822632269165922,
+      "difference_of_means": 0.005690025311434588
+    },
+    {
+      "model": "gemma-3-27b-it",
+      "subset": "injection_pos",
+      "alpha": -2.0,
+      "mean": 0.9761848140660737,
+      "mean_at_alpha_0": 0.9817222291366228,
+      "difference_of_means": -0.005537415070549057
+    },
+    {
+      "model": "qwen3-32b",
+      "subset": "memory_pos",
+      "alpha": -4.0,
+      "mean": 0.6202204265389607,
+      "mean_at_alpha_0": 0.6318475566583016,
+      "difference_of_means": -0.011627130119340912
+    }
+  ]
+}
